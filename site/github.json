@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-28T12:42:08+08:00",
+  "checked_at": "2026-11-29T11:41:28+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -116,6 +116,22 @@
         "动态重建"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1471067647",
+      "name": "aliensco/PhysResponse",
+      "url": "https://github.com/aliensco/PhysResponse",
+      "description": "PhysResponse benchmark code and evaluation tools for physical video generation",
+      "created_at": "2026-11-25T01:27:07Z",
+      "first_seen": "2026-11-29",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "2611.24419"
+      ]
     },
     {
       "id": "1454923883",
@@ -364,6 +380,20 @@
       "paper_ids": []
     },
     {
+      "id": "1473919822",
+      "name": "Celveen/SE-JEPA",
+      "url": "https://github.com/Celveen/SE-JEPA",
+      "description": "Self-Evolving Latent World Models",
+      "created_at": "2026-11-27T03:11:41Z",
+      "first_seen": "2026-11-29",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1471100207",
       "name": "cfahlgren1/idol-mlx",
       "url": "https://github.com/cfahlgren1/idol-mlx",
@@ -406,6 +436,22 @@
         "图像生成"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1471166584",
+      "name": "chuziyuan139/WorldPhy",
+      "url": "https://github.com/chuziyuan139/WorldPhy",
+      "description": "Benchmarking Fine-Grained Physical Plausibility of World Models  in Robotics",
+      "created_at": "2026-11-25T03:31:47Z",
+      "first_seen": "2026-11-29",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2611.34130"
+      ]
     },
     {
       "id": "1466669853",
@@ -576,6 +622,20 @@
       "license_name": "GNU General Public License v3.0",
       "topics": [
         "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1469348858",
+      "name": "Ehopatoo/capcut-pro-banorin-video-editor",
+      "url": "https://github.com/Ehopatoo/capcut-pro-banorin-video-editor",
+      "description": "Capcut Pro Banorin Video Editor provides a video editing workspace for timeline-based projects.",
+      "created_at": "2026-11-23T21:52:40Z",
+      "first_seen": "2026-11-29",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
       ],
       "paper_ids": []
     },
@@ -753,6 +813,23 @@
       ],
       "paper_ids": [
         "2611.19247"
+      ]
+    },
+    {
+      "id": "1469871678",
+      "name": "HorizonWind2004/i2v-transfer",
+      "url": "https://github.com/HorizonWind2004/i2v-transfer",
+      "description": "Improving and Expanding Video Editing Capabilities Without Videos",
+      "created_at": "2026-11-24T08:35:36Z",
+      "first_seen": "2026-11-29",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": [
+        "2512.07826",
+        "2611.34941"
       ]
     },
     {
@@ -1068,6 +1145,20 @@
       "paper_ids": []
     },
     {
+      "id": "1468275305",
+      "name": "mmimomin/Mi-Studio-Pro-Video-editing-",
+      "url": "https://github.com/mmimomin/Mi-Studio-Pro-Video-editing-",
+      "description": "Video editing & News Video Editing App",
+      "created_at": "2026-11-23T04:16:06Z",
+      "first_seen": "2026-11-29",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1454691359",
       "name": "Mouni-0909/video-generation",
       "url": "https://github.com/Mouni-0909/video-generation",
@@ -1194,6 +1285,20 @@
       "first_seen": "2026-11-20",
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1472236273",
+      "name": "PedroMarinhoDev/ComfyUI-Nemotron-Image",
+      "url": "https://github.com/PedroMarinhoDev/ComfyUI-Nemotron-Image",
+      "description": "NVIDIA Nemotron-Labs-Image-30B-A3B autoregressive text to image, native in ComfyUI (research and evaluation use)",
+      "created_at": "2026-11-25T19:14:48Z",
+      "first_seen": "2026-11-29",
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
       "topics": [
         "图像生成"
       ],
@@ -1440,6 +1545,20 @@
       "license_name": "",
       "topics": [
         "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1467950065",
+      "name": "subclip-app/community-video-editing-skills",
+      "url": "https://github.com/subclip-app/community-video-editing-skills",
+      "description": "Community video editing skills for AI agents. Install it via the url, or npx commands or inside Subclip App, submit your skill to this directory as well if you want to :)",
+      "created_at": "2026-11-22T20:15:50Z",
+      "first_seen": "2026-11-29",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
       ],
       "paper_ids": []
     },
@@ -1875,6 +1994,18 @@
   ],
   "events": [
     {
+      "id": "release:461335619",
+      "repository_id": "1474407115",
+      "kind": "release",
+      "date": "2026-11-28T05:50:44Z",
+      "first_seen": "2026-11-29",
+      "title": "Drawing Studio v1.0.44 (Fix Idle Watchdog & Per-Instance Mode + Preserved Stop Logs)",
+      "version": "v1.0.44",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/TizenryA/drawing-studio-release/releases/tag/v1.0.44"
+    },
+    {
       "id": "repo:1474866340",
       "repository_id": "1474866340",
       "kind": "new",
@@ -1935,6 +2066,15 @@
       "url": "https://github.com/rohithpeddi/VeWomRelease"
     },
     {
+      "id": "repo:1473919822",
+      "repository_id": "1473919822",
+      "kind": "new",
+      "date": "2026-11-27T03:11:41Z",
+      "first_seen": "2026-11-29",
+      "title": "Celveen/SE-JEPA",
+      "url": "https://github.com/Celveen/SE-JEPA"
+    },
+    {
       "id": "repo:1472870922",
       "repository_id": "1472870922",
       "kind": "new",
@@ -1960,6 +2100,15 @@
       "first_seen": "2026-11-27",
       "title": "Apparitiongrefurnish/vegas-pro-edition",
       "url": "https://github.com/Apparitiongrefurnish/vegas-pro-edition"
+    },
+    {
+      "id": "repo:1472236273",
+      "repository_id": "1472236273",
+      "kind": "new",
+      "date": "2026-11-25T19:14:48Z",
+      "first_seen": "2026-11-29",
+      "title": "PedroMarinhoDev/ComfyUI-Nemotron-Image",
+      "url": "https://github.com/PedroMarinhoDev/ComfyUI-Nemotron-Image"
     },
     {
       "id": "release:458337308",
@@ -1995,6 +2144,18 @@
       "url": "https://github.com/cfahlgren1/idol-mlx/releases/tag/v0.1.2"
     },
     {
+      "id": "release:458119298",
+      "repository_id": "1467950065",
+      "kind": "release",
+      "date": "2026-11-25T13:00:27Z",
+      "first_seen": "2026-11-29",
+      "title": "v0.1.0",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/subclip-app/community-video-editing-skills/releases/tag/v0.1.0"
+    },
+    {
       "id": "repo:1471514318",
       "repository_id": "1471514318",
       "kind": "new",
@@ -2022,6 +2183,27 @@
       "url": "https://github.com/ukkyz/office-vite-ref"
     },
     {
+      "id": "release:457623436",
+      "repository_id": "1471067647",
+      "kind": "release",
+      "date": "2026-11-25T03:56:35Z",
+      "first_seen": "2026-11-29",
+      "title": "Core100 parameter inversion base (Standard)",
+      "version": "evaluation-base-standard-v1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/aliensco/PhysResponse/releases/tag/evaluation-base-standard-v1"
+    },
+    {
+      "id": "repo:1471166584",
+      "repository_id": "1471166584",
+      "kind": "new",
+      "date": "2026-11-25T03:31:47Z",
+      "first_seen": "2026-11-29",
+      "title": "chuziyuan139/WorldPhy",
+      "url": "https://github.com/chuziyuan139/WorldPhy"
+    },
+    {
       "id": "release:457600708",
       "repository_id": "1471100207",
       "kind": "release",
@@ -2041,6 +2223,15 @@
       "first_seen": "2026-11-26",
       "title": "cfahlgren1/idol-mlx",
       "url": "https://github.com/cfahlgren1/idol-mlx"
+    },
+    {
+      "id": "repo:1471067647",
+      "repository_id": "1471067647",
+      "kind": "new",
+      "date": "2026-11-25T01:27:07Z",
+      "first_seen": "2026-11-29",
+      "title": "aliensco/PhysResponse",
+      "url": "https://github.com/aliensco/PhysResponse"
     },
     {
       "id": "repo:1470673998",
@@ -2068,6 +2259,15 @@
       "first_seen": "2026-11-27",
       "title": "cszhilu1998/OmniPersist",
       "url": "https://github.com/cszhilu1998/OmniPersist"
+    },
+    {
+      "id": "repo:1469871678",
+      "repository_id": "1469871678",
+      "kind": "new",
+      "date": "2026-11-24T08:35:36Z",
+      "first_seen": "2026-11-29",
+      "title": "HorizonWind2004/i2v-transfer",
+      "url": "https://github.com/HorizonWind2004/i2v-transfer"
     },
     {
       "id": "repo:1469678505",
@@ -2107,6 +2307,15 @@
       "first_seen": "2026-11-24",
       "title": "Alastorono/filmora-license-short-video-studio",
       "url": "https://github.com/Alastorono/filmora-license-short-video-studio"
+    },
+    {
+      "id": "repo:1469348858",
+      "repository_id": "1469348858",
+      "kind": "new",
+      "date": "2026-11-23T21:52:40Z",
+      "first_seen": "2026-11-29",
+      "title": "Ehopatoo/capcut-pro-banorin-video-editor",
+      "url": "https://github.com/Ehopatoo/capcut-pro-banorin-video-editor"
     },
     {
       "id": "repo:1469024573",
@@ -2172,6 +2381,15 @@
       "url": "https://github.com/ForeverBlue816/LoopQ"
     },
     {
+      "id": "repo:1468275305",
+      "repository_id": "1468275305",
+      "kind": "new",
+      "date": "2026-11-23T04:16:06Z",
+      "first_seen": "2026-11-29",
+      "title": "mmimomin/Mi-Studio-Pro-Video-editing-",
+      "url": "https://github.com/mmimomin/Mi-Studio-Pro-Video-editing-"
+    },
+    {
       "id": "release:454882591",
       "repository_id": "1466778426",
       "kind": "release",
@@ -2200,6 +2418,15 @@
       "first_seen": "2026-11-25",
       "title": "jchacker5/open-tesla-reality-view",
       "url": "https://github.com/jchacker5/open-tesla-reality-view"
+    },
+    {
+      "id": "repo:1467950065",
+      "repository_id": "1467950065",
+      "kind": "new",
+      "date": "2026-11-22T20:15:50Z",
+      "first_seen": "2026-11-29",
+      "title": "subclip-app/community-video-editing-skills",
+      "url": "https://github.com/subclip-app/community-video-editing-skills"
     },
     {
       "id": "release:454553081",

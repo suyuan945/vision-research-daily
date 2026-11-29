@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期从近24小时 arXiv 记录中筛选出覆盖视频生成、世界模型、3DGS 与图像生成的6篇重点论文，兼顾可控生成与具身视觉。值得注意的趋势是：世界模型正从“生成视频”转向“能力审计与物理可信评估”，视频生成则在可编程控制与高效长视频分词上取得进展。"><title>视觉研究重点论文日报 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-11-29 / 自动生成 · 网页日报</div><h1>视觉研究重点论文日报</h1><p class="article-intro">本期从近24小时 arXiv 记录中筛选出覆盖视频生成、世界模型、3DGS 与图像生成的6篇重点论文，兼顾可控生成与具身视觉。值得注意的趋势是：世界模型正从“生成视频”转向“能力审计与物理可信评估”，视频生成则在可编程控制与高效长视频分词上取得进展。</p><div class="tag-list"><span class="tag">视频生成</span><span class="tag">世界模型</span><span class="tag">三维几何</span><span class="tag">高斯渲染</span></div></div><article class="prose"><h2>Neural Rendering Compiler: Generative Video Models as Programmable Renderers</h2>
+<p><a href="https://arxiv.org/abs/2611.34680">arXiv</a></p>
+<p><strong>研究问题</strong>：生成式视频模型能力隐式地从训练中涌现，缺乏类似 HTML/CSS 或 Blender 的可预测控制接口，用户难以判断哪些语义需求能被可靠执行。</p>
+<p><strong>方法</strong>：NeurCo 自动探测冻结视频模型，构建模型专属的“能力手册”；将用户意图表示为对象、约束、事件、相机的模型无关中间表示，再编译为模型特定执行策略——可靠需求保持原样，不可靠需求被改写或转译为替代执行路径。作者同时构建 VComBench（380 个多需求组合任务，涵盖 T2V/I2V/参考生成）。</p>
+<p><strong>证据支持的差异</strong>：Wan 上需求满足率从 46.8% 升至 52.3%，Minimax H3 从 66.5% 升至 69.3%，与提示增强器结合后进一步提升。增益幅度属中等，但方法无需训练即可迁移到不同模型。</p>
+<p><strong>适用场景</strong>：需要可预测、可编程控制的视频内容生产流程。<strong>限制</strong>：能力手册依赖探测覆盖度，对未探测需求无保证。<strong>复现状态</strong>：代码未核实。</p>
+<h2>WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics</h2>
+<p><a href="https://arxiv.org/abs/2611.34130">arXiv</a></p>
+<p><strong>研究问题</strong>：现有世界模型基准忽略机器人特有的细粒度物理约束（运动、接触、物体交互），难以准确评估物理合理性。</p>
+<p><strong>方法</strong>：WorldPhy 包含 300 个任务（初始帧+指令），覆盖多样机器人场景、任务类别、视角与构型；收集超过 12K 高质量人工标注训练 WorldPhyReward，在六个细粒度物理维度加指令遵循维度上给出分数与理由。系统性评估了 13 个前沿开源/闭源世界模型。</p>
+<p><strong>证据支持的差异</strong>：WorldPhyReward 与人类评分的一致性优于通用 VLM 和现有奖励模型。这是评估类贡献，不提出新生成模型。</p>
+<p><strong>适用场景</strong>：机器人世界模型的选型、训练奖励与失败诊断。<strong>限制</strong>：标注成本高，维度覆盖依赖标注设计。<strong>复现状态</strong>：代码与数据可用性未核实。</p>
+<h2>DeltaRAE: Derivative Tokenization for Long Video Generation</h2>
+<p><a href="https://arxiv.org/abs/2611.33886">arXiv</a></p>
+<p><strong>研究问题</strong>：潜视频生成器的时长受限主要源于分词器——静止帧与运动帧耗费相同 token，且生成时需不存在的未来帧。</p>
+<p><strong>方法</strong>：DeltaRAE 是因果表示自编码器，对周期锚帧完整编码，其余帧仅用少量 token 编码差分；因果编解码器读取冻结的预训练图像编码器。</p>
+<p><strong>证据支持的差异</strong>：UCF-101 与 Kinetics-600 上，标准 DiT 基于其潜变量与 SOTA 分词器相当；16 帧片段上分词器 GFLOPs 减半，一分钟视频 token 数减少 18.8 倍；Tokenizer 可端到端训练于一分钟视频，生成器能产出完整一分钟视频，而同等 token 预算但无预训练编码器的对照在多数视频15秒内崩溃。</p>
+<p><strong>适用场景</strong>：长视频生成与预测。<strong>限制</strong>：依赖冻结图像编码器先验，差分编码对剧烈全局变化可能敏感。<strong>复现状态</strong>：代码未核实。</p>
+<h2>VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors</h2>
+<p><a href="https://arxiv.org/abs/2611.33591">arXiv</a></p>
+<p><strong>研究问题</strong>：无 3D 接地时，长时程视频生成难以保持几何一致与精确相机控制。</p>
+<p><strong>方法</strong>：构建组合式混合 3D 表示——重建点云保留观测几何与外观，生成纹理网格补全 360° 新视角对象几何；引入连通区域滤波去除漂浮成分，并提出融合全局与对象锚定 Plücker 射线的混合相机嵌入，经 control adapter 注入视频生成模型。</p>
+<p><strong>证据支持的差异</strong>：报告在视觉质量与相机控制上达 SOTA，支持可控新视角合成与长时程场景探索。具体数值需查阅原文。</p>
+<p><strong>适用场景</strong>：交互式世界建模、空间推理、物理 AI。<strong>限制</strong>：依赖初始重建质量，网格生成引入额外误差。<strong>复现状态</strong>：项目页存在，代码未核实。</p>
+<h2>DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation</h2>
+<p><a href="https://arxiv.org/abs/2611.34931">arXiv</a></p>
+<p><strong>研究问题</strong>：单目随意视频中场景运动欠定，点可沿视线滑动仍匹配所有帧。</p>
+<p><strong>方法</strong>：将运动建模为若干条 SE(3) 刚性轨迹，每点只跟随其中一条、不混合；直接从 3D 点轨迹用 EM 求解——M 步闭式拟合刚性运动，E 步按最小误差重分配点，背景即相机自身运动，无需掩码。另用 requery/merge/split 三工具修正分解，运动数量随场景自适应。</p>
+<p><strong>证据支持的差异</strong>：iPhone 与 NVIDIA 数据集上，无掩码情况下视图合成优于掩码基线，iPhone 3D 跟踪同样更优，能恢复细薄部件等掩码遗漏区域。</p>
+<p><strong>适用场景</strong>：单目动态重建与运动分割。<strong>限制</strong>：刚性假设不适用于非刚性形变。<strong>复现状态</strong>：代码未核实。</p>
+<h2>SceneDesigner++: A Unified 9-DoF Pose Control Framework for T2I and T2V Generation</h2>
+<p><a href="https://arxiv.org/abs/2611.34461">arXiv</a></p>
+<p><strong>研究问题</strong>：现有方法多只覆盖 T2I 或 T2V，9-DoF 位姿可控性与时间一致性不足。</p>
+<p><strong>方法</strong>：构建 ObjectPose9D++ 数据集（带精确位姿标注的图像与视频）；绝对位姿编码用 CNOCS 图序列提供逐帧 9-DoF 引导，相对位姿编码 VPRoPE 将帧间位姿注入旋转位置嵌入以促进时序连贯运动，并为每个注意力头引入可学习正交变换捕获互补几何。</p>
+<p><strong>证据支持的差异</strong>：统一框架在 T2I 与 T2V 两类任务上同时实现 9-DoF 控制，摘要中未给出对比数值，具体指标需查阅原文。</p>
+<p><strong>适用场景</strong>：需要精确 3D 摆放与相机一致性的内容创作。<strong>限制</strong>：依赖高质量位姿标注数据。<strong>复现状态</strong>：代码未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+</article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>
