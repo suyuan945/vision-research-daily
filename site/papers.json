@@ -1,5 +1,116 @@
 [
   {
+    "id": "2611.36476",
+    "title": "CamCanvas: Absolute Camera Placement in Video World Models",
+    "url": "https://arxiv.org/abs/2611.36476",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "digests": [
+      "2026-11-30"
+    ],
+    "tags": [
+      "世界模型",
+      "三维几何"
+    ],
+    "abstract": "Interactive video world models generate a world chunk by chunk as camera commands arrive. A command should place the camera at the requested pose at once, and a revisited place should look as it did. Current models meet neither requirement: they follow small camera steps but execute only a fraction of a large jump, and a camera commanded back to a place visited long ago shows a different view. We trace this failure to relative pose encodings and a finite attention window, and show that such a generator cannot recover a first visit that has left the window. Our key insight is that returning to a visited pose is a matter of retrieving content rather than executing a motion. We present CamCanvas, which stores the model's own generated world outside the attention window, as a panorama under rotation and a point cloud under translation, keeping the first observation of each location. For every chunk, it renders this canvas at the commanded pose and supplies the view as a noise-free condition bound to each frame. To evaluate this capability, we introduce the return test, which commands the camera away and back and measures, from the frames alone, the viewing-angle difference between the ",
+    "published": "2026-11-26T17:56:10Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2611.36445",
+    "title": "Apollo World: Building Driveable Worlds at Scale",
+    "url": "https://arxiv.org/abs/2611.36445",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "digests": [
+      "2026-11-30"
+    ],
+    "tags": [
+      "世界模型",
+      "三维几何"
+    ],
+    "abstract": "Autonomous driving requires experience with rare and unfamiliar situations, as well as interactions that change in response to the vehicle's actions. Driving logs provide an essential foundation, but each recording captures only one realization of a scene: one route, one set of conditions, and one sequence of interactions. To model how these interactions unfold under different driving decisions, we introduce Apollo World, an agentic multimodal world model for autonomous driving. Apollo World builds an Agentic World in which traffic participants are modeled as interacting AI-driven agents. Each agent pursues its own goal and adapts its behavior to the ego vehicle and other agents. These interactions drive world evolution, while Generative World jointly produces the corresponding multi-view camera and LiDAR observations in causal order. Generation is conditioned on predicted agent states through either layouts or, where reconstructions are available, Gaussian renderings of the reconstructed scene, which provide captured geometry and appearance. Apollo World enables autonomy stacks to explore driving worlds beyond recorded experience through closed-loop interaction, from individual sc",
+    "published": "2026-11-26T17:34:23Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2611.36418",
+    "title": "RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation",
+    "url": "https://arxiv.org/abs/2611.36418",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "digests": [
+      "2026-11-30"
+    ],
+    "tags": [
+      "视频生成",
+      "三维几何"
+    ],
+    "abstract": "Collecting real-robot demonstrations across varied layouts and visual conditions is costly. Simulation can broaden this coverage, but discrepancies in geometry, contact dynamics, and appearance often hinder sim-to-real policy transfer.We introduce RoboExpand, an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse action trajectories and visual observations for policy learning. A reconstruction agent first replays the recorded actions and uses discrepancies in contact and object motion to refine the scene's geometry and physics. A trajectory generalization agent then adapts the demonstrated motion to new object layouts by planning paths that account for the new object positions. For each successful trajectory, the engine's learned multi-view transfer model finally generates synchronized videos under different visual conditions, preserving alignment with the trajectory's actions and states. Across four tasks on three real robot platforms, with 80 demonstrations per task, policies trained on RoboExpand-generated data achieved an average success rate of 72.5%, up from 40.0% with raw simulator renderings and close to the 75.0% achieved with real",
+    "published": "2026-11-26T17:17:20Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2611.36356",
+    "title": "ChangeWAM: Bidirectional Change Guidance for World-Action Models",
+    "url": "https://arxiv.org/abs/2611.36356",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "digests": [
+      "2026-11-30"
+    ],
+    "tags": [
+      "视频生成"
+    ],
+    "abstract": "World-action models (WAMs) integrate future-video prediction and action generation to improve robotic manipulation. However, how to effectively organize the interaction between world and action experts remains an important question. We propose ChangeWAM, a framework that establishes bidirectional guidance through change prediction. The video expert predicts how the scene will change to guide action generation, while the action expert predicts the robot motion implied by its current action hypothesis to guide future-video prediction. We realize this interaction through visual and depth change prediction together with robot-motion supervision, grounding the exchanged representations in manipulation-relevant changes. To further strengthen this bidirectional guidance, we introduce feature alignment and feedback, allowing predictive knowledge acquired through action-conditioned world learning to benefit action generation without requiring future-video generation at inference. Experiments on three out-of-distribution benchmarks demonstrate the effectiveness of ChangeWAM as an add-on to multiple WAMs. Incorporating our proposed mechanisms into 4D-WAM improves success rates by 11.13, 3.93,",
+    "published": "2026-11-26T16:33:57Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2611.36311",
+    "title": "GenDAG: Rivaling Proprietary Image Generators with Open Models and Agentic Planning",
+    "url": "https://arxiv.org/abs/2611.36311",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "digests": [
+      "2026-11-30"
+    ],
+    "tags": [
+      "图像生成"
+    ],
+    "abstract": "Open text-to-image models struggle with requests that leave key content implicit or impose many explicit constraints. Multimodal agents can infer or retrieve this content and verify generated images, but for each request they must decide which operations to run and what information each one receives. We introduce GenDAG, an agentic framework that makes both decisions jointly by synthesizing a query-adaptive directed acyclic graph (DAG) whose edges carry typed intermediate results between operators. Before execution, a checker type-checks every edge and returns diagnostics for repair. After generation, visual checks against stated and inferred requirements guide regeneration. These mechanisms adapt each workflow reliably before execution and ground generation and verification in the same context to catch omissions and errors that detailed prompts miss. Using Qwen-Image-2.1 without fine-tuning, GenDAG scores 88.70 on WISE and 89.32 on T2I-CoReBench, exceeding direct generation with GPT-Image-2 and Nano Banana Pro, while trailing GPT-Image-2 by 1.51 points on GenEval2. Applied to GPT-Image-2, the same agent further improves the generation quality of this strong commercial model. Our p",
+    "published": "2026-11-26T16:06:14Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2611.35909",
+    "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
+    "url": "https://arxiv.org/abs/2611.35909",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "digests": [
+      "2026-11-30"
+    ],
+    "tags": [
+      "三维几何"
+    ],
+    "abstract": "Class-agnostic 3D entity understanding aims to recover open-world entity identities with basic scene geometry from multi-view images or videos. Recent state-of-the-art methods built on instance-grounded geometric foundation models rely on hyperparameter-sensitive clustering to decode objects, which makes entity mask inference unreliable and costly. They also inherit the low native resolution of geometry transformers, limiting fine-grained entity perception. We present Entity3R, an end-to-end, entity-aware 3D/4D geometric foundation model. Entity3R extracts high-resolution geometry-instance representations with a dual-branch backbone, and decodes 3D/4D-consistent entity masks through learnable global object queries that interact with frame-level instance features. This design enables accurate and efficient 3D entity segmentation without post-hoc clustering. We further introduce a training-free, chunk-wise decoding strategy that allows Entity3R to decode more entities than its query budget and to process longer input sequences. To train Entity3R, we build EntityWorld, a large-scale corpus for joint geometry and instance learning, containing 360K sequences and 84.8M frames drawn from ",
+    "published": "2026-11-26T11:01:15Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
     "id": "2611.34931",
     "title": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation",
     "url": "https://arxiv.org/abs/2611.34931",

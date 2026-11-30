@@ -1,0 +1,88 @@
+{
+  "title": "视觉研究重点论文日报",
+  "summary": "本期从最近24小时的 arXiv 记录中筛选出6篇视觉研究重点论文，覆盖世界模型、几何基础模型、高斯渲染、具身视觉与图像生成。重点关注方向包括：可驾驶世界模型与绝对相机放置、端到端实体感知几何基础模型、面向机器人的 Real2Sim2Real 数据引擎、语义与几何双通道的动作世界模型、实时可重光照头部化身，以及开放模型的智能体式图像生成框架。",
+  "tags": [
+    "世界模型",
+    "几何基础模型",
+    "高斯渲染",
+    "具身视觉",
+    "图像生成",
+    "可控生成"
+  ],
+  "highlights": [
+    "CamCanvas 用全景与点云外部记忆让世界模型记住到访过的视角",
+    "Entity3R 以可学习全局对象查询替代后处理聚类，实现 3D/4D 实体分割",
+    "ChangeWAM 用视觉与深度变化预测在视频专家和动作专家之间建立双向引导",
+    "Apollo World 将交通参与者建模为交互智能体，并由生成世界输出多视角相机与 LiDAR",
+    "RoboExpand 从单条真机示范扩展出多样轨迹与多视角视频训练策略",
+    "GenDAG 合成查询自适应 DAG，让开放图像模型在复杂约束请求上超过闭源模型"
+  ],
+  "markdown": "## CamCanvas：视频世界模型中的绝对相机放置\n[arXiv](https://arxiv.org/abs/2611.36476)\n\n**研究问题**：交互式视频世界模型按块生成画面，但相机指令希望“立即到达指定位姿”，且重访旧地点时画面应保持一致。现有模型只执行小幅相机移动，大跳转仅完成一部分，重访旧地时视图也不同。\n\n**方法**：作者将失败归因于相对位姿编码和有限注意力窗口，并提出关键洞察——回到已访问位姿本质上是内容检索而非运动执行。CamCanvas 把模型自己生成的世界存到注意力窗口之外：旋转时存为全景，平移时存为点云，并保留每个位置的首帧观测；每个块按指令位姿渲染成无噪声条件绑定到每帧。作者还提出“返回测试”，仅用帧测量往返视角差。\n\n**证据与差异**：摘要称在返回测试下模型能执行大位姿跳转并重访一致，具体指标数值未在给定记录中列出，需查阅原文核实。\n\n**适用场景与限制**：适用于可交互漫游、虚拟场景浏览；依赖外部记忆的存储成本与退化情形未在摘要中量化。代码状态未核实。\n\n## Entity3R：端到端实体感知几何基础模型\n[arXiv](https://arxiv.org/abs/2611.35909)\n\n**研究问题**：从多视角图像或视频恢复开放世界实体身份及基础场景几何（3D/4D）。现有基于实例几何基础模型的方法依赖对超参敏感的聚类解码对象，掩码不可靠且昂贵，还受几何 Transformer 原生低分辨率限制。\n\n**方法**：Entity3R 用双分支骨干提取高分辨率几何-实例表示，并通过可学习全局对象查询与帧级实例特征交互，解码 3D/4D 一致的实体掩码，无需后处理聚类；还引入免训练的块级解码策略，使模型能解码超过查询预算的实体并处理更长序列。训练语料 EntityWorld 含 36 万序列、8480 万帧。\n\n**证据与差异**：摘要称分割准确高效且支持超出查询预算的实体数与长输入，具体定量对比未在给定记录中列出。\n\n**适用场景与限制**：适用于开放世界 3D 场景理解、视频实体跟踪；对训练数据依赖较大。代码状态未核实。\n\n## ChangeWAM：世界-动作模型的双向变化引导\n[arXiv](https://arxiv.org/abs/2611.36356)\n\n**研究问题**：世界-动作模型同时做未来视频预测与动作生成，关键在于如何组织世界专家与动作专家的交互。\n\n**方法**：ChangeWAM 通过变化预测建立双向引导：视频专家预测场景将如何变化以指导动作生成，动作专家预测当前动作假设隐含的机器人运动以指导未来视频预测；二者通过视觉与深度变化预测及机器人运动监督落地，并引入特征对齐与反馈，使推理时无需生成未来视频即可受益。\n\n**证据与差异**：作为多种 WAM 的附加模块，在三个分布外基准上有效；加入 4D-WAM 后成功率提升 11.13、3.93 等（摘要截断，完整数值需查原文）。\n\n**适用场景与限制**：适用于机器人操作的预测式策略学习；依赖深度与运动监督信号。代码状态未核实。\n\n## Apollo World：规模化可驾驶世界构建\n[arXiv](https://arxiv.org/abs/2611.36445)\n\n**研究问题**：自动驾驶需要稀有、可交互的驾驶经验，而驾驶日志只记录一种现实。如何建模不同驾驶决策下的交互演化？\n\n**方法**：Apollo World 是面向自动驾驶的智能体式多模态世界模型：交通参与者被建模为各自追求目标、并随自车及其他智能体调整行为的 AI 智能体；这些交互驱动世界演化，生成世界以因果顺序联合产生多视角相机与 LiDAR 观测，并以预测的智能体状态（布局或重建场景的高斯渲染）为条件。\n\n**证据与差异**：摘要侧重能力阐述，具体定量指标未在给定记录中列出，需查阅原文。\n\n**适用场景与限制**：适用于自动驾驶闭环仿真与安全场景探索；真实感与传感器保真度的定量评估待核实。代码状态未核实。\n\n## RoboExpand：具智能体重建与多视角视频生成的 Real2Sim2Real 数据引擎\n[arXiv](https://arxiv.org/abs/2611.36418)\n\n**研究问题**：跨多样布局与视觉条件采集真机示范成本高，仿真扩增又受几何、接触动力学与外观差异制约 sim-to-real 迁移。\n\n**方法**：RoboExpand 是智能体式 Real2Sim2Real 数据引擎：重建智能体重放动作并用接触与物体运动差异细化场景几何与物理；轨迹泛化智能体针对新物体布局规划路径；多视角迁移模型为每条成功轨迹在不同视觉条件下生成与动作状态对齐的同步视频。\n\n**证据与差异**：在三个真机平台、四个任务、每任务 80 条示范下，用其生成数据训练的策略平均成功率 72.5%，原始仿真渲染为 40.0%，接近真机数据水平（摘要截断，约 75.0%）。\n\n**适用场景与限制**：适用于低成本扩充机器人操作示范；依赖初始重建质量与物理细化。代码状态未核实。\n\n## GenDAG：以开放模型与智能体式规划比肩闭源图像生成器\n[arXiv](https://arxiv.org/abs/2611.36311)\n\n**研究问题**：开放文本到图像模型难以处理关键内容隐含或约束繁多的请求；多模态智能体虽能推断或检索并验证，但需为每个请求决定运行哪些操作及各自输入。\n\n**方法**：GenDAG 联合决策：合成查询自适应有向无环图，边携带带类型的中间结果；执行前检查器对每条边做类型检查并返回诊断以修复，生成后依据明示与推断需求做视觉检查以触发重生成。\n\n**证据与差异**：使用 Qwen-Image-2.1 且不微调，WISE 得 88.70、T2I-CoReBench 得 89.32，超过 GPT-Image-2 与 Nano Banana Pro 的直接生成；GenEval2 上落后 GPT-Image-2 1.51 分；用于 GPT-Image-2 也能提升其生成质量。\n\n**适用场景与限制**：适用于复杂约束、信息密集的图像生产工作流；依赖检查器与外部视觉验证质量。代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2611.36476",
+      "title": "CamCanvas: Absolute Camera Placement in Video World Models",
+      "summary": "Interactive video world models generate a world chunk by chunk as camera commands arrive. A command should place the camera at the requested pose at once, and a revisited place should look as it did. Current models meet neither requirement: they follow small camera steps but execute only a fraction of a large jump, and a camera commanded back to a place visited long ago shows a different view. We trace this failure to relative pose encodings and a finite attention window, and show that such a generator cannot recover a first visit that has left the window. Our key insight is that returning to a visited pose is a matter of retrieving content rather than executing a motion. We present CamCanvas, which stores the model's own generated world outside the attention window, as a panorama under rotation and a point cloud under translation, keeping the first observation of each location. For every chunk, it renders this canvas at the commanded pose and supplies the view as a noise-free condition bound to each frame. To evaluate this capability, we introduce the return test, which commands the camera away and back and measures, from the frames alone, the viewing-angle difference between the ",
+      "url": "https://arxiv.org/abs/2611.36476",
+      "published": "2026-11-26T17:56:10Z",
+      "topics": [
+        "世界模型",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2611.35909",
+      "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
+      "summary": "Class-agnostic 3D entity understanding aims to recover open-world entity identities with basic scene geometry from multi-view images or videos. Recent state-of-the-art methods built on instance-grounded geometric foundation models rely on hyperparameter-sensitive clustering to decode objects, which makes entity mask inference unreliable and costly. They also inherit the low native resolution of geometry transformers, limiting fine-grained entity perception. We present Entity3R, an end-to-end, entity-aware 3D/4D geometric foundation model. Entity3R extracts high-resolution geometry-instance representations with a dual-branch backbone, and decodes 3D/4D-consistent entity masks through learnable global object queries that interact with frame-level instance features. This design enables accurate and efficient 3D entity segmentation without post-hoc clustering. We further introduce a training-free, chunk-wise decoding strategy that allows Entity3R to decode more entities than its query budget and to process longer input sequences. To train Entity3R, we build EntityWorld, a large-scale corpus for joint geometry and instance learning, containing 360K sequences and 84.8M frames drawn from ",
+      "url": "https://arxiv.org/abs/2611.35909",
+      "published": "2026-11-26T11:01:15Z",
+      "topics": [
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2611.36356",
+      "title": "ChangeWAM: Bidirectional Change Guidance for World-Action Models",
+      "summary": "World-action models (WAMs) integrate future-video prediction and action generation to improve robotic manipulation. However, how to effectively organize the interaction between world and action experts remains an important question. We propose ChangeWAM, a framework that establishes bidirectional guidance through change prediction. The video expert predicts how the scene will change to guide action generation, while the action expert predicts the robot motion implied by its current action hypothesis to guide future-video prediction. We realize this interaction through visual and depth change prediction together with robot-motion supervision, grounding the exchanged representations in manipulation-relevant changes. To further strengthen this bidirectional guidance, we introduce feature alignment and feedback, allowing predictive knowledge acquired through action-conditioned world learning to benefit action generation without requiring future-video generation at inference. Experiments on three out-of-distribution benchmarks demonstrate the effectiveness of ChangeWAM as an add-on to multiple WAMs. Incorporating our proposed mechanisms into 4D-WAM improves success rates by 11.13, 3.93,",
+      "url": "https://arxiv.org/abs/2611.36356",
+      "published": "2026-11-26T16:33:57Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2611.36445",
+      "title": "Apollo World: Building Driveable Worlds at Scale",
+      "summary": "Autonomous driving requires experience with rare and unfamiliar situations, as well as interactions that change in response to the vehicle's actions. Driving logs provide an essential foundation, but each recording captures only one realization of a scene: one route, one set of conditions, and one sequence of interactions. To model how these interactions unfold under different driving decisions, we introduce Apollo World, an agentic multimodal world model for autonomous driving. Apollo World builds an Agentic World in which traffic participants are modeled as interacting AI-driven agents. Each agent pursues its own goal and adapts its behavior to the ego vehicle and other agents. These interactions drive world evolution, while Generative World jointly produces the corresponding multi-view camera and LiDAR observations in causal order. Generation is conditioned on predicted agent states through either layouts or, where reconstructions are available, Gaussian renderings of the reconstructed scene, which provide captured geometry and appearance. Apollo World enables autonomy stacks to explore driving worlds beyond recorded experience through closed-loop interaction, from individual sc",
+      "url": "https://arxiv.org/abs/2611.36445",
+      "published": "2026-11-26T17:34:23Z",
+      "topics": [
+        "世界模型",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2611.36418",
+      "title": "RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation",
+      "summary": "Collecting real-robot demonstrations across varied layouts and visual conditions is costly. Simulation can broaden this coverage, but discrepancies in geometry, contact dynamics, and appearance often hinder sim-to-real policy transfer.We introduce RoboExpand, an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse action trajectories and visual observations for policy learning. A reconstruction agent first replays the recorded actions and uses discrepancies in contact and object motion to refine the scene's geometry and physics. A trajectory generalization agent then adapts the demonstrated motion to new object layouts by planning paths that account for the new object positions. For each successful trajectory, the engine's learned multi-view transfer model finally generates synchronized videos under different visual conditions, preserving alignment with the trajectory's actions and states. Across four tasks on three real robot platforms, with 80 demonstrations per task, policies trained on RoboExpand-generated data achieved an average success rate of 72.5%, up from 40.0% with raw simulator renderings and close to the 75.0% achieved with real",
+      "url": "https://arxiv.org/abs/2611.36418",
+      "published": "2026-11-26T17:17:20Z",
+      "topics": [
+        "视频生成",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2611.36311",
+      "title": "GenDAG: Rivaling Proprietary Image Generators with Open Models and Agentic Planning",
+      "summary": "Open text-to-image models struggle with requests that leave key content implicit or impose many explicit constraints. Multimodal agents can infer or retrieve this content and verify generated images, but for each request they must decide which operations to run and what information each one receives. We introduce GenDAG, an agentic framework that makes both decisions jointly by synthesizing a query-adaptive directed acyclic graph (DAG) whose edges carry typed intermediate results between operators. Before execution, a checker type-checks every edge and returns diagnostics for repair. After generation, visual checks against stated and inferred requirements guide regeneration. These mechanisms adapt each workflow reliably before execution and ground generation and verification in the same context to catch omissions and errors that detailed prompts miss. Using Qwen-Image-2.1 without fine-tuning, GenDAG scores 88.70 on WISE and 89.32 on T2I-CoReBench, exceeding direct generation with GPT-Image-2 and Nano Banana Pro, while trailing GPT-Image-2 by 1.51 points on GenEval2. Applied to GPT-Image-2, the same agent further improves the generation quality of this strong commercial model. Our p",
+      "url": "https://arxiv.org/abs/2611.36311",
+      "published": "2026-11-26T16:06:14Z",
+      "topics": [
+        "图像生成"
+      ]
+    }
+  ],
+  "date": "2026-11-30",
+  "kind": "自动生成 · 网页日报"
+}

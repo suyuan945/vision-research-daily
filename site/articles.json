@@ -5,7 +5,7 @@
     },
     "量子位": {
       "state": "ok",
-      "newest": "2026-11-28"
+      "newest": "2026-11-29"
     },
     "我爱计算机视觉": {
       "state": "ok",
@@ -19,6 +19,17 @@
     }
   },
   "articles": [
+    {
+      "account": "量子位",
+      "title": "MEET2027第三批嘉宾亮相！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247949725&idx=1&sn=b8aa039ef0075b42e10b1a0f76020166",
+      "date": "2026-11-29",
+      "tags": [
+        "世界模型",
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "量子位",
       "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",

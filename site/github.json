@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-29T11:41:28+08:00",
+  "checked_at": "2026-11-30T12:08:24+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -290,6 +290,22 @@
         "图像生成"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1470173627",
+      "name": "BienLuky/WorldUAV",
+      "url": "https://github.com/BienLuky/WorldUAV",
+      "description": "The official implementation of \"WorldUAV: Scaling UAV Data Synthesis via World Models\"",
+      "created_at": "2026-11-24T13:01:41Z",
+      "first_seen": "2026-11-30",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2611.33682"
+      ]
     },
     {
       "id": "1466778426",
@@ -816,6 +832,20 @@
       ]
     },
     {
+      "id": "1476706639",
+      "name": "hinderling/splat-to-model",
+      "url": "https://github.com/hinderling/splat-to-model",
+      "description": "End-to-end workflow and template for turning 3D Gaussian Splats into photorealistic, collision-free Blender/Cycles 3D models using collaborating agents.",
+      "created_at": "2026-11-29T14:25:59Z",
+      "first_seen": "2026-11-30",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1469871678",
       "name": "HorizonWind2004/i2v-transfer",
       "url": "https://github.com/HorizonWind2004/i2v-transfer",
@@ -1233,6 +1263,20 @@
       "paper_ids": []
     },
     {
+      "id": "1472238735",
+      "name": "orlovchinedu/adobe-firefly",
+      "url": "https://github.com/orlovchinedu/adobe-firefly",
+      "description": "Adobe Firefly: generative AI image creation tool for Windows 10/11, with text-to-image generation, generative fill, text effects and vector recoloring for marketing and social media design teams.",
+      "created_at": "2026-11-25T19:17:15Z",
+      "first_seen": "2026-11-30",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1462212770",
       "name": "OtakuTTI/Otaku-TTI-1.1",
       "url": "https://github.com/OtakuTTI/Otaku-TTI-1.1",
@@ -1347,6 +1391,20 @@
       "paper_ids": []
     },
     {
+      "id": "1476682021",
+      "name": "rahadexe/agent-video-editor",
+      "url": "https://github.com/rahadexe/agent-video-editor",
+      "description": "Local, open-source video editing pipeline and agent skills for Antigravity, Claude Code, Cursor, and Codex. Dual-mode raw cut, motion graphics, and Remotion 4.",
+      "created_at": "2026-11-29T14:00:54Z",
+      "first_seen": "2026-11-30",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1466712144",
       "name": "rajpoootanasss789-oss/power-director",
       "url": "https://github.com/rajpoootanasss789-oss/power-director",
@@ -1433,6 +1491,20 @@
       "license_name": "",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1475781381",
+      "name": "servercodesmall/uberduck-pro-2026",
+      "url": "https://github.com/servercodesmall/uberduck-pro-2026",
+      "description": "Uberduck Pro 2026 for Windows 10/11. Generates AI voiceovers and raps from typed text, then exports stems and mixes into video edits, podcasts and game dialogue with cloned or preset voices.",
+      "created_at": "2026-11-28T16:34:35Z",
+      "first_seen": "2026-11-30",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
       ],
       "paper_ids": []
     },
@@ -1994,6 +2066,57 @@
   ],
   "events": [
     {
+      "id": "release:462532106",
+      "repository_id": "1474407115",
+      "kind": "release",
+      "date": "2026-11-29T17:32:07Z",
+      "first_seen": "2026-11-30",
+      "title": "Drawing Studio v1.0.46",
+      "version": "v1.0.46",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/TizenryA/drawing-studio-release/releases/tag/v1.0.46"
+    },
+    {
+      "id": "release:462510612",
+      "repository_id": "1474407115",
+      "kind": "release",
+      "date": "2026-11-29T16:58:33Z",
+      "first_seen": "2026-11-30",
+      "title": "Drawing Studio v1.0.45",
+      "version": "v1.0.45",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/TizenryA/drawing-studio-release/releases/tag/v1.0.45"
+    },
+    {
+      "id": "repo:1476706639",
+      "repository_id": "1476706639",
+      "kind": "new",
+      "date": "2026-11-29T14:25:59Z",
+      "first_seen": "2026-11-30",
+      "title": "hinderling/splat-to-model",
+      "url": "https://github.com/hinderling/splat-to-model"
+    },
+    {
+      "id": "repo:1476682021",
+      "repository_id": "1476682021",
+      "kind": "new",
+      "date": "2026-11-29T14:00:54Z",
+      "first_seen": "2026-11-30",
+      "title": "rahadexe/agent-video-editor",
+      "url": "https://github.com/rahadexe/agent-video-editor"
+    },
+    {
+      "id": "repo:1475781381",
+      "repository_id": "1475781381",
+      "kind": "new",
+      "date": "2026-11-28T16:34:35Z",
+      "first_seen": "2026-11-30",
+      "title": "servercodesmall/uberduck-pro-2026",
+      "url": "https://github.com/servercodesmall/uberduck-pro-2026"
+    },
+    {
       "id": "release:461335619",
       "repository_id": "1474407115",
       "kind": "release",
@@ -2100,6 +2223,15 @@
       "first_seen": "2026-11-27",
       "title": "Apparitiongrefurnish/vegas-pro-edition",
       "url": "https://github.com/Apparitiongrefurnish/vegas-pro-edition"
+    },
+    {
+      "id": "repo:1472238735",
+      "repository_id": "1472238735",
+      "kind": "new",
+      "date": "2026-11-25T19:17:15Z",
+      "first_seen": "2026-11-30",
+      "title": "orlovchinedu/adobe-firefly",
+      "url": "https://github.com/orlovchinedu/adobe-firefly"
     },
     {
       "id": "repo:1472236273",
@@ -2241,6 +2373,15 @@
       "first_seen": "2026-11-26",
       "title": "adityakm24/metal-4dgs-sim",
       "url": "https://github.com/adityakm24/metal-4dgs-sim"
+    },
+    {
+      "id": "repo:1470173627",
+      "repository_id": "1470173627",
+      "kind": "new",
+      "date": "2026-11-24T13:01:41Z",
+      "first_seen": "2026-11-30",
+      "title": "BienLuky/WorldUAV",
+      "url": "https://github.com/BienLuky/WorldUAV"
     },
     {
       "id": "repo:1470155893",

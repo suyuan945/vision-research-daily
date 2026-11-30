@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期从最近24小时的 arXiv 记录中筛选出6篇视觉研究重点论文，覆盖世界模型、几何基础模型、高斯渲染、具身视觉与图像生成。重点关注方向包括：可驾驶世界模型与绝对相机放置、端到端实体感知几何基础模型、面向机器人的 Real2Sim2Real 数据引擎、语义与几何双通道的动作世界模型、实时可重光照头部化身，以及开放模型的智能体式图像生成框架。"><title>视觉研究重点论文日报 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-11-30 / 自动生成 · 网页日报</div><h1>视觉研究重点论文日报</h1><p class="article-intro">本期从最近24小时的 arXiv 记录中筛选出6篇视觉研究重点论文，覆盖世界模型、几何基础模型、高斯渲染、具身视觉与图像生成。重点关注方向包括：可驾驶世界模型与绝对相机放置、端到端实体感知几何基础模型、面向机器人的 Real2Sim2Real 数据引擎、语义与几何双通道的动作世界模型、实时可重光照头部化身，以及开放模型的智能体式图像生成框架。</p><div class="tag-list"><span class="tag">世界模型</span><span class="tag">几何基础模型</span><span class="tag">高斯渲染</span><span class="tag">具身视觉</span><span class="tag">图像生成</span><span class="tag">可控生成</span></div></div><article class="prose"><h2>CamCanvas：视频世界模型中的绝对相机放置</h2>
+<p><a href="https://arxiv.org/abs/2611.36476">arXiv</a></p>
+<p><strong>研究问题</strong>：交互式视频世界模型按块生成画面，但相机指令希望“立即到达指定位姿”，且重访旧地点时画面应保持一致。现有模型只执行小幅相机移动，大跳转仅完成一部分，重访旧地时视图也不同。</p>
+<p><strong>方法</strong>：作者将失败归因于相对位姿编码和有限注意力窗口，并提出关键洞察——回到已访问位姿本质上是内容检索而非运动执行。CamCanvas 把模型自己生成的世界存到注意力窗口之外：旋转时存为全景，平移时存为点云，并保留每个位置的首帧观测；每个块按指令位姿渲染成无噪声条件绑定到每帧。作者还提出“返回测试”，仅用帧测量往返视角差。</p>
+<p><strong>证据与差异</strong>：摘要称在返回测试下模型能执行大位姿跳转并重访一致，具体指标数值未在给定记录中列出，需查阅原文核实。</p>
+<p><strong>适用场景与限制</strong>：适用于可交互漫游、虚拟场景浏览；依赖外部记忆的存储成本与退化情形未在摘要中量化。代码状态未核实。</p>
+<h2>Entity3R：端到端实体感知几何基础模型</h2>
+<p><a href="https://arxiv.org/abs/2611.35909">arXiv</a></p>
+<p><strong>研究问题</strong>：从多视角图像或视频恢复开放世界实体身份及基础场景几何（3D/4D）。现有基于实例几何基础模型的方法依赖对超参敏感的聚类解码对象，掩码不可靠且昂贵，还受几何 Transformer 原生低分辨率限制。</p>
+<p><strong>方法</strong>：Entity3R 用双分支骨干提取高分辨率几何-实例表示，并通过可学习全局对象查询与帧级实例特征交互，解码 3D/4D 一致的实体掩码，无需后处理聚类；还引入免训练的块级解码策略，使模型能解码超过查询预算的实体并处理更长序列。训练语料 EntityWorld 含 36 万序列、8480 万帧。</p>
+<p><strong>证据与差异</strong>：摘要称分割准确高效且支持超出查询预算的实体数与长输入，具体定量对比未在给定记录中列出。</p>
+<p><strong>适用场景与限制</strong>：适用于开放世界 3D 场景理解、视频实体跟踪；对训练数据依赖较大。代码状态未核实。</p>
+<h2>ChangeWAM：世界-动作模型的双向变化引导</h2>
+<p><a href="https://arxiv.org/abs/2611.36356">arXiv</a></p>
+<p><strong>研究问题</strong>：世界-动作模型同时做未来视频预测与动作生成，关键在于如何组织世界专家与动作专家的交互。</p>
+<p><strong>方法</strong>：ChangeWAM 通过变化预测建立双向引导：视频专家预测场景将如何变化以指导动作生成，动作专家预测当前动作假设隐含的机器人运动以指导未来视频预测；二者通过视觉与深度变化预测及机器人运动监督落地，并引入特征对齐与反馈，使推理时无需生成未来视频即可受益。</p>
+<p><strong>证据与差异</strong>：作为多种 WAM 的附加模块，在三个分布外基准上有效；加入 4D-WAM 后成功率提升 11.13、3.93 等（摘要截断，完整数值需查原文）。</p>
+<p><strong>适用场景与限制</strong>：适用于机器人操作的预测式策略学习；依赖深度与运动监督信号。代码状态未核实。</p>
+<h2>Apollo World：规模化可驾驶世界构建</h2>
+<p><a href="https://arxiv.org/abs/2611.36445">arXiv</a></p>
+<p><strong>研究问题</strong>：自动驾驶需要稀有、可交互的驾驶经验，而驾驶日志只记录一种现实。如何建模不同驾驶决策下的交互演化？</p>
+<p><strong>方法</strong>：Apollo World 是面向自动驾驶的智能体式多模态世界模型：交通参与者被建模为各自追求目标、并随自车及其他智能体调整行为的 AI 智能体；这些交互驱动世界演化，生成世界以因果顺序联合产生多视角相机与 LiDAR 观测，并以预测的智能体状态（布局或重建场景的高斯渲染）为条件。</p>
+<p><strong>证据与差异</strong>：摘要侧重能力阐述，具体定量指标未在给定记录中列出，需查阅原文。</p>
+<p><strong>适用场景与限制</strong>：适用于自动驾驶闭环仿真与安全场景探索；真实感与传感器保真度的定量评估待核实。代码状态未核实。</p>
+<h2>RoboExpand：具智能体重建与多视角视频生成的 Real2Sim2Real 数据引擎</h2>
+<p><a href="https://arxiv.org/abs/2611.36418">arXiv</a></p>
+<p><strong>研究问题</strong>：跨多样布局与视觉条件采集真机示范成本高，仿真扩增又受几何、接触动力学与外观差异制约 sim-to-real 迁移。</p>
+<p><strong>方法</strong>：RoboExpand 是智能体式 Real2Sim2Real 数据引擎：重建智能体重放动作并用接触与物体运动差异细化场景几何与物理；轨迹泛化智能体针对新物体布局规划路径；多视角迁移模型为每条成功轨迹在不同视觉条件下生成与动作状态对齐的同步视频。</p>
+<p><strong>证据与差异</strong>：在三个真机平台、四个任务、每任务 80 条示范下，用其生成数据训练的策略平均成功率 72.5%，原始仿真渲染为 40.0%，接近真机数据水平（摘要截断，约 75.0%）。</p>
+<p><strong>适用场景与限制</strong>：适用于低成本扩充机器人操作示范；依赖初始重建质量与物理细化。代码状态未核实。</p>
+<h2>GenDAG：以开放模型与智能体式规划比肩闭源图像生成器</h2>
+<p><a href="https://arxiv.org/abs/2611.36311">arXiv</a></p>
+<p><strong>研究问题</strong>：开放文本到图像模型难以处理关键内容隐含或约束繁多的请求；多模态智能体虽能推断或检索并验证，但需为每个请求决定运行哪些操作及各自输入。</p>
+<p><strong>方法</strong>：GenDAG 联合决策：合成查询自适应有向无环图，边携带带类型的中间结果；执行前检查器对每条边做类型检查并返回诊断以修复，生成后依据明示与推断需求做视觉检查以触发重生成。</p>
+<p><strong>证据与差异</strong>：使用 Qwen-Image-2.1 且不微调，WISE 得 88.70、T2I-CoReBench 得 89.32，超过 GPT-Image-2 与 Nano Banana Pro 的直接生成；GenEval2 上落后 GPT-Image-2 1.51 分；用于 GPT-Image-2 也能提升其生成质量。</p>
+<p><strong>适用场景与限制</strong>：适用于复杂约束、信息密集的图像生产工作流；依赖检查器与外部视觉验证质量。代码状态未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>版本发布 · <a href="https://github.com/TizenryA/drawing-studio-release/releases/tag/v1.0.46">TizenryA/drawing-studio-release · v1.0.46</a></li><li>版本发布 · <a href="https://github.com/TizenryA/drawing-studio-release/releases/tag/v1.0.45">TizenryA/drawing-studio-release · v1.0.45</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>
