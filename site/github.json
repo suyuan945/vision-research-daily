@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-30T12:08:24+08:00",
+  "checked_at": "2026-12-01T19:43:50+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -407,7 +407,9 @@
       "topics": [
         "世界模型"
       ],
-      "paper_ids": []
+      "paper_ids": [
+        "2611.39434"
+      ]
     },
     {
       "id": "1471100207",
@@ -656,6 +658,20 @@
       "paper_ids": []
     },
     {
+      "id": "1474604675",
+      "name": "erentufekli/premiere-pro-for-windows",
+      "url": "https://github.com/erentufekli/premiere-pro-for-windows",
+      "description": "Premiere Pro For Windows delivers professional video editing tools for Windows.",
+      "created_at": "2026-11-27T15:32:57Z",
+      "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1449303976",
       "name": "evan01624/rijks-studio-scan",
       "url": "https://github.com/evan01624/rijks-studio-scan",
@@ -788,6 +804,20 @@
       "paper_ids": []
     },
     {
+      "id": "1472235967",
+      "name": "GSS789666/Contact-Recovery-and-Route-Compliance-after-Mid-Execution-Object-Replacement-in-VLA-Control",
+      "url": "https://github.com/GSS789666/Contact-Recovery-and-Route-Compliance-after-Mid-Execution-Object-Replacement-in-VLA-Control",
+      "description": "Object Replacement in Vision–Language–Action Control",
+      "created_at": "2026-11-25T19:14:29Z",
+      "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1453111578",
       "name": "guhytrghfghtr/honestech-video-editor",
       "url": "https://github.com/guhytrghfghtr/honestech-video-editor",
@@ -798,6 +828,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1478131482",
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+      "created_at": "2026-11-30T16:35:05Z",
+      "first_seen": "2026-12-01",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "世界模型"
       ],
       "paper_ids": []
     },
@@ -904,6 +948,20 @@
       "first_seen": "2026-11-22",
       "license": "MIT",
       "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1474601086",
+      "name": "Ireneanswer/filmora-license-short-video-studio",
+      "url": "https://github.com/Ireneanswer/filmora-license-short-video-studio",
+      "description": "Short-video editing suite with timeline tools, effects, and export presets.",
+      "created_at": "2026-11-27T15:29:29Z",
+      "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
       "topics": [
         "视频编辑"
       ],
@@ -1030,6 +1088,46 @@
       ]
     },
     {
+      "id": "1477567314",
+      "name": "kj-chen666/Awesome-Code-World-Models",
+      "url": "https://github.com/kj-chen666/Awesome-Code-World-Models",
+      "description": "Curated papers, benchmarks, and leaderboard for Code World Models (CWM): Code Agent for WorldState, Diffusion/DiT for Visual Rendering.",
+      "created_at": "2026-11-30T08:24:25Z",
+      "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2607.01766",
+        "2608.05248",
+        "2608.25927",
+        "2608.26238",
+        "2609.26458",
+        "2610.02205",
+        "2610.12374",
+        "2610.15166",
+        "2610.22341",
+        "2610.23986",
+        "2610.26811",
+        "2610.27999",
+        "2610.28630",
+        "2610.31466",
+        "2611.10771",
+        "2611.15602",
+        "2611.16217",
+        "2611.19247",
+        "2611.22464",
+        "2611.22925",
+        "2611.24869",
+        "2611.28783",
+        "2611.28878",
+        "2611.31803",
+        "2611.32445"
+      ]
+    },
+    {
       "id": "1459212988",
       "name": "kokarai/premiere-elements",
       "url": "https://github.com/kokarai/premiere-elements",
@@ -1103,6 +1201,20 @@
         "2606.10135",
         "2609.15863"
       ]
+    },
+    {
+      "id": "1474127793",
+      "name": "madman008qqas/PAGE",
+      "url": "https://github.com/madman008qqas/PAGE",
+      "description": "PAGE: Patch-wise Anomaly-Gated Editing for frozen vision-language-action policies",
+      "created_at": "2026-11-27T07:41:42Z",
+      "first_seen": "2026-12-01",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1466003525",
@@ -1391,6 +1503,20 @@
       "paper_ids": []
     },
     {
+      "id": "1477591441",
+      "name": "quantskills/agent-world-model-scientist",
+      "url": "https://github.com/quantskills/agent-world-model-scientist",
+      "description": "agent-world-model-scientist",
+      "created_at": "2026-11-30T08:48:13Z",
+      "first_seen": "2026-12-01",
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1476682021",
       "name": "rahadexe/agent-video-editor",
       "url": "https://github.com/rahadexe/agent-video-editor",
@@ -1463,6 +1589,20 @@
       "license_name": "",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1477818698",
+      "name": "runnerhdh/runnerhdh.github.io",
+      "url": "https://github.com/runnerhdh/runnerhdh.github.io",
+      "description": "Jiarong Han (韩佳蓉) · 3D reconstruction and controllable generation.",
+      "created_at": "2026-11-30T12:21:02Z",
+      "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "可控生成"
       ],
       "paper_ids": []
     },
@@ -1621,6 +1761,22 @@
       "paper_ids": []
     },
     {
+      "id": "1477980031",
+      "name": "Steller-Chen/VideoRSI-code",
+      "url": "https://github.com/Steller-Chen/VideoRSI-code",
+      "description": "Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+      "created_at": "2026-11-30T14:34:30Z",
+      "first_seen": "2026-12-01",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "2611.38151"
+      ]
+    },
+    {
       "id": "1467950065",
       "name": "subclip-app/community-video-editing-skills",
       "url": "https://github.com/subclip-app/community-video-editing-skills",
@@ -1661,6 +1817,20 @@
       "license_name": "",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1477807327",
+      "name": "sunny-udp-658/Consecutive-Action-Chunks-Project",
+      "url": "https://github.com/sunny-udp-658/Consecutive-Action-Chunks-Project",
+      "description": "Project page for Consecutive Action Chunks Generation for Vision-Language-Action Models",
+      "created_at": "2026-11-30T12:10:40Z",
+      "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
       ],
       "paper_ids": []
     },
@@ -1833,6 +2003,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1479017070",
+      "name": "Visual-AI/splat4d-code",
+      "url": "https://github.com/Visual-AI/splat4d-code",
+      "description": "Diffusion-Enhanced 4D Gaussian Splatting for Temporally and Spatially Consistent 4D Content Creation",
+      "created_at": "2026-12-01T08:22:51Z",
+      "first_seen": "2026-12-01",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "动态重建"
       ],
       "paper_ids": []
     },
@@ -2066,6 +2250,69 @@
   ],
   "events": [
     {
+      "id": "repo:1479017070",
+      "repository_id": "1479017070",
+      "kind": "new",
+      "date": "2026-12-01T08:22:51Z",
+      "first_seen": "2026-12-01",
+      "title": "Visual-AI/splat4d-code",
+      "url": "https://github.com/Visual-AI/splat4d-code"
+    },
+    {
+      "id": "repo:1478131482",
+      "repository_id": "1478131482",
+      "kind": "new",
+      "date": "2026-11-30T16:35:05Z",
+      "first_seen": "2026-12-01",
+      "title": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa"
+    },
+    {
+      "id": "repo:1477980031",
+      "repository_id": "1477980031",
+      "kind": "new",
+      "date": "2026-11-30T14:34:30Z",
+      "first_seen": "2026-12-01",
+      "title": "Steller-Chen/VideoRSI-code",
+      "url": "https://github.com/Steller-Chen/VideoRSI-code"
+    },
+    {
+      "id": "repo:1477818698",
+      "repository_id": "1477818698",
+      "kind": "new",
+      "date": "2026-11-30T12:21:02Z",
+      "first_seen": "2026-12-01",
+      "title": "runnerhdh/runnerhdh.github.io",
+      "url": "https://github.com/runnerhdh/runnerhdh.github.io"
+    },
+    {
+      "id": "repo:1477807327",
+      "repository_id": "1477807327",
+      "kind": "new",
+      "date": "2026-11-30T12:10:40Z",
+      "first_seen": "2026-12-01",
+      "title": "sunny-udp-658/Consecutive-Action-Chunks-Project",
+      "url": "https://github.com/sunny-udp-658/Consecutive-Action-Chunks-Project"
+    },
+    {
+      "id": "repo:1477591441",
+      "repository_id": "1477591441",
+      "kind": "new",
+      "date": "2026-11-30T08:48:13Z",
+      "first_seen": "2026-12-01",
+      "title": "quantskills/agent-world-model-scientist",
+      "url": "https://github.com/quantskills/agent-world-model-scientist"
+    },
+    {
+      "id": "repo:1477567314",
+      "repository_id": "1477567314",
+      "kind": "new",
+      "date": "2026-11-30T08:24:25Z",
+      "first_seen": "2026-12-01",
+      "title": "kj-chen666/Awesome-Code-World-Models",
+      "url": "https://github.com/kj-chen666/Awesome-Code-World-Models"
+    },
+    {
       "id": "release:462532106",
       "repository_id": "1474407115",
       "kind": "release",
@@ -2138,6 +2385,24 @@
       "url": "https://github.com/itsmetamike/mono-4dgs"
     },
     {
+      "id": "repo:1474604675",
+      "repository_id": "1474604675",
+      "kind": "new",
+      "date": "2026-11-27T15:32:57Z",
+      "first_seen": "2026-12-01",
+      "title": "erentufekli/premiere-pro-for-windows",
+      "url": "https://github.com/erentufekli/premiere-pro-for-windows"
+    },
+    {
+      "id": "repo:1474601086",
+      "repository_id": "1474601086",
+      "kind": "new",
+      "date": "2026-11-27T15:29:29Z",
+      "first_seen": "2026-12-01",
+      "title": "Ireneanswer/filmora-license-short-video-studio",
+      "url": "https://github.com/Ireneanswer/filmora-license-short-video-studio"
+    },
+    {
       "id": "release:460751849",
       "repository_id": "1474407115",
       "kind": "release",
@@ -2178,6 +2443,15 @@
       "first_seen": "2026-11-28",
       "title": "shreeyyaa/Text_to_image",
       "url": "https://github.com/shreeyyaa/Text_to_image"
+    },
+    {
+      "id": "repo:1474127793",
+      "repository_id": "1474127793",
+      "kind": "new",
+      "date": "2026-11-27T07:41:42Z",
+      "first_seen": "2026-12-01",
+      "title": "madman008qqas/PAGE",
+      "url": "https://github.com/madman008qqas/PAGE"
     },
     {
       "id": "repo:1473955004",
@@ -2241,6 +2515,15 @@
       "first_seen": "2026-11-29",
       "title": "PedroMarinhoDev/ComfyUI-Nemotron-Image",
       "url": "https://github.com/PedroMarinhoDev/ComfyUI-Nemotron-Image"
+    },
+    {
+      "id": "repo:1472235967",
+      "repository_id": "1472235967",
+      "kind": "new",
+      "date": "2026-11-25T19:14:29Z",
+      "first_seen": "2026-12-01",
+      "title": "GSS789666/Contact-Recovery-and-Route-Compliance-after-Mid-Execution-Object-Replacement-in-VLA-Control",
+      "url": "https://github.com/GSS789666/Contact-Recovery-and-Route-Compliance-after-Mid-Execution-Object-Replacement-in-VLA-Control"
     },
     {
       "id": "release:458337308",

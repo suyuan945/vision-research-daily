@@ -1,0 +1,95 @@
+{
+  "title": "视觉研究重点论文精选：流式视频语义规划与可执行世界模型",
+  "summary": "本期从近24小时的 arXiv 视觉记录中筛选出6篇重点论文，覆盖流式交互视频生成、具身4D世界模型、人体锚定的相机可控生成、可执行代码世界模型、动态高斯重建不确定性与SfM条件化三维几何基础模型。各方向最多入选2篇，未纳入方向不做补充。所有证据均来自摘要记录，代码与指标细节以未核实或摘要原文为限。",
+  "tags": [
+    "视频生成",
+    "世界模型",
+    "可控生成",
+    "三维几何",
+    "高斯渲染",
+    "动态重建",
+    "几何基础模型"
+  ],
+  "highlights": [
+    "Semantic Forcing 用语言模型规划语义演化再交给因果扩散渲染，缓解跨事件跳变与事件内重复。",
+    "LoopCA 以双流循环扩散共享主干，联合生成RGB与点图并统一相机-动作控制。",
+    "AnchorMan 用人体网格作为相机控制的几何锚点，针对人为主体的视角不一致问题。",
+    "NavCWM 将语义路径规划与视觉渲染解耦，通过可执行3D场景代码驱动冻结生成器或3DGS。",
+    "Foresight 为已训练动态高斯泼溅提供逐像素渲染误差方差的后验估计。",
+    "Scaffold3D 将SfM点令牌注入前馈点图预测器以改善全局几何一致性。"
+  ],
+  "markdown": "## Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation\n[arXiv](https://arxiv.org/abs/2611.41909)\n研究问题：流式交互视频生成需要用户连续指令驱动叙事演化，但现有因果视频扩散模型在跨事件衔接与事件内行为上常出现不合理跳变和重复，缺乏显式语义推理与长程规划。方法：将高层语义演化建模接入因果视频合成，由自回归语言模型规划器持续预测时空对齐的视觉语义令牌，并用上下文感知链式推理衔接新指令与已生成内容；因果扩散Transformer渲染器以流式语义为条件合成视频块，并用语义引导的记忆检索维持长程一致性。差异证据：摘要称在语义连贯性、指令遵循和视觉质量上优于现有流式方法，并构建了含2.5M单事件与245K多事件视频的EventVid数据集。适用场景：交互式叙事、用户逐段引导的长视频内容创作。限制与复现：摘要未给具体量化指标、推理延迟与显存开销；代码状态未核实。\n\n## LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control\n[arXiv](https://arxiv.org/abs/2611.41903)\n研究问题：具身智能需要预测动作与相机如何共同改变世界，联合外观-几何的4D世界模型却因深度堆叠带来参数与延迟膨胀，且动作与相机属异质模态、缺乏统一对齐。方法：采用循环双流扩散Transformer，共享主干分别生成RGB视频与点图，以停止梯度的侧向连接把RGB上下文传给几何流；逻辑深度特定条件化与多出口监督降低主干参数并支持可调推理深度。差异证据：摘要强调在广义相机-动作控制下兼顾效率与精度，并提及将相机参数和机器人运动渲染到共享像素网格。适用场景：机器人策略训练的数据生成与学习型模拟器。限制与复现：摘要未披露具体基准数值和真实机器人部署结果；代码状态未核实。\n\n## Anchor the Man, Move the Camera\n[arXiv](https://arxiv.org/abs/2611.41760)\n研究问题：当人物是画面主体时，相机可控视频生成常出现人体与背景相机变化不一致、人体结构或运动扭曲，原因在于隐式相机表示歧义或显式几何估计不准。方法：AnchorMan 以人体为几何锚点，从首帧重建人体网格并分别沿源轨迹与目标轨迹渲染，用成对渲染表达相对视角变化而不依赖未知场景尺度，还能补出源视频未展示的身体侧面；把固定网格换成姿态网格序列即扩展到运动控制，并蒸馏出可接收更新相机指令的因果变体。差异证据：摘要称在相机控制基准上取得最高联合成功率。适用场景：人物主体视频的虚拟重拍与视角编辑。限制与复现：摘要未给具体成功率数值与比较对象明细；代码状态未核实。\n\n## Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering\n[arXiv](https://arxiv.org/abs/2611.41729)\n研究问题：具身导航的世界模型常把空间状态与视觉外观耦合在像素或潜空间推演中，导致模式坍缩与跨域泛化不足。方法：NavCWM 是免训练框架，用可执行3D场景代码解耦语义规划与渲染；代码前端依据历史自视角观测和语言指令合成场景程序，并对照观测视觉精修，再规划无碰撞路径；后端可切换为结构化代理引导的冻结视频生成器或3D高斯泼溅直接新视角合成。差异证据：在Target-Bench上把冻结视频渲染器加权总分从0.277提升到0.503，称达到免训练最优并超过微调参考，且场景代码与代理可零样本迁移到两个附加场景。适用场景：室内语义目标导航与免训练世界模型部署。限制与复现：依赖场景代码合成的稳定性，摘要未给失败案例分析；代码状态未核实。\n\n## Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times\n[arXiv](https://arxiv.org/abs/2611.41353)\n研究问题：动态高斯泼溅可在任意视角与时刻渲染已捕获事件，但新视角与新时刻没有真值可评估渲染误差，应用需要事先知道何处、多大程度出错。方法：Foresight 是后验方法，针对已训练的动态模型估计逐像素渲染误差方差；受回归预测区间启发，将训练视角上观测到的误差乘以1加杠杆量，杠杆量刻画训练视角对新渲染约束之弱，并用一个留出相机进行校准。差异证据：摘要称在密集/稀疏相机阵列、单目捕获与未来帧共五种设置、不同主干家族上定位误差区域。适用场景：自由视角回放、体积视频质量预警。限制与复现：摘要未给出校准后误差与真值的一致性数值；代码状态未核实。\n\n## Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction\n[arXiv](https://arxiv.org/abs/2611.41905)\n研究问题：前馈多视图重建虽快但局部不准、跨视图几何不一致；SfM通过对应过滤与优化提供相机位姿与3D点，是全局一致信号。方法：Scaffold3D 把与图像块对齐的SfM点令牌注入成对前馈点图预测器，在保留图像令牌推理的同时用显式SfM结构条件化稠密预测；由于预测的是局部帧成对点图，再用全局对齐和SfM锚定项融合。差异证据：在ScanNet++、ETH3D、Tanks&Temples及域外MV-dVRK上整体优于前馈重建、点令牌传播、深度补全基线和几何条件化模型，在4D-DRESS上具竞争力，低重叠场景增益尤为明显。适用场景：多视图稠密重建与SfM可用时的几何增强。限制与复现：依赖SfM质量，摘要未给推理开销与失败边界；代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2611.41909",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+      "url": "https://arxiv.org/abs/2611.41909",
+      "published": "2026-11-30T18:59:50Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2611.41903",
+      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+      "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint appearance-geometry generation increases both parameters and latency with depth, making deployment on robots costly. Second, generalized camera-action control remains challenging, as actions and cameras are heterogeneous modalities lacking unified alignment. We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized camera-action control. LoopCA jointly generates RGB videos and pointmaps through dual streams that share a backbone, using stop-gradient laterals to pass RGB context to geometry. A looped core with logical-depth-specific conditioning and multi-exit supervision reduces backbone parameters and enables adjustable inference depth for lower latency. We render camera parameters and robot motion onto a shared pixel grid as",
+      "url": "https://arxiv.org/abs/2611.41903",
+      "published": "2026-11-30T18:59:29Z",
+      "topics": [
+        "视频生成",
+        "世界模型",
+        "多模态 / 具身视觉"
+      ]
+    },
+    {
+      "id": "2611.41760",
+      "title": "Anchor the Man, Move the Camera",
+      "summary": "Existing camera-controlled video generation methods often fail when a person is the main subject. Due to the ambiguous implicit camera representation or inaccurate explicit geometry estimation, the generated video often displays incoherent camera changes between the human and the background, as well as distorted human structure or motion. We introduce AnchorMan, a video-to-video method that uses the human body as a geometric anchor for camera control. Given a source video and a target camera trajectory, we reconstruct a body mesh from the first frame and render it along the estimated source trajectory and the requested target trajectory. The paired renderings specify the viewpoint change relative to the subject, independent of the unknown scene scale, and supply body geometry for sides the source never shows. Replacing the fixed mesh with a sequence of posed meshes extends the same condition to motion control. We train a bidirectional model on synthetic renderings and real captures, and distill a causal variant that accepts updated camera commands as it generates successive chunks. On an extensive camera-control benchmark, AnchorMan achieves the highest joint success rate across ca",
+      "url": "https://arxiv.org/abs/2611.41760",
+      "published": "2026-11-30T18:00:46Z",
+      "topics": [
+        "视频生成",
+        "可控生成",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2611.41729",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "summary": "Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front end synthesizes and visually refines a scene program against observed views before planning a collision-free path toward the instructed target. This code front end drives two interchangeable back ends: frozen video generators guided by structural proxies and 3D Gaussian Splatting for direct novel-view synthesis. In benchmark evaluation on Target-Bench, NavCWM lifts a frozen video renderer from 0.277 to 0.503 in weighted overall score, achieving state-of-the-art training-free performance and surpassing the fine-tuned reference. The same scene code and proxies also transfer zero-shot to two addit",
+      "url": "https://arxiv.org/abs/2611.41729",
+      "published": "2026-11-30T17:44:56Z",
+      "topics": [
+        "世界模型",
+        "高斯渲染",
+        "三维几何",
+        "多模态 / 具身视觉"
+      ]
+    },
+    {
+      "id": "2611.41353",
+      "title": "Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times",
+      "summary": "Dynamic Gaussian splatting renders a captured event from any viewpoint at any instant, enabling free-viewpoint replay and volumetric video. Its render quality varies by several decibels across viewpoints and time, yet at novel viewpoints and times no ground truth is available to assess it, so applications must estimate where, and by how much, a render is wrong before showing it. Post-hoc estimators of the rendering error exist for static scenes, and dynamic methods use uncertainty during training to improve the reconstruction; neither estimates the error of an already trained dynamic model. We therefore present Foresight, a post-hoc method that estimates the per-pixel variance of the rendering error of an already trained dynamic Gaussian splatting model at any viewpoint and time, even beyond the captured span. Inspired by regression prediction intervals, it multiplies the error observed on the training views by one plus a leverage, a measure of how poorly those views constrain a novel render, and calibrates the result on one held-out camera. In five settings, from dense and sparse rigs to monocular capture and future frames, each with a different backbone family, Foresight localize",
+      "url": "https://arxiv.org/abs/2611.41353",
+      "published": "2026-11-30T15:04:50Z",
+      "topics": [
+        "动态重建",
+        "高斯渲染"
+      ]
+    },
+    {
+      "id": "2611.41905",
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "summary": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-aligned SfM point tokens into a pairwise feed-forward pointmap predictor. Our approach preserves image-token reasoning while using explicit SfM structure to condition dense prediction. Because Scaffold3D predicts pairwise pointmaps in local frames, we fuse them with global alignment and an SfM anchoring term. Scaffold3D achieves stronger overall performance than feed-forward reconstruction models, point-token propagation, depth-completion baselines, and recent geometry-conditioned models on standard benchmarks (ScanNet++, ETH3D, and Tanks&Temples) and out-of-domain MV-dVRK, and is competitive on 4D-DRESS. On standard benchmarks, gains over point-token propagation are especially clear in low- and ",
+      "url": "https://arxiv.org/abs/2611.41905",
+      "published": "2026-11-30T18:59:36Z",
+      "topics": [
+        "三维几何",
+        "几何基础模型"
+      ]
+    }
+  ],
+  "date": "2026-12-01",
+  "kind": "自动生成 · 网页日报"
+}

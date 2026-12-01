@@ -5,7 +5,7 @@
     },
     "量子位": {
       "state": "ok",
-      "newest": "2026-11-29"
+      "newest": "2026-12-01"
     },
     "我爱计算机视觉": {
       "state": "ok",
@@ -19,6 +19,16 @@
     }
   },
   "articles": [
+    {
+      "account": "量子位",
+      "title": "世界模型学会“脑补”了：镜头被遮挡也能持续演化，5B模型STEVO-Bench总分第一｜NeurIPS'26",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247957804&idx=3&sn=8eb97f3d50c3511a26c14a8c3b73156c",
+      "date": "2026-12-01",
+      "tags": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "量子位",
       "title": "MEET2027第三批嘉宾亮相！",
