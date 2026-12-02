@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-01T19:43:50+08:00",
+  "checked_at": "2026-12-03T02:09:37+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -232,6 +232,20 @@
       "license_name": "MIT License",
       "topics": [
         "动态重建"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1480473905",
+      "name": "Arshadiqball/text-to-image-api",
+      "url": "https://github.com/Arshadiqball/text-to-image-api",
+      "description": "Text-to-image API check. A prompt and a size become a job id and a preview color.",
+      "created_at": "2026-12-02T08:58:53Z",
+      "first_seen": "2026-12-03",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -746,6 +760,20 @@
       "paper_ids": []
     },
     {
+      "id": "1477207488",
+      "name": "gemmechu/re2",
+      "url": "https://github.com/gemmechu/re2",
+      "description": "Re²: Refining Relit 3D Gaussian Splats",
+      "created_at": "2026-11-30T00:53:10Z",
+      "first_seen": "2026-12-03",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1471514318",
       "name": "ghost233lism/StateWeaver",
       "url": "https://github.com/ghost233lism/StateWeaver",
@@ -843,7 +871,16 @@
       "topics": [
         "世界模型"
       ],
-      "paper_ids": []
+      "paper_ids": [
+        "2105.04906",
+        "2301.08243",
+        "2404.08471",
+        "2411.04983",
+        "2511.08544",
+        "2602.01456",
+        "2603.19312",
+        "2608.22764"
+      ]
     },
     {
       "id": "1463273810",
@@ -1072,6 +1109,20 @@
       ]
     },
     {
+      "id": "1479524718",
+      "name": "kimanjea/lichtfeld-splatpipe-plugin",
+      "url": "https://github.com/kimanjea/lichtfeld-splatpipe-plugin",
+      "description": "SplatPipe 4DGS for LichtFeld Studio: moving (4D) Gaussian splats from 1-30 synced cameras, with a focus box, live training and MCP control",
+      "created_at": "2026-12-01T15:44:29Z",
+      "first_seen": "2026-12-03",
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "topics": [
+        "动态重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1469024573",
       "name": "Kingzein/WeaveVLA",
       "url": "https://github.com/Kingzein/WeaveVLA",
@@ -1172,6 +1223,20 @@
       "paper_ids": []
     },
     {
+      "id": "1475697369",
+      "name": "local-uncensored-ai/darknode-local-uncensored-ai",
+      "url": "https://github.com/local-uncensored-ai/darknode-local-uncensored-ai",
+      "description": "🧠 Free local AI agent for PC. Uncensored text, image & video generation (NSFW/18+ allowed). Based on Llama-3-8B. 100% offline, zero cloud. Windows & Linux.",
+      "created_at": "2026-11-28T15:04:33Z",
+      "first_seen": "2026-12-03",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1455794508",
       "name": "lonevetad/WorldModeler",
       "url": "https://github.com/lonevetad/WorldModeler",
@@ -1243,6 +1308,36 @@
         "视频编辑"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1479319565",
+      "name": "Maxlium/isaac-vla-lab",
+      "url": "https://github.com/Maxlium/isaac-vla-lab",
+      "description": "End-to-end Vision-Language-Action (VLA) manipulation benchmark connecting Isaac Sim 6.2 / Isaac Lab 3.0, cuRobo, LeRobot v0.6.1,  and SmolVLA.",
+      "created_at": "2026-12-01T13:01:22Z",
+      "first_seen": "2026-12-03",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1479573089",
+      "name": "may210297/FoMoVLA",
+      "url": "https://github.com/may210297/FoMoVLA",
+      "description": "[AAAI 2027] FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models",
+      "created_at": "2026-12-01T16:23:32Z",
+      "first_seen": "2026-12-03",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2607.14739"
+      ]
     },
     {
       "id": "1472768150",
@@ -1635,6 +1730,20 @@
       "paper_ids": []
     },
     {
+      "id": "1478886407",
+      "name": "SeaWork-Labs/text-to-image-prompt",
+      "url": "https://github.com/SeaWork-Labs/text-to-image-prompt",
+      "description": "把脑海里的画面，变成 AI 看得懂的专业提示词。不会写英文、不懂摄影术语，也能从一句想法出发，写出人物写真、角色设定、电影海报、产品展示、建筑场景和国风奇幻画面的提示词。内置 GPT Image、Midjourney（MJ）、Nano Banana、Seedream（即梦）、Qwen-Image（通义千问）和 Stable Diffusion 的专门写法，并提供可图等中文生图工具的通用写法。帮你补齐构图、人物动作、光线、色彩和材质，按目标工具整理成可复制使用的提示词；也能为换衣服、删物件、改背景等修图需求写清修改与保留要求。从随手一个灵感，到剧本里的整套人物与场景，让创意更容易落到画面上。本技能生成提示词，图片需在对应生图工具中生成。",
+      "created_at": "2026-12-01T06:11:15Z",
+      "first_seen": "2026-12-03",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1475781381",
       "name": "servercodesmall/uberduck-pro-2026",
       "url": "https://github.com/servercodesmall/uberduck-pro-2026",
@@ -1893,6 +2002,20 @@
       "paper_ids": []
     },
     {
+      "id": "1474774471",
+      "name": "ThotaSiddhika/Text-to-Image-Generator",
+      "url": "https://github.com/ThotaSiddhika/Text-to-Image-Generator",
+      "description": "A Django-based text-to-image generation application powered by Stable Diffusion and PyTorch.",
+      "created_at": "2026-11-27T18:23:31Z",
+      "first_seen": "2026-12-03",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1453933411",
       "name": "tianyi-star/4d_cattle",
       "url": "https://github.com/tianyi-star/4d_cattle",
@@ -2008,8 +2131,8 @@
     },
     {
       "id": "1479017070",
-      "name": "Visual-AI/splat4d-code",
-      "url": "https://github.com/Visual-AI/splat4d-code",
+      "name": "Visual-AI/splat4d",
+      "url": "https://github.com/Visual-AI/splat4d",
       "description": "Diffusion-Enhanced 4D Gaussian Splatting for Temporally and Spatially Consistent 4D Content Creation",
       "created_at": "2026-12-01T08:22:51Z",
       "first_seen": "2026-12-01",
@@ -2250,6 +2373,42 @@
   ],
   "events": [
     {
+      "id": "repo:1480473905",
+      "repository_id": "1480473905",
+      "kind": "new",
+      "date": "2026-12-02T08:58:53Z",
+      "first_seen": "2026-12-03",
+      "title": "Arshadiqball/text-to-image-api",
+      "url": "https://github.com/Arshadiqball/text-to-image-api"
+    },
+    {
+      "id": "repo:1479573089",
+      "repository_id": "1479573089",
+      "kind": "new",
+      "date": "2026-12-01T16:23:32Z",
+      "first_seen": "2026-12-03",
+      "title": "may210297/FoMoVLA",
+      "url": "https://github.com/may210297/FoMoVLA"
+    },
+    {
+      "id": "repo:1479524718",
+      "repository_id": "1479524718",
+      "kind": "new",
+      "date": "2026-12-01T15:44:29Z",
+      "first_seen": "2026-12-03",
+      "title": "kimanjea/lichtfeld-splatpipe-plugin",
+      "url": "https://github.com/kimanjea/lichtfeld-splatpipe-plugin"
+    },
+    {
+      "id": "repo:1479319565",
+      "repository_id": "1479319565",
+      "kind": "new",
+      "date": "2026-12-01T13:01:22Z",
+      "first_seen": "2026-12-03",
+      "title": "Maxlium/isaac-vla-lab",
+      "url": "https://github.com/Maxlium/isaac-vla-lab"
+    },
+    {
       "id": "repo:1479017070",
       "repository_id": "1479017070",
       "kind": "new",
@@ -2257,6 +2416,15 @@
       "first_seen": "2026-12-01",
       "title": "Visual-AI/splat4d-code",
       "url": "https://github.com/Visual-AI/splat4d-code"
+    },
+    {
+      "id": "repo:1478886407",
+      "repository_id": "1478886407",
+      "kind": "new",
+      "date": "2026-12-01T06:11:15Z",
+      "first_seen": "2026-12-03",
+      "title": "SeaWork-Labs/text-to-image-prompt",
+      "url": "https://github.com/SeaWork-Labs/text-to-image-prompt"
     },
     {
       "id": "repo:1478131482",
@@ -2313,6 +2481,15 @@
       "url": "https://github.com/kj-chen666/Awesome-Code-World-Models"
     },
     {
+      "id": "repo:1477207488",
+      "repository_id": "1477207488",
+      "kind": "new",
+      "date": "2026-11-30T00:53:10Z",
+      "first_seen": "2026-12-03",
+      "title": "gemmechu/re2",
+      "url": "https://github.com/gemmechu/re2"
+    },
+    {
       "id": "release:462532106",
       "repository_id": "1474407115",
       "kind": "release",
@@ -2364,6 +2541,15 @@
       "url": "https://github.com/servercodesmall/uberduck-pro-2026"
     },
     {
+      "id": "repo:1475697369",
+      "repository_id": "1475697369",
+      "kind": "new",
+      "date": "2026-11-28T15:04:33Z",
+      "first_seen": "2026-12-03",
+      "title": "local-uncensored-ai/darknode-local-uncensored-ai",
+      "url": "https://github.com/local-uncensored-ai/darknode-local-uncensored-ai"
+    },
+    {
       "id": "release:461335619",
       "repository_id": "1474407115",
       "kind": "release",
@@ -2383,6 +2569,15 @@
       "first_seen": "2026-11-28",
       "title": "itsmetamike/mono-4dgs",
       "url": "https://github.com/itsmetamike/mono-4dgs"
+    },
+    {
+      "id": "repo:1474774471",
+      "repository_id": "1474774471",
+      "kind": "new",
+      "date": "2026-11-27T18:23:31Z",
+      "first_seen": "2026-12-03",
+      "title": "ThotaSiddhika/Text-to-Image-Generator",
+      "url": "https://github.com/ThotaSiddhika/Text-to-Image-Generator"
     },
     {
       "id": "repo:1474604675",
