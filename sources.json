@@ -1,7 +1,19 @@
 {
   "github": {
     "topics": {
-      "动态重建": "\"4D Gaussian Splatting\"",
+      "动态重建": [
+        "\"dynamic scene reconstruction\"",
+        "\"dynamic novel view synthesis\""
+      ],
+      "4D 重建": [
+        "\"4D reconstruction\"",
+        "\"4D Gaussian Splatting\""
+      ],
+      "4D 生成": [
+        "\"4D generation\"",
+        "\"image-to-4D\"",
+        "\"text-to-4D\""
+      ],
       "高斯渲染": "\"3D Gaussian Splatting\"",
       "多视角重建": "\"multi-view reconstruction\"",
       "几何基础模型": "\"geometry foundation model\"",
@@ -13,7 +25,10 @@
       "多模态 / 具身视觉": "\"vision-language-action\""
     },
     "watch": {
-      "hustvl/4DGaussians": "动态重建",
+      "hustvl/4DGaussians": [
+        "动态重建",
+        "4D 重建"
+      ],
       "nerfstudio-project/gsplat": "高斯渲染",
       "graphdeco-inria/gaussian-splatting": "高斯渲染",
       "facebookresearch/vggt": "几何基础模型",
