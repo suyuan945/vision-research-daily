@@ -108,32 +108,36 @@ def collect(config, previous, now, days):
         matches[repo_id].add(topic)
         return True
 
-    for topic, query in config["topics"].items():
-        search = urlencode({
-            "q": f"{query} in:name,description fork:false archived:false is:public created:>={since.date()}",
-            "order": "desc",
-            "per_page": 15,
-        })
-        result = fetch("/search/repositories?" + search, topic)
-        if result is None:
-            continue
-        if result.get("incomplete_results"):
-            errors.append(topic)
-        items = [repo for repo in result["items"] if within_window(repo["created_at"], since, now)]
-        accepted = 0
-        for repo in items:
-            if not (repo.get("description") or "").strip():
+    for topic, queries in config["topics"].items():
+        for query in [queries] if isinstance(queries, str) else queries:
+            label = f"{topic} / {query}"
+            search = urlencode({
+                "q": f"{query} in:name,description fork:false archived:false is:public created:>={since.date()}",
+                "order": "desc",
+                "per_page": 15,
+            })
+            result = fetch("/search/repositories?" + search, label)
+            if result is None:
                 continue
-            if accepted == 4:
-                break
-            add(repo, topic)
-            accepted += 1
+            if result.get("incomplete_results"):
+                errors.append(label)
+            items = [repo for repo in result["items"] if within_window(repo["created_at"], since, now)]
+            accepted = 0
+            for repo in items:
+                if not (repo.get("description") or "").strip():
+                    continue
+                if accepted == 4:
+                    break
+                add(repo, topic)
+                accepted += 1
 
     watched_ids = set()
-    for name, topic in config["watch"].items():
+    for name, topics in config["watch"].items():
         repo = fetch("/repos/" + name, name)
-        if repo and add(repo, topic):
-            watched_ids.add(str(repo["id"]))
+        if repo:
+            for topic in [topics] if isinstance(topics, str) else topics:
+                if add(repo, topic):
+                    watched_ids.add(str(repo["id"]))
 
     for repo_id, repo in candidates.items():
         old = previous_repos.get(repo_id, {})
