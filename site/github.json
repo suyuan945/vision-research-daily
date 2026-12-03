@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T02:09:37+08:00",
+  "checked_at": "2026-12-03T23:11:05+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -178,6 +178,20 @@
       "paper_ids": []
     },
     {
+      "id": "1481512559",
+      "name": "Anda-he/PIVOT-CodeBase",
+      "url": "https://github.com/Anda-he/PIVOT-CodeBase",
+      "description": "PIVOT: Reference-Calibrated Progress from Vision–Language–Action Representations",
+      "created_at": "2026-12-03T01:42:46Z",
+      "first_seen": "2026-12-03",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1472432370",
       "name": "Apparitiongrefurnish/vegas-pro-edition",
       "url": "https://github.com/Apparitiongrefurnish/vegas-pro-edition",
@@ -350,6 +364,20 @@
       "paper_ids": [
         "2602.17659"
       ]
+    },
+    {
+      "id": "1474165730",
+      "name": "Brady-png/ParForce",
+      "url": "https://github.com/Brady-png/ParForce",
+      "description": "Particle Forcing for physics-aware video generation",
+      "created_at": "2026-11-27T08:22:24Z",
+      "first_seen": "2026-12-03",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1457235941",
@@ -640,6 +668,21 @@
       "license_name": "Apache License 2.0",
       "topics": [
         "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1478152565",
+      "name": "DSIMETRIC/offline-4d-reconstruction",
+      "url": "https://github.com/DSIMETRIC/offline-4d-reconstruction",
+      "description": "Scalable offline 4D scene reconstruction and ground-truth generation framework for autonomous driving, targeting multi-sensor fusion, SLAM, ego-motion estimation, dynamic scene reconstruction, Gaussian Splatting, and uncertainty-aware geometric validation.",
+      "created_at": "2026-11-30T16:51:12Z",
+      "first_seen": "2026-12-03",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "4D 重建",
+        "动态重建"
       ],
       "paper_ids": []
     },
@@ -953,12 +996,27 @@
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "topics": [
+        "4D 重建",
         "动态重建"
       ],
       "paper_ids": [
         "2310.08528",
         "2401.16416"
       ]
+    },
+    {
+      "id": "1477432760",
+      "name": "huzjie/tetra4d",
+      "url": "https://github.com/huzjie/tetra4d",
+      "description": "Feed-forward 4D reconstruction and tracking engine in pure Python (zero dependencies)",
+      "created_at": "2026-11-30T06:01:19Z",
+      "first_seen": "2026-12-03",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1452531582",
@@ -991,6 +1049,20 @@
       "paper_ids": []
     },
     {
+      "id": "1480907932",
+      "name": "iiiiiiiword/DCGS",
+      "url": "https://github.com/iiiiiiiword/DCGS",
+      "description": "[AAAI 2027] DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting.",
+      "created_at": "2026-12-02T15:15:41Z",
+      "first_seen": "2026-12-03",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1474601086",
       "name": "Ireneanswer/filmora-license-short-video-studio",
       "url": "https://github.com/Ireneanswer/filmora-license-short-video-studio",
@@ -1014,6 +1086,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "topics": [
+        "4D 重建",
         "动态重建"
       ],
       "paper_ids": []
@@ -1089,6 +1162,20 @@
       "paper_ids": []
     },
     {
+      "id": "1480854818",
+      "name": "jinchenma94/jinchenma-ai-video-editing",
+      "url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+      "description": "金尘马 AI 视频剪辑：从中文口播原片到纯字幕或暗黑科技风成片的一条龙 Agent Skill",
+      "created_at": "2026-12-02T14:33:45Z",
+      "first_seen": "2026-12-03",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1457732010",
       "name": "KhushiJ2911/microVLA",
       "url": "https://github.com/KhushiJ2911/microVLA",
@@ -1118,6 +1205,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "topics": [
+        "4D 重建",
         "动态重建"
       ],
       "paper_ids": []
@@ -2139,6 +2227,7 @@
       "license": "NOASSERTION",
       "license_name": "Other",
       "topics": [
+        "4D 重建",
         "动态重建"
       ],
       "paper_ids": []
@@ -2373,6 +2462,33 @@
   ],
   "events": [
     {
+      "id": "repo:1481512559",
+      "repository_id": "1481512559",
+      "kind": "new",
+      "date": "2026-12-03T01:42:46Z",
+      "first_seen": "2026-12-03",
+      "title": "Anda-he/PIVOT-CodeBase",
+      "url": "https://github.com/Anda-he/PIVOT-CodeBase"
+    },
+    {
+      "id": "repo:1480907932",
+      "repository_id": "1480907932",
+      "kind": "new",
+      "date": "2026-12-02T15:15:41Z",
+      "first_seen": "2026-12-03",
+      "title": "iiiiiiiword/DCGS",
+      "url": "https://github.com/iiiiiiiword/DCGS"
+    },
+    {
+      "id": "repo:1480854818",
+      "repository_id": "1480854818",
+      "kind": "new",
+      "date": "2026-12-02T14:33:45Z",
+      "first_seen": "2026-12-03",
+      "title": "jinchenma94/jinchenma-ai-video-editing",
+      "url": "https://github.com/jinchenma94/jinchenma-ai-video-editing"
+    },
+    {
       "id": "repo:1480473905",
       "repository_id": "1480473905",
       "kind": "new",
@@ -2427,6 +2543,15 @@
       "url": "https://github.com/SeaWork-Labs/text-to-image-prompt"
     },
     {
+      "id": "repo:1478152565",
+      "repository_id": "1478152565",
+      "kind": "new",
+      "date": "2026-11-30T16:51:12Z",
+      "first_seen": "2026-12-03",
+      "title": "DSIMETRIC/offline-4d-reconstruction",
+      "url": "https://github.com/DSIMETRIC/offline-4d-reconstruction"
+    },
+    {
       "id": "repo:1478131482",
       "repository_id": "1478131482",
       "kind": "new",
@@ -2479,6 +2604,15 @@
       "first_seen": "2026-12-01",
       "title": "kj-chen666/Awesome-Code-World-Models",
       "url": "https://github.com/kj-chen666/Awesome-Code-World-Models"
+    },
+    {
+      "id": "repo:1477432760",
+      "repository_id": "1477432760",
+      "kind": "new",
+      "date": "2026-11-30T06:01:19Z",
+      "first_seen": "2026-12-03",
+      "title": "huzjie/tetra4d",
+      "url": "https://github.com/huzjie/tetra4d"
     },
     {
       "id": "repo:1477207488",
@@ -2638,6 +2772,15 @@
       "first_seen": "2026-11-28",
       "title": "shreeyyaa/Text_to_image",
       "url": "https://github.com/shreeyyaa/Text_to_image"
+    },
+    {
+      "id": "repo:1474165730",
+      "repository_id": "1474165730",
+      "kind": "new",
+      "date": "2026-11-27T08:22:24Z",
+      "first_seen": "2026-12-03",
+      "title": "Brady-png/ParForce",
+      "url": "https://github.com/Brady-png/ParForce"
     },
     {
       "id": "repo:1474127793",
