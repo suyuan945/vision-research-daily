@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T23:11:05+08:00",
+  "checked_at": "2026-12-04T06:05:34+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -1832,6 +1832,20 @@
       "paper_ids": []
     },
     {
+      "id": "1479146654",
+      "name": "SeaWork-Labs/text-to-image1",
+      "url": "https://github.com/SeaWork-Labs/text-to-image1",
+      "description": "【罗斯蒙德·出品】资讯文转图。一篇资讯、活动介绍或宣传文案，配图从挑风格到过合规一次做完——先判定内容类型（会议论坛、活动推广、产品发布、招聘、公益志愿、节日节气、政策解读、培训学习、企业文化、产业科技等），抽取画面主体、场景、道具与情绪基调，按活动标识确定性锁定一套风格与配色，保证同一活动下多张图风格统一；产出 3-5 张构图互不重复的候选分镜，每张带中英双语提示词与负向提示词并附原文溯源依据。进入生成前逐条扫描侵权风险：命中品牌商标、受版权保护的卡通影视形象、在世艺术家个人风格、真实人物姓名与肖像、敏感内容即中止并给出替换建议，原文提到的品牌与 IP 单列为画面必须回避清单。生成后自动登记溯源台账并渲染成配图图册，供运营挑图、法务抽查。触发词：资讯配图、文生图、AI 配图、活动配图、文章",
+      "created_at": "2026-12-01T10:22:29Z",
+      "first_seen": "2026-12-04",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1475781381",
       "name": "servercodesmall/uberduck-pro-2026",
       "url": "https://github.com/servercodesmall/uberduck-pro-2026",
@@ -2462,6 +2476,18 @@
   ],
   "events": [
     {
+      "id": "release:468197264",
+      "repository_id": "1478131482",
+      "kind": "release",
+      "date": "2026-12-03T18:50:25Z",
+      "first_seen": "2026-12-04",
+      "title": "CleanJepa 0.1.0",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/HappyFox001/CleanJepa/releases/tag/v0.1.0"
+    },
+    {
       "id": "repo:1481512559",
       "repository_id": "1481512559",
       "kind": "new",
@@ -2523,6 +2549,15 @@
       "first_seen": "2026-12-03",
       "title": "Maxlium/isaac-vla-lab",
       "url": "https://github.com/Maxlium/isaac-vla-lab"
+    },
+    {
+      "id": "repo:1479146654",
+      "repository_id": "1479146654",
+      "kind": "new",
+      "date": "2026-12-01T10:22:29Z",
+      "first_seen": "2026-12-04",
+      "title": "SeaWork-Labs/text-to-image1",
+      "url": "https://github.com/SeaWork-Labs/text-to-image1"
     },
     {
       "id": "repo:1479017070",
