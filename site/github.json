@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T06:05:34+08:00",
+  "checked_at": "2026-12-04T19:30:44+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -44,6 +44,22 @@
         "动态重建"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1482955970",
+      "name": "agelosk/dynmf2",
+      "url": "https://github.com/agelosk/dynmf2",
+      "description": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation",
+      "created_at": "2026-12-04T03:07:40Z",
+      "first_seen": "2026-12-04",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": [
+        "2611.34931"
+      ]
     },
     {
       "id": "1451428480",
@@ -644,6 +660,20 @@
       "paper_ids": []
     },
     {
+      "id": "1482842426",
+      "name": "djksh-dgi/SplatForge-3DGS-Studio",
+      "url": "https://github.com/djksh-dgi/SplatForge-3DGS-Studio",
+      "description": "Zero-dependency, CUDA-free local desktop studio for 3D Gaussian Splatting (COLMAP + Brush Vulkan + WebGL2)",
+      "created_at": "2026-12-04T00:37:24Z",
+      "first_seen": "2026-12-04",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1456312458",
       "name": "DouglasLafortune7668/virtual-card-usdt-world-models-embodied-ai-sim-vcc",
       "url": "https://github.com/DouglasLafortune7668/virtual-card-usdt-world-models-embodied-ai-sim-vcc",
@@ -1063,6 +1093,22 @@
       "paper_ids": []
     },
     {
+      "id": "1482921904",
+      "name": "illimit3/stage-robotics",
+      "url": "https://github.com/illimit3/stage-robotics",
+      "description": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+      "created_at": "2026-12-04T02:25:27Z",
+      "first_seen": "2026-12-04",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2611.35981"
+      ]
+    },
+    {
       "id": "1474601086",
       "name": "Ireneanswer/filmora-license-short-video-studio",
       "url": "https://github.com/Ireneanswer/filmora-license-short-video-studio",
@@ -1158,6 +1204,20 @@
       "license_name": "",
       "topics": [
         "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1483068600",
+      "name": "jidaivita/traceable-vla-adaptation",
+      "url": "https://github.com/jidaivita/traceable-vla-adaptation",
+      "description": "Traceable Adaptation and Deployment of Vision-Language-Action Policies",
+      "created_at": "2026-12-04T05:30:08Z",
+      "first_seen": "2026-12-04",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "多模态 / 具身视觉"
       ],
       "paper_ids": []
     },
@@ -1264,6 +1324,22 @@
         "2611.28878",
         "2611.31803",
         "2611.32445"
+      ]
+    },
+    {
+      "id": "1478221865",
+      "name": "KlingAIResearch/Semantic-Forcing",
+      "url": "https://github.com/KlingAIResearch/Semantic-Forcing",
+      "description": "Official repository for \"Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation\"",
+      "created_at": "2026-11-30T17:45:38Z",
+      "first_seen": "2026-12-04",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "2611.41909"
       ]
     },
     {
@@ -1514,6 +1590,22 @@
       ]
     },
     {
+      "id": "1481661020",
+      "name": "naver-ai/seoul-world-model-2",
+      "url": "https://github.com/naver-ai/seoul-world-model-2",
+      "description": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "created_at": "2026-12-03T04:53:09Z",
+      "first_seen": "2026-12-04",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.05086"
+      ]
+    },
+    {
       "id": "683223775",
       "name": "nerfstudio-project/gsplat",
       "url": "https://github.com/nerfstudio-project/gsplat",
@@ -1724,6 +1816,20 @@
       "license_name": "",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1482908522",
+      "name": "richenren/text-to-image",
+      "url": "https://github.com/richenren/text-to-image",
+      "description": "通过的AI生图模板，适合大多数通用情况。",
+      "created_at": "2026-12-04T02:07:43Z",
+      "first_seen": "2026-12-04",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -2476,6 +2582,75 @@
   ],
   "events": [
     {
+      "id": "release:468858070",
+      "repository_id": "1474407115",
+      "kind": "release",
+      "date": "2026-12-04T08:11:35Z",
+      "first_seen": "2026-12-04",
+      "title": "Drawing Studio v1.0.48",
+      "version": "v1.0.48",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/TizenryA/drawing-studio-release/releases/tag/v1.0.48"
+    },
+    {
+      "id": "repo:1483068600",
+      "repository_id": "1483068600",
+      "kind": "new",
+      "date": "2026-12-04T05:30:08Z",
+      "first_seen": "2026-12-04",
+      "title": "jidaivita/traceable-vla-adaptation",
+      "url": "https://github.com/jidaivita/traceable-vla-adaptation"
+    },
+    {
+      "id": "repo:1482955970",
+      "repository_id": "1482955970",
+      "kind": "new",
+      "date": "2026-12-04T03:07:40Z",
+      "first_seen": "2026-12-04",
+      "title": "agelosk/dynmf2",
+      "url": "https://github.com/agelosk/dynmf2"
+    },
+    {
+      "id": "repo:1482921904",
+      "repository_id": "1482921904",
+      "kind": "new",
+      "date": "2026-12-04T02:25:27Z",
+      "first_seen": "2026-12-04",
+      "title": "illimit3/stage-robotics",
+      "url": "https://github.com/illimit3/stage-robotics"
+    },
+    {
+      "id": "repo:1482908522",
+      "repository_id": "1482908522",
+      "kind": "new",
+      "date": "2026-12-04T02:07:43Z",
+      "first_seen": "2026-12-04",
+      "title": "richenren/text-to-image",
+      "url": "https://github.com/richenren/text-to-image"
+    },
+    {
+      "id": "release:468562124",
+      "repository_id": "1474407115",
+      "kind": "release",
+      "date": "2026-12-04T01:25:23Z",
+      "first_seen": "2026-12-04",
+      "title": "Drawing Studio v1.0.47",
+      "version": "v1.0.47",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/TizenryA/drawing-studio-release/releases/tag/v1.0.47"
+    },
+    {
+      "id": "repo:1482842426",
+      "repository_id": "1482842426",
+      "kind": "new",
+      "date": "2026-12-04T00:37:24Z",
+      "first_seen": "2026-12-04",
+      "title": "djksh-dgi/SplatForge-3DGS-Studio",
+      "url": "https://github.com/djksh-dgi/SplatForge-3DGS-Studio"
+    },
+    {
       "id": "release:468197264",
       "repository_id": "1478131482",
       "kind": "release",
@@ -2486,6 +2661,15 @@
       "prerelease": false,
       "weights": [],
       "url": "https://github.com/HappyFox001/CleanJepa/releases/tag/v0.1.0"
+    },
+    {
+      "id": "repo:1481661020",
+      "repository_id": "1481661020",
+      "kind": "new",
+      "date": "2026-12-03T04:53:09Z",
+      "first_seen": "2026-12-04",
+      "title": "naver-ai/seoul-world-model-2",
+      "url": "https://github.com/naver-ai/seoul-world-model-2"
     },
     {
       "id": "repo:1481512559",
@@ -2576,6 +2760,15 @@
       "first_seen": "2026-12-03",
       "title": "SeaWork-Labs/text-to-image-prompt",
       "url": "https://github.com/SeaWork-Labs/text-to-image-prompt"
+    },
+    {
+      "id": "repo:1478221865",
+      "repository_id": "1478221865",
+      "kind": "new",
+      "date": "2026-11-30T17:45:38Z",
+      "first_seen": "2026-12-04",
+      "title": "KlingAIResearch/Semantic-Forcing",
+      "url": "https://github.com/KlingAIResearch/Semantic-Forcing"
     },
     {
       "id": "repo:1478152565",

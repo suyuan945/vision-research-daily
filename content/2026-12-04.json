@@ -1,0 +1,56 @@
+{
+  "title": "视觉研究论文日报：动态重建、世界模型与可控生成进展",
+  "summary": "本期从近24小时arXiv记录中筛选3篇视觉重点论文，分别聚焦单目动态4D重建、相机条件视图生成与流式世界模型长期一致性。GAMMA在单目视频上实现前馈4D高斯重建，但未说明同步多视图与标定条件；ViewNeXt通过保留冻结视频扩散主干、改进条件路由实现稀疏视图与连续轨迹NVS，无需显式几何；Nostos以视图对齐的投影记忆提升流式世界模型的重访一致性。三篇均报告生成或重建指标提升，但代码与复现状态尚未核实，需独立验证。",
+  "tags": [
+    "4D重建",
+    "视频生成",
+    "世界模型",
+    "可控生成",
+    "高斯渲染"
+  ],
+  "highlights": [
+    "GAMMA从单目视频前馈重建4D高斯，支持动态新视图实时渲染，但同步与标定条件未核实。",
+    "ViewNeXt证明冻结视频扩散模型已具内容迁移能力，仅补相机控制即可统一稀疏视图与连续轨迹NVS。",
+    "Nostos用仅0.115%可训练参数加入投影记忆，改善流式世界模型重访背景一致性。"
+  ],
+  "markdown": "## GAMMA: 单目视频的前馈4D高斯重建\n\n[arXiv](https://arxiv.org/abs/2612.04905)\n\n**研究问题**：多数动态场景建模依赖多视图视频或逐场景优化，GAMMA试图从单目视频直接预测4D高斯，实现无需逐场景优化的实时动态新视图合成。\n\n**方法与证据**：GAMMA学习统一的4D场景表示，在一次前向中联合估计时间一致的几何、外观与运动；训练混合合成与真实视频。论文声称在重建保真度与效率上优于现有方法，并支持时间步与局部视角的交互式渲染。但来源未说明输入是否为同步多视角、相机标定方式与同步条件，此处标注未核实；单目视频本身不提供同步多机位观测，若训练或评测使用多视图数据需以原文为准。\n\n**适用场景与限制**：适用于AR/VR、具身感知等需要单目输入快速重建动态场景的应用。限制包括单目固有的深度与运动歧义、快速运动或遮挡下的轨迹漂移；训练数据混合与评测细节需核查。复现状态：未提供代码链接，标注未核实。\n\n## ViewNeXt: 基于视频扩散的相机条件视图合成\n\n[arXiv](https://arxiv.org/abs/2612.06207)\n\n**研究问题**：预训练视频扩散模型为NVS提供强先验，但现有改造依赖显式3D几何或侵入式条件，可能破坏主干原生表示。论文提出“保留冻结主干已擅长的内容，只训练其缺失部分”。\n\n**方法与证据**：探测发现冻结视频模型已能把参考视图内容迁移到目标视图，缺的是精确相机控制。作者分析现有条件范式的相机控制保真度，提出将条件信号准确路由到目标帧的架构，使单一模型同时处理稀疏视图与连续轨迹NVS，并在多基准报告更优感知质量与更准确相机控制；训练课程约650 GPU小时。该工作具备相机条件与跨视角一致性证据，可用于补视角监督或几何优化。限制：未显式几何条件下，大视角变化可能产生不一致；感知指标不等于几何精度。复现状态：未提供代码链接，标注未核实。\n\n## Nostos: 流式世界生成中的场所永久性\n\n[arXiv](https://arxiv.org/abs/2612.04759)\n\n**研究问题**：交互式视频世界模型在长期探索后返回先前视点，场景常发生漂移，缺乏“场所永久性”。作者提出视图对齐的投影记忆，为流式视频DiT增加仅0.115%可训练参数，不修改主干或KV缓存。\n\n**方法与证据**：每个片段按3D视锥重叠检索近期与长滞后过去视图，在像素空间 warp 到当前相机并重新编码；通过因果可靠性线索与静态表面先验，用Null-slot交叉注意力保留静态结构、保持前景运动；仅在高噪声去噪步施加条件，低噪声步避免单目warp误差导致纹理模糊。论文报告重访背景一致性提升，但未说明是否使用同步多视图采集与相机标定，相关条件标注未核实。\n\n**适用场景与限制**：适用于交互式视频世界模型、长时探索与重访。限制包括单目 warp 误差、长滞后检索遮挡与动态主体干扰；依赖3D视锥重叠，相机位姿质量影响效果。复现状态：未提供代码链接，标注未核实。\n\n**筛选说明**：本期优先覆盖4D重建、相机条件生成与世界模型三个方向；同步稀疏多视角动态重建候选在近24小时来源中缺少明确同步与标定说明，未强行编造。所有论文的代码与复现状态均未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.04905",
+      "title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+      "summary": "We present GAMMA, a feed-forward model that reconstructs 4D Gaussian Splatting from monocular videos, enabling dynamic novel view synthesis in real-time. Most existing approaches for dynamic scene modeling require multi-view videos as input or costly per-scene optimization. In contrast, GAMMA learns a unified 4D scene representation from monocular videos and directly predicts 4D Gaussian primitives within seconds. The key insight of GAMMA lies in its unified Gaussian reconstruction model, which jointly estimates temporally consistent geometry, appearance, and motion from the input video. We train GAMMA on a mixture of synthetic and real-world videos, and it reconstructs an input clip in a single forward pass without per-scene optimization. The reconstructed GAMMA representation supports interactive scene exploration via real-time rendering across timesteps and local viewpoints. Extensive experiments demonstrate that GAMMA outperforms existing methods in both reconstruction fidelity and efficiency. Project Page: https://weiqi-zhang.github.io/GAMMA",
+      "url": "https://arxiv.org/abs/2612.04905",
+      "published": "2026-12-03T03:26:14Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "高斯渲染",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.06207",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further sub",
+      "url": "https://arxiv.org/abs/2612.06207",
+      "published": "2026-12-03T18:18:46Z",
+      "topics": [
+        "视频生成",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.04759",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and long-lag past views by 3D frustum overlap, warps them into the live camera in pixel space, and re-encodes them with causal reliability cues. Simply injecting warped views would drag moving subjects back to past poses. Instead, a reader trained on causal past prefixes uses a static-surface prior and Null-slotted cross-attention to reuse static structure and keep foreground actors coherent and moving. Conditioning only the high-noise denoising steps anchors coarse 3D layout, while unconditioned low-noise steps avoid blurring fine texture under monocular warp errors. Nostos raises revisit backgrou",
+      "url": "https://arxiv.org/abs/2612.04759",
+      "published": "2026-12-03T00:20:18Z",
+      "topics": [
+        "视频生成",
+        "世界模型"
+      ]
+    }
+  ],
+  "date": "2026-12-04",
+  "kind": "自动生成 · 网页日报"
+}
