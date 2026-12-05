@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T19:30:44+08:00",
+  "checked_at": "2026-12-05T12:14:44+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -350,6 +350,20 @@
       "paper_ids": [
         "2611.33682"
       ]
+    },
+    {
+      "id": "1483485528",
+      "name": "BIT-MSense/CHARME4D",
+      "url": "https://github.com/BIT-MSense/CHARME4D",
+      "description": "Official repository for CHARME4D: Coupling Human Appearance and Reference Motion for Evaluating 4D Reconstruction",
+      "created_at": "2026-12-04T12:38:16Z",
+      "first_seen": "2026-12-05",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1466778426",
@@ -1373,6 +1387,20 @@
       ]
     },
     {
+      "id": "1476583242",
+      "name": "Leo10196/UAV-Navigation-in-Urban-Environments-Using-Vision-Language-Action-Models",
+      "url": "https://github.com/Leo10196/UAV-Navigation-in-Urban-Environments-Using-Vision-Language-Action-Models",
+      "description": "My Undergraduate Graduation Project: instruction-following UAV navigation in the CARLA-Air simulator with OpenFly-Agent (a 7B VLA model for VLN). A continuous flight layer cuts time per action from 12.6 s to 9.0 s, and a LoRA trained on teacher and DAgger flights raises test success from 10.3% to 63.3%.",
+      "created_at": "2026-11-29T12:12:03Z",
+      "first_seen": "2026-12-05",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1465732238",
       "name": "liming0724/Auto-RTL-4DGS-EDA",
       "url": "https://github.com/liming0724/Auto-RTL-4DGS-EDA",
@@ -1678,6 +1706,20 @@
       "paper_ids": []
     },
     {
+      "id": "1479164053",
+      "name": "palash-alt/youtube-ai-video-editing-system",
+      "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
+      "description": "Shape raw footage into polished stories with an AI-driven visual workflow",
+      "created_at": "2026-12-01T10:38:10Z",
+      "first_seen": "2026-12-05",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1461228177",
       "name": "pareekshit28/4danyone-workbench",
       "url": "https://github.com/pareekshit28/4danyone-workbench",
@@ -1814,6 +1856,20 @@
       "first_seen": "2026-11-23",
       "license": "",
       "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1479017824",
+      "name": "Rapidschicouplings/DaVinci-Resolve-Studio-Premium-Video-Editing-Software-Cracked-",
+      "url": "https://github.com/Rapidschicouplings/DaVinci-Resolve-Studio-Premium-Video-Editing-Software-Cracked-",
+      "description": "🎬 DaVinci Resolve Studio 2026 - Premium Video Editing Software with AI Neural Engine, Advanced Color Grading, Fusion VFX, Fairlight Audio, Magic Mask, Noise Reduction, HDR, Multicam Editing, Motion Tracking, Cinematic Effects, GPU Acceleration and 4K/8K Export for Windows, macOS and Linux.",
+      "created_at": "2026-12-01T08:23:35Z",
+      "first_seen": "2026-12-05",
+      "license": "MIT",
+      "license_name": "MIT License",
       "topics": [
         "视频编辑"
       ],
@@ -2582,6 +2638,27 @@
   ],
   "events": [
     {
+      "id": "release:469268554",
+      "repository_id": "1478131482",
+      "kind": "release",
+      "date": "2026-12-04T14:26:34Z",
+      "first_seen": "2026-12-05",
+      "title": "CleanJepa 0.2.0",
+      "version": "v0.2.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/HappyFox001/CleanJepa/releases/tag/v0.2.0"
+    },
+    {
+      "id": "repo:1483485528",
+      "repository_id": "1483485528",
+      "kind": "new",
+      "date": "2026-12-04T12:38:16Z",
+      "first_seen": "2026-12-05",
+      "title": "BIT-MSense/CHARME4D",
+      "url": "https://github.com/BIT-MSense/CHARME4D"
+    },
+    {
       "id": "release:468858070",
       "repository_id": "1474407115",
       "kind": "release",
@@ -2649,6 +2726,18 @@
       "first_seen": "2026-12-04",
       "title": "djksh-dgi/SplatForge-3DGS-Studio",
       "url": "https://github.com/djksh-dgi/SplatForge-3DGS-Studio"
+    },
+    {
+      "id": "release:468483819",
+      "repository_id": "1476583242",
+      "kind": "release",
+      "date": "2026-12-03T23:25:27Z",
+      "first_seen": "2026-12-05",
+      "title": "v1.0.0",
+      "version": "v1.0.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/Leo10196/UAV-Navigation-in-Urban-Environments-Using-Vision-Language-Action-Models/releases/tag/v1.0.0"
     },
     {
       "id": "release:468197264",
@@ -2735,6 +2824,15 @@
       "url": "https://github.com/Maxlium/isaac-vla-lab"
     },
     {
+      "id": "repo:1479164053",
+      "repository_id": "1479164053",
+      "kind": "new",
+      "date": "2026-12-01T10:38:10Z",
+      "first_seen": "2026-12-05",
+      "title": "palash-alt/youtube-ai-video-editing-system",
+      "url": "https://github.com/palash-alt/youtube-ai-video-editing-system"
+    },
+    {
       "id": "repo:1479146654",
       "repository_id": "1479146654",
       "kind": "new",
@@ -2742,6 +2840,15 @@
       "first_seen": "2026-12-04",
       "title": "SeaWork-Labs/text-to-image1",
       "url": "https://github.com/SeaWork-Labs/text-to-image1"
+    },
+    {
+      "id": "repo:1479017824",
+      "repository_id": "1479017824",
+      "kind": "new",
+      "date": "2026-12-01T08:23:35Z",
+      "first_seen": "2026-12-05",
+      "title": "Rapidschicouplings/DaVinci-Resolve-Studio-Premium-Video-Editing-Software-Cracked-",
+      "url": "https://github.com/Rapidschicouplings/DaVinci-Resolve-Studio-Premium-Video-Editing-Software-Cracked-"
     },
     {
       "id": "repo:1479017070",
@@ -2892,6 +2999,15 @@
       "first_seen": "2026-11-30",
       "title": "rahadexe/agent-video-editor",
       "url": "https://github.com/rahadexe/agent-video-editor"
+    },
+    {
+      "id": "repo:1476583242",
+      "repository_id": "1476583242",
+      "kind": "new",
+      "date": "2026-11-29T12:12:03Z",
+      "first_seen": "2026-12-05",
+      "title": "Leo10196/UAV-Navigation-in-Urban-Environments-Using-Vision-Language-Action-Models",
+      "url": "https://github.com/Leo10196/UAV-Navigation-in-Urban-Environments-Using-Vision-Language-Action-Models"
     },
     {
       "id": "repo:1475781381",

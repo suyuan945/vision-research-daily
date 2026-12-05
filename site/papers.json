@@ -1,5 +1,102 @@
 [
   {
+    "id": "2612.05541",
+    "title": "EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.05541",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "digests": [
+      "2026-12-05"
+    ],
+    "tags": [
+      "高斯渲染",
+      "三维几何"
+    ],
+    "abstract": "Sparse-view 3D Gaussian Splatting can fit input images with primitives that appear plausible near the training trajectory but produce floaters, billboard-like structures, and geometric drift under larger viewpoint changes. We view this instability as an evidence-allocation problem: standard 3DGS applies uniform geometric update and densification rules despite differences in multiview support, particularly when limited parallax leaves primitives underconstrained. We propose EGSplat, which adapts sparse-view 3DGS optimization to the multiview evidence available to each primitive. Starting from a sparse-view geometric scaffold, we compute an Angular Support Score using scaffold-consistent visibility, pairwise parallax, and baseline-to-depth normalization. The resulting coefficient balances post-Adam photometric geometry updates with scaffold-based positional stabilization, allowing well-supported primitives to adapt while constraining weakly supported ones. This support also gates scale and rotation updates and guides splitting, cloning, and pruning. A final fixed-topology stage attenuates the opacity of weakly supported primitives using temporally smoothed support, while appearance p",
+    "published": "2026-12-03T11:56:07Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.04228",
+    "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+    "url": "https://arxiv.org/abs/2612.04228",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "digests": [
+      "2026-12-05"
+    ],
+    "tags": [
+      "世界模型",
+      "三维几何"
+    ],
+    "abstract": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations. This formulation facilitates joint learning of single- and multi-view generation, using shared context to maintain long-term consistency and cross-view synchronization. To support open-domain learning, we construct SyncOpenVid by re-rendering real-world videos into synchronized multi-view groups. We further introduce sparse view-time attention for efficient memory retrieval and marginal distribution matching distillation, which enables learning a many-view student from a two-view teacher. Together, these allow Synchro to generate up to four views in real time from open-domain images or videos over long rollouts, with only a 1.3B backbone. The same model also supports applications such as sparse-view and panorama-based exploration, joint first- and third-person generation, and out-of-sight dyna",
+    "published": "2026-12-02T17:46:05Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.04049",
+    "title": "PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos",
+    "url": "https://arxiv.org/abs/2612.04049",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "digests": [
+      "2026-12-05"
+    ],
+    "tags": [
+      "世界模型",
+      "视频生成"
+    ],
+    "abstract": "World modeling aims to predict future observations while retaining a scene state for downstream use. Existing reconstruction and generation-centric methods mainly capture geometry and visual dynamics, and rarely represent the spatially varying material parameters a soft-body simulator requires, so the retained state cannot be used directly for deformable simulation. We present PhysVerse, a deformable simulation-ready 4D world model that links reconstruction, video generation, and deformable simulation through a shared scene state. Given monocular video, a feed-forward reconstructor jointly predicts depth, dynamic Gaussian primitives, and dense maps of Young's modulus, Poisson's ratio, and density in a single pass. The reconstructed geometry and material maps initialize MPM-based deformable simulation, while the same depth and material maps condition future video prediction. Generated frames can be passed once again through the reconstructor to recover geometry and material maps. We evaluate PhysVerse on both surgical and general robotic video benchmarks. Experiments show that the reconstructed state supports deformable rollout under MPM, and that depth and material conditioning imp",
+    "published": "2026-12-02T15:52:48Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2611.37946",
+    "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+    "url": "https://arxiv.org/abs/2611.37946",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "digests": [
+      "2026-12-05"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "三维几何"
+    ],
+    "abstract": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models make dense reconstruction from dynamic multi-camera video increasingly accessible, but plausible predictions alone do not ensure geometric consistency. Optimization-based methods further refine dynamic multi-camera reconstructions, yet substantial errors remain in camera estimation and scene geometry. We introduce Jojo4D, a robust framework for reconstructing dynamic scenes from as few as two synchronized, uncalibrated cameras. Starting from feed-forward estimates, Jojo4D jointly refines camera intrinsics, poses, and sparse geometry through robust bundle adjustment on tracks built from dense matches. These tracks exploit complementary constraints: synchronized views constrain static and moving surfaces alike, while stationary points connect observations across time. With the refined cameras fixed, we triangulate reliable anchors and",
+    "published": "2026-11-27T18:59:01Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2611.37387",
+    "title": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents",
+    "url": "https://arxiv.org/abs/2611.37387",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "digests": [
+      "2026-12-05"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "高斯渲染"
+    ],
+    "abstract": "Diffusion models have achieved remarkable success in image, video, and 3D content creation. However, extending these successes to native 4D model generation remains challenging due to the intricate coupling between temporal geometry and appearance dynamics. Existing approaches typically generate 4D content by synthesizing videos from novel viewpoints, yet they often suffer from poor spatio-temporal consistency across views and time. To address these limitations, we introduce TESLA, a novel feedforward approach for generating native 4D Gaussian Splatting (4DGS) representations. Our key insight is to decouple temporal geometry and appearance generation through a temporally structured latent representation. This decomposition allows us to first establish coarse temporal geometry that captures fundamental structural dynamics, and then synthesize fine-grained appearance details conditioned on this geometric scaffold. To bridge this decoupled representation to the final output, we design a native 4DGS decoder that directly transforms our temporal features into native 4DGS representations, enabling flexible temporal rendering across arbitrary viewpoints and timesteps. Trained on a large c",
+    "published": "2026-11-27T12:53:44Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
     "id": "2612.06207",
     "title": "Diffusion-Based View Synthesis Revisited",
     "url": "https://arxiv.org/abs/2612.06207",
