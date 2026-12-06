@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-05T12:14:44+08:00",
+  "checked_at": "2026-12-06T11:53:05+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -30,6 +30,22 @@
         "视频编辑"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1482654954",
+      "name": "adaptive-vla-reasoning/adaptive-vla-reasoning",
+      "url": "https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning",
+      "description": "AWARE: Think Less, Act Better - Adaptive Reasoning for Vision-Language-Action Models",
+      "created_at": "2026-12-03T20:35:05Z",
+      "first_seen": "2026-12-06",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2612.05733"
+      ]
     },
     {
       "id": "1470673998",
@@ -558,6 +574,20 @@
       "paper_ids": []
     },
     {
+      "id": "1484617081",
+      "name": "CloudYume/VideoGeneration-Code",
+      "url": "https://github.com/CloudYume/VideoGeneration-Code",
+      "description": "Research implementation and experiment scripts for predictor-referenced stochastic video trajectories.",
+      "created_at": "2026-12-05T11:42:08Z",
+      "first_seen": "2026-12-06",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1457087337",
       "name": "cocktailpeanut/supersplat.pinokio",
       "url": "https://github.com/cocktailpeanut/supersplat.pinokio",
@@ -684,6 +714,20 @@
       "license_name": "MIT License",
       "topics": [
         "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1483795628",
+      "name": "domg73/poser",
+      "url": "https://github.com/domg73/poser",
+      "description": "Minimal standalone 3D pose-composition tool for creating PNG references and JSON scenes for ComfyUI and image/video generation pipelines.",
+      "created_at": "2026-12-04T17:16:19Z",
+      "first_seen": "2026-12-06",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频生成"
       ],
       "paper_ids": []
     },
@@ -2638,6 +2682,24 @@
   ],
   "events": [
     {
+      "id": "repo:1484617081",
+      "repository_id": "1484617081",
+      "kind": "new",
+      "date": "2026-12-05T11:42:08Z",
+      "first_seen": "2026-12-06",
+      "title": "CloudYume/VideoGeneration-Code",
+      "url": "https://github.com/CloudYume/VideoGeneration-Code"
+    },
+    {
+      "id": "repo:1483795628",
+      "repository_id": "1483795628",
+      "kind": "new",
+      "date": "2026-12-04T17:16:19Z",
+      "first_seen": "2026-12-06",
+      "title": "domg73/poser",
+      "url": "https://github.com/domg73/poser"
+    },
+    {
       "id": "release:469268554",
       "repository_id": "1478131482",
       "kind": "release",
@@ -2738,6 +2800,15 @@
       "prerelease": false,
       "weights": [],
       "url": "https://github.com/Leo10196/UAV-Navigation-in-Urban-Environments-Using-Vision-Language-Action-Models/releases/tag/v1.0.0"
+    },
+    {
+      "id": "repo:1482654954",
+      "repository_id": "1482654954",
+      "kind": "new",
+      "date": "2026-12-03T20:35:05Z",
+      "first_seen": "2026-12-06",
+      "title": "adaptive-vla-reasoning/adaptive-vla-reasoning",
+      "url": "https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning"
     },
     {
       "id": "release:468197264",
