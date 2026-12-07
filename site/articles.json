@@ -5,11 +5,11 @@
     },
     "量子位": {
       "state": "ok",
-      "newest": "2026-12-05"
+      "newest": "2026-12-06"
     },
     "我爱计算机视觉": {
       "state": "ok",
-      "newest": "2026-12-05"
+      "newest": "2026-12-06"
     },
     "3D视觉工坊": {
       "state": "manual"
@@ -19,6 +19,16 @@
     }
   },
   "articles": [
+    {
+      "account": "量子位",
+      "title": "只剩3天！AI圈一年一度的年终聚会等你来！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247967784&idx=1&sn=e520e833610357d5fe082c950ed396c7",
+      "date": "2026-12-06",
+      "tags": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "量子位",
       "title": "世界模型学会“脑补”了：镜头被遮挡也能持续演化，5B模型STEVO-Bench总分第一｜NeurIPS'26",

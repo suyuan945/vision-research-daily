@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-06T11:53:05+08:00",
+  "checked_at": "2026-12-07T12:11:57+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -220,6 +220,20 @@
       "license_name": "MIT License",
       "topics": [
         "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1485965716",
+      "name": "Ankit2005-dev/text-to-image-generator",
+      "url": "https://github.com/Ankit2005-dev/text-to-image-generator",
+      "description": "Text-to-Image generator using Stable Diffusion v1.5 with a prompt-engineering layer (style conditioning + auto negative prompt) and a Streamlit web UI.",
+      "created_at": "2026-12-06T16:17:32Z",
+      "first_seen": "2026-12-07",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -674,6 +688,20 @@
       "paper_ids": [
         "2611.30178"
       ]
+    },
+    {
+      "id": "1481287391",
+      "name": "Denisk65/nero-platinum-win",
+      "url": "https://github.com/Denisk65/nero-platinum-win",
+      "description": "Nero Platinum: multimedia suite for Windows 10/11, with video editing, disc authoring and burning, media library management, and backup and recovery tools for home media and archival workflows.",
+      "created_at": "2026-12-02T20:52:13Z",
+      "first_seen": "2026-12-07",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1468514229",
@@ -2194,6 +2222,25 @@
       ]
     },
     {
+      "id": "1480153593",
+      "name": "SttalineSenpai/KineGS-v1",
+      "url": "https://github.com/SttalineSenpai/KineGS-v1",
+      "description": "Fast CUDA trainer for 3D Gaussian Splatting with trajectory-based density control and secant extrapolation",
+      "created_at": "2026-12-02T02:59:10Z",
+      "first_seen": "2026-12-07",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": [
+        "2404.06109",
+        "2406.15643",
+        "2412.00578",
+        "2511.04283"
+      ]
+    },
+    {
       "id": "1467950065",
       "name": "subclip-app/community-video-editing-skills",
       "url": "https://github.com/subclip-app/community-video-editing-skills",
@@ -2365,6 +2412,22 @@
       ],
       "paper_ids": [
         "2611.29259"
+      ]
+    },
+    {
+      "id": "1485793486",
+      "name": "topoego/TopoEgo",
+      "url": "https://github.com/topoego/TopoEgo",
+      "description": "Topology-Aware 4D Gaussian Splatting for Egocentric Videos (3DV 2027)",
+      "created_at": "2026-12-06T13:22:08Z",
+      "first_seen": "2026-12-07",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": [
+        "2611.16012"
       ]
     },
     {
@@ -2682,6 +2745,48 @@
   ],
   "events": [
     {
+      "id": "repo:1485965716",
+      "repository_id": "1485965716",
+      "kind": "new",
+      "date": "2026-12-06T16:17:32Z",
+      "first_seen": "2026-12-07",
+      "title": "Ankit2005-dev/text-to-image-generator",
+      "url": "https://github.com/Ankit2005-dev/text-to-image-generator"
+    },
+    {
+      "id": "release:471270156",
+      "repository_id": "1478131482",
+      "kind": "release",
+      "date": "2026-12-06T14:49:48Z",
+      "first_seen": "2026-12-07",
+      "title": "CleanJepa 0.3.1",
+      "version": "v0.3.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/HappyFox001/CleanJepa/releases/tag/v0.3.1"
+    },
+    {
+      "id": "release:471224523",
+      "repository_id": "1478131482",
+      "kind": "release",
+      "date": "2026-12-06T13:49:02Z",
+      "first_seen": "2026-12-07",
+      "title": "CleanJepa 0.3.0",
+      "version": "v0.3.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/HappyFox001/CleanJepa/releases/tag/v0.3.0"
+    },
+    {
+      "id": "repo:1485793486",
+      "repository_id": "1485793486",
+      "kind": "new",
+      "date": "2026-12-06T13:22:08Z",
+      "first_seen": "2026-12-07",
+      "title": "topoego/TopoEgo",
+      "url": "https://github.com/topoego/TopoEgo"
+    },
+    {
       "id": "repo:1484617081",
       "repository_id": "1484617081",
       "kind": "new",
@@ -2841,6 +2946,15 @@
       "url": "https://github.com/Anda-he/PIVOT-CodeBase"
     },
     {
+      "id": "repo:1481287391",
+      "repository_id": "1481287391",
+      "kind": "new",
+      "date": "2026-12-02T20:52:13Z",
+      "first_seen": "2026-12-07",
+      "title": "Denisk65/nero-platinum-win",
+      "url": "https://github.com/Denisk65/nero-platinum-win"
+    },
+    {
       "id": "repo:1480907932",
       "repository_id": "1480907932",
       "kind": "new",
@@ -2866,6 +2980,15 @@
       "first_seen": "2026-12-03",
       "title": "Arshadiqball/text-to-image-api",
       "url": "https://github.com/Arshadiqball/text-to-image-api"
+    },
+    {
+      "id": "repo:1480153593",
+      "repository_id": "1480153593",
+      "kind": "new",
+      "date": "2026-12-02T02:59:10Z",
+      "first_seen": "2026-12-07",
+      "title": "SttalineSenpai/KineGS-v1",
+      "url": "https://github.com/SttalineSenpai/KineGS-v1"
     },
     {
       "id": "repo:1479573089",
