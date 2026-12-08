@@ -21,12 +21,14 @@ CONTENT = Path(__file__).resolve().parents[1] / "content"
 SHANGHAI = timezone(timedelta(hours=8))
 ATOM = {"a": "http://www.w3.org/2005/Atom"}
 ARXIV_LINK = re.compile(r"https://arxiv\.org/abs/\d{4}\.\d{4,5}(?!\d)")
+MODEL_LINK = re.compile(r"https?://|www\.|arxiv\.org", re.IGNORECASE)
+MARKDOWN_PUNCTUATION = re.compile(r"([\\`*_{}\[\]<>()#+\-.!|~])")
 JSON_EXAMPLE = {
     "title": "日报标题",
     "summary": "研究摘要",
     "tags": ["4DGS"],
     "highlights": ["一句话说明重点"],
-    "markdown": "## 论文标题\n[arXiv](https://arxiv.org/abs/0000.00000)\n正文",
+    "selections": [{"id": "从候选记录复制的 arXiv ID", "text": "论文解读正文"}],
 }
 
 
@@ -96,6 +98,11 @@ def archived_links():
     return links
 
 
+def markdown_text(value):
+    # Keep metadata and editorial prose literal inside the Markdown we generate.
+    return MARKDOWN_PUNCTUATION.sub(r"\\\1", value)
+
+
 def parse_digest(response, papers):
     choice = response["choices"][0]
     finish_reason = choice.get("finish_reason")
@@ -108,7 +115,7 @@ def parse_digest(response, papers):
     digest = json.loads(content)
     if not isinstance(digest, dict):
         raise ValueError("Expected a JSON object for the digest")
-    for field in ("title", "summary", "markdown"):
+    for field in ("title", "summary"):
         value = digest.get(field)
         if not isinstance(value, str) or not value.strip():
             raise ValueError(f"Expected non-empty text in {field}")
@@ -116,13 +123,38 @@ def parse_digest(response, papers):
         value = digest.get(field)
         if not isinstance(value, list) or not all(isinstance(item, str) for item in value):
             raise ValueError(f"Expected a list of strings in {field}")
-    links = list(dict.fromkeys(ARXIV_LINK.findall(digest["markdown"])))
-    if not 1 <= len(links) <= 6 or any(url not in papers for url in links):
-        raise ValueError("Digest contains missing, excessive, or unknown arXiv links")
-    if len(digest["markdown"]) < 350:
-        raise ValueError("Digest is shorter than 350 characters")
-    return {field: digest[field] for field in JSON_EXAMPLE} | {
-        "papers": [papers[url] for url in links],
+
+    selections = digest.get("selections")
+    if not isinstance(selections, list):
+        raise ValueError("Expected a list of paper selections")
+    if not 1 <= len(selections) <= 6:
+        raise ValueError("Expected one to six paper selections")
+    papers_by_id = {paper["id"]: paper for paper in papers.values()}
+    selected, sections, seen = [], [], set()
+    for position, section in enumerate(selections, start=1):
+        if not isinstance(section, dict):
+            raise ValueError(f"Expected an object for selection {position}")
+        paper_id = section.get("id")
+        if not isinstance(paper_id, str) or paper_id not in papers_by_id:
+            raise ValueError(f"Unknown arXiv ID in selection {position}")
+        if paper_id in seen:
+            raise ValueError(f"Duplicate arXiv ID in selection {position}")
+        body = section.get("text")
+        if not isinstance(body, str) or not body.strip():
+            raise ValueError(f"Expected non-empty paper text in selection {position}")
+        if MODEL_LINK.search(body):
+            raise ValueError(f"Model-authored link in selection {position}")
+        seen.add(paper_id)
+        paper = papers_by_id[paper_id]
+        selected.append(paper)
+        title = markdown_text(" ".join(paper["title"].split()))
+        # Normalize indentation so model prose cannot swallow the next link as code.
+        prose = markdown_text("\n".join(line.strip() for line in body.strip().splitlines()))
+        sections.append(f"## {title}\n\n[arXiv]({paper['url']})\n\n{prose}")
+
+    return {field: digest[field] for field in ("title", "summary", "tags", "highlights")} | {
+        "markdown": "\n\n".join(sections),
+        "papers": selected,
     }
 
 
@@ -134,14 +166,18 @@ def generate_digest(key, papers):
         "4D 生成要求输出随时间变化的三维表示、资产或具有跨视角一致性的动态内容。"
         "优先最近24小时，必要时扩展至7天。优先选3至6篇，相关论文不足时按实际数量写。"
         "优先覆盖不同方向，同一方向通常最多2篇；同一论文有多个标签时按主要贡献计入一个方向。候选不足时可放宽，严禁为凑方向编造论文。逐篇概括研究问题、方法、证据支持的差异、适用场景、限制和复现状态。不要把所有论文强行关联到4DGS。"
-        "只使用输入给出的真实日期、链接和指标；代码状态缺少资料时写未核实。"
+        "只使用输入给出的真实日期和指标；代码状态缺少资料时写未核实。"
         "title 只写主题，不加日期，归档日期由系统显示。"
-        "summary 用两至三句概括，详细内容放在 markdown。"
-        "markdown 正文使用 Markdown 链接并逐篇附上完整 arXiv 链接。"
+        "summary 用两至三句概括，详细内容放在 selections。"
+        "selections 按展示顺序排列，每项只用 id 和 text。id 必须原样复制候选记录的 id（不带版本号），不得重复。text 使用纯文本段落，不写标题、链接或 Markdown；标题和 arXiv 链接由脚本添加。"
         "严格按以下 JSON 结构输出，示例中的内容不能出现在日报中：\n"
         + json.dumps(JSON_EXAMPLE, ensure_ascii=False)
     )
-    sources = json.dumps(list(papers.values()), ensure_ascii=False)
+    sources = json.dumps(
+        [{key: value for key, value in paper.items() if key != "url"} for paper in papers.values()],
+        ensure_ascii=False,
+    )
+    retry_hint = ""
     for attempt, max_tokens in enumerate((8192, 12288), start=1):
         limit = "控制正文在 1000 至 2200 字。" if attempt == 1 else "重新生成更简洁的完整正文，每篇最多两段，全文不超过 1300 字。"
         payload = {
@@ -151,7 +187,7 @@ def generate_digest(key, papers):
             "max_tokens": max_tokens,
             "messages": [
                 {"role": "system", "content": "你是科研日报编辑。仅返回一个完整 JSON 对象，保留来源证据。"},
-                {"role": "user", "content": f"{prompt}\n{limit}\n来源记录：\n{sources}"},
+                {"role": "user", "content": f"{prompt}\n{limit}{retry_hint}\n来源记录：\n{sources}"},
             ],
         }
         request = urllib.request.Request(
@@ -166,6 +202,8 @@ def generate_digest(key, papers):
             print(f"Digest validation failed on attempt {attempt}: {error}")
             if attempt == 2:
                 raise RuntimeError("No valid DeepSeek digest after two attempts") from error
+            # Include the validator result, not the rejected response body.
+            retry_hint = f"\n请修正上一次的格式问题：{error}"
 
 
 def write_json(path, data):
