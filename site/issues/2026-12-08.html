@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期聚焦视频世界模型、可控生成与动态/4D重建，优先保留有相机条件或跨视角一致性证据、可用于补视角监督与几何优化的工作，并覆盖具身视觉方向。4D重建的相机标定与同步条件在多数来源中未说明，已标注未核实。"><title>视觉研究日报：动态重建与可交互视频世界模型 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-08 / 自动生成 · 网页日报</div><h1>视觉研究日报：动态重建与可交互视频世界模型</h1><p class="article-intro">本期聚焦视频世界模型、可控生成与动态/4D重建，优先保留有相机条件或跨视角一致性证据、可用于补视角监督与几何优化的工作，并覆盖具身视觉方向。4D重建的相机标定与同步条件在多数来源中未说明，已标注未核实。</p><div class="tag-list"><span class="tag">视频生成</span><span class="tag">世界模型</span><span class="tag">可控生成</span><span class="tag">动态重建</span><span class="tag">4D重建</span><span class="tag">高斯渲染</span><span class="tag">三维几何</span><span class="tag">多模态与具身视觉</span></div></div><article class="prose"><h2>多智能体世界生成：用3D锚点保证跨视角一致</h2>
+<p><a href="https://arxiv.org/abs/2612.09618">arXiv</a>
+问题：多智能体视频世界模型为共享场景中多个智能体生成未来观测，初始帧未覆盖区域的一致性难以维持。方法：以沿目标相机射线采样的共享3D锚点聚合视频token，并在生成中细化锚点深度，使不同智能体中对应同一场景位置的token互传信息。证据：作者构建静态/动态双智能体数据集与SharedScene-Bench，报告在跨智能体场景一致性上优于先前多智能体视频世界模型。适用补视角监督与多视角一致性生成；限制是需多智能体采集数据，复现状态未核实。</p>
+<h2>Re-Aim：修正冻结视频世界模型的相机轨迹漂移</h2>
+<p><a href="https://arxiv.org/abs/2612.07976">arXiv</a>
+问题：相机可控视频世界模型实际生成的相机轨迹会偏离指令，标准对齐指标会掩盖大部分位置误差。方法：提出无训练、即插即用的闭环控制器，每生成一个片段即从画面估计实际相机位姿并重设后续指令，另用在线运动响应增益校正位移幅度。证据：用独立位姿估计器在八个模型上测试，全部降低位置误差，其中五个降低3至18倍。适合长时探索与几何优化中的相机约束；限制是依赖位姿估计质量，代码状态未核实。</p>
+<h2>PointSplatV2：查询式前馈4D高斯重建</h2>
+<p><a href="https://arxiv.org/abs/2612.11717">arXiv</a>
+问题：现有前馈方法按视角或时间步离散预测高斯，难以融合多视角与时间观测，导致闪烁和冗余图元。方法：用多视角编码器构建潜场，再以关键时空查询稀疏覆盖场景并聚合特征，得到统一连续的4D高斯表示。证据：作者称相较逐观测预测方法改善时空一致性与紧凑性；具体指标未在摘要中给出。适用实时空间计算；多机位数量、相机标定与同步条件来源未说明，未核实，复现状态未核实。</p>
+<h2>T-LRM：多视角动态场景重建的时序感知LRM</h2>
+<p><a href="https://arxiv.org/abs/2612.10215">arXiv</a>
+问题：主流大重建模型面向静态场景或单目动态输入，逐帧推理昂贵且浪费时间冗余。方法：无训练地将静态token跨时间步平均共享、动态token按时间戳保留，以减少重复计算并避免跨时刻动态交互。证据：摘要称可高质量扩展至多视角动态重建，未给出量化结果。属同步多视角动态重建候选，相机标定与同步条件未说明，未核实。</p>
+<h2>GeoDYN：以4D几何先验驱动视频扩散做动态新视角合成</h2>
+<p><a href="https://arxiv.org/abs/2612.03356">arXiv</a>
+问题：把重建4D先验渲染成目标视角再作条件，会把空洞与伪影带进扩散主干特征。方法：改为用4D高斯先验在多个DiT block传输源视频特征而非渲染外观，并按先验强弱自适应融合。证据：同1.3B骨干与数据下，Cam×Time基准LPIPS降34%、FID降48%，弱先验区域PSNR增益2.7dB。适合补视角与几何优化监督；训练数据与标定细节未核实。</p>
+<h2>Humanoid World：从仿真到真实的人形全身操作基准</h2>
+<p><a href="https://arxiv.org/abs/2612.11498">arXiv</a>
+问题：人形机器人遥操作数据昂贵，现有基准场景多为建模资产，缺少真实空间与多物体类型。方法：用LiDAR与3D高斯泼溅重建50个真实室内场景，编码智能体生成1K经物理校验的刚体、铰接、形变、颗粒与液体资产及演示。证据：提供100个任务，含40基础交互、20灵巧操作与40长程任务，支持跨本体与跨场景评测。属具身视觉基准，真实迁移结果与复现状态未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>新仓库 · <a href="https://github.com/Weiyu0726/MiDiVLA">Weiyu0726/MiDiVLA</a></li><li>新仓库 · <a href="https://github.com/Zhroyn/coresplat">Zhroyn/coresplat</a></li><li>新仓库 · <a href="https://github.com/pablowilliams/text-to-image-diffusion">pablowilliams/text-to-image-diffusion</a></li><li>版本发布 · <a href="https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame/releases/tag/v1.2.0">Relic-Studios/ComfyUI-DWD-UltraFrame · v1.2.0</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-08",
+    "status": "published",
+    "checked_at": "2026-12-08T16:08:42+08:00"
+  },
+  {
     "date": "2026-12-07",
     "status": "failed",
     "checked_at": "2026-12-07T12:11:57+08:00"
