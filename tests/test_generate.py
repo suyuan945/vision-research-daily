@@ -9,6 +9,21 @@ from scripts import generate
 
 PAPER_URL = "https://arxiv.org/abs/2611.12345"
 PAPER = {"id": "2611.12345", "title": "Test paper", "url": PAPER_URL}
+PAPER_2 = {"id": "2611.12346", "title": "Second [literal] # title",
+           "url": "https://arxiv.org/abs/2611.12346"}
+PAPERS = {paper["url"]: paper for paper in (PAPER, PAPER_2)}
+
+
+def selection(paper=PAPER, text="测试正文"):
+    return {"id": paper["id"], "text": text}
+
+
+def draft(selections):
+    return {
+        "title": "研究日报", "summary": "测试摘要",
+        "tags": ["4DGS"], "highlights": ["测试论文"],
+        "selections": selections,
+    }
 
 
 def response(content, reason="stop"):
@@ -44,13 +59,7 @@ class GenerateDigestTests(unittest.TestCase):
                 self.assertEqual(generate.archived_links(), {PAPER_URL})
 
     def test_truncated_json_is_retried_then_archived(self):
-        digest = {
-            "title": "研究日报",
-            "summary": "测试摘要",
-            "tags": ["4DGS"],
-            "highlights": ["测试论文"],
-            "markdown": f"## 论文\n[arXiv]({PAPER_URL})\n" + "测试正文" * 100,
-        }
+        digest = draft([selection()])
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
             with (
@@ -58,7 +67,7 @@ class GenerateDigestTests(unittest.TestCase):
                 patch.object(generate, "collect_papers", return_value={PAPER_URL: PAPER}),
                 patch.dict(generate.os.environ, {"DEEPSEEK_API_KEY": "test-key"}),
                 patch.object(generate, "request_data", side_effect=[
-                    response('{"markdown":"unfinished', "length"),
+                    response('{"selections":[', "length"),
                     response(json.dumps(digest)),
                 ]) as send,
             ):
@@ -71,18 +80,44 @@ class GenerateDigestTests(unittest.TestCase):
             self.assertEqual(issue["papers"], [PAPER])
             self.assertEqual(issue["title"], digest["title"])
 
+    def test_generated_links_and_titles_use_metadata_and_selection_order(self):
+        model = draft([selection(PAPER_2, "4DGS (+1.19 dB)"), selection()])
+        model["markdown"] = "https://arxiv.org/abs/0000.00000"
+        actual = generate.parse_digest(json.loads(response(json.dumps(model))), PAPERS)
+        self.assertEqual(set(actual), {"title", "summary", "tags", "highlights", "markdown", "papers"})
+        self.assertEqual(actual["papers"], [PAPER_2, PAPER])
+        self.assertEqual(generate.ARXIV_LINK.findall(actual["markdown"]), [PAPER_2["url"], PAPER_URL])
+        self.assertIn(r"## Second \[literal\] \# title", actual["markdown"])
+        self.assertIn("[arXiv](" + PAPER_URL + ")", actual["markdown"])
+        self.assertNotIn("0000.00000", actual["markdown"])
+
+    def test_rejects_bad_selections_with_specific_reasons(self):
+        for selections, reason in (
+            (None, "Expected a list"),
+            ([], "one to six"),
+            ([selection()] * 7, "one to six"),
+            ([selection(), selection()], "Duplicate arXiv ID"),
+            ([{"id": "2611.99999", "text": "正文"}], "Unknown arXiv ID"),
+            ([{"id": PAPER["id"] + "v2", "text": "正文"}], "Unknown arXiv ID"),
+            ([{"id": [PAPER["id"]], "text": "正文"}], "Unknown arXiv ID"),
+            ([selection(text="  ")], "non-empty paper text"),
+            ([selection(text="[arXiv](https://arxiv.org/abs/0000.00000)")], "Model-authored link"),
+        ):
+            with self.subTest(selections=selections):
+                with self.assertRaisesRegex(ValueError, reason):
+                    generate.parse_digest(json.loads(response(json.dumps(draft(selections)))), PAPERS)
+
     def test_unclosed_json_and_unknown_source_are_rejected(self):
-        invalid_source = {
-            "title": "研究日报",
-            "summary": "测试摘要",
-            "tags": [],
-            "highlights": [],
-            "markdown": "https://arxiv.org/abs/2611.99999\n" + "测试正文" * 100,
-        }
+        invalid_source = draft([{"id": "2611.99999", "text": "测试正文"}])
         with patch.object(generate, "request_data", side_effect=[
-            response('{"markdown":"unfinished'),
+            response('{"selections":['),
             response(json.dumps(invalid_source)),
         ]) as send:
             with self.assertRaisesRegex(RuntimeError, "No valid DeepSeek digest"):
                 generate.generate_digest("test-key", {PAPER_URL: PAPER})
         self.assertEqual(send.call_count, 2)
+        first, second = (json.loads(call.args[0].data)["messages"][-1]["content"]
+                         for call in send.call_args_list)
+        self.assertIn(PAPER["id"], first)
+        self.assertNotIn(PAPER_URL, first)
+        self.assertIn("请修正上一次的格式问题", second)
