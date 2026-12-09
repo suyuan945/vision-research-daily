@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期聚焦同步多视角动态重建与相机条件生成两类高相关证据，选取 5 篇论文：同步稀疏多视角动态重建（GG4D）、遮挡驾驶视频的 4D 重建与生成补全（AGT）、单目动态重建中的生成视图伪观测（Truth from Dreams）、相机可控视频到视频生成（CamPrompt）、面向世界生成的统一重建-生成视图合成（Atlas）。另含具身视觉方向的图基础模型评估（WorldAA）备选。所有 4D 与重建论文均标注相机与同步条件；来源未说明的标为未核实。"><title>视觉生成与动态重建研究日报 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-09 / 自动生成 · 网页日报</div><h1>视觉生成与动态重建研究日报</h1><p class="article-intro">本期聚焦同步多视角动态重建与相机条件生成两类高相关证据，选取 5 篇论文：同步稀疏多视角动态重建（GG4D）、遮挡驾驶视频的 4D 重建与生成补全（AGT）、单目动态重建中的生成视图伪观测（Truth from Dreams）、相机可控视频到视频生成（CamPrompt）、面向世界生成的统一重建-生成视图合成（Atlas）。另含具身视觉方向的图基础模型评估（WorldAA）备选。所有 4D 与重建论文均标注相机与同步条件；来源未说明的标为未核实。</p><div class="tag-list"><span class="tag">动态重建</span><span class="tag">4D 重建</span><span class="tag">可控生成</span><span class="tag">视频生成</span><span class="tag">三维几何</span><span class="tag">高斯渲染</span></div></div><article class="prose"><h2>同步多视角动态重建：GG4D</h2>
+<p><a href="https://arxiv.org/abs/2612.12890">arXiv</a>
+研究问题是同步多视角动态场景的新视角合成：前馈方法或预测显式 3D 表示（易受几何误差与固定渲染流程限制），或用隐式渲染直接出图（多视角一致性弱）。GG4D 提出结合显式场景几何与隐式图像合成的单次前馈框架，先设计无需光流或分割模型的分割模块分离静态/动态区域以避免跨时刻混叠，再基于此构建 4D 点云作为几何引导。差异点在于用显式 4D 几何约束隐式渲染，从而同时追求多视角一致性与渲染保真度。适用场景为自由视点视频与 VR/AR 浏览。限制在于摘要未给出量化指标对比细节，输入视角数量与相机标定条件未在来源中说明，属未核实；代码与复现状态未核实。</p>
+<h2>遮挡驾驶视频的 Amodal 4D 重建：AGT</h2>
+<p><a href="https://arxiv.org/abs/2612.12136">arXiv</a>
+研究问题是从带遮挡物、反光与水印的野外行车视频重建完整 4D 场景，以支撑仿真中的驾驶策略训练与评估。AGT 为前馈模型：单次前向重建各帧可见区域，仅对任何输入帧都未观测到的部分做生成式补全，避免用生成内容污染已观测几何。差异点在于“能看见的先重建、看不见的才生成”，相较逐场景优化与既有前馈方法表现更优（仅用 AmodalDrive 的 Waymo 部分训练）。来源描述为相机移动、其它帧可见部分被遮挡区域，属多机位/移动相机条件，但相机标定与帧同步的具体方式未说明，标注未核实。限制是依赖合成训练集 AmodalDrive，野外泛化与真实同步多视角验证有限；代码状态未核实。</p>
+<h2>单目动态重建中的生成视图伪观测：Truth from Dreams</h2>
+<p><a href="https://arxiv.org/abs/2612.12859">arXiv</a>
+研究问题是单目动态重建的严重病态性——每个时刻每个动态区域仅一个视角。方法在输入视角附近有界角度内布置虚拟相机，顺序生成新视角视频，用共享 4D 点云作为条件并依据几何置信度与视图级一致性筛选生成像素逐步扩张；重建时用可学习的真实视角可见性在输入视角上缩放高斯不透明度，以吸收生成与观测冲突。证据差异：在 DyCheck 与 N3DV 上提升重建质量，大视角偏移下更明显，并在不同动态高斯框架与视频生成模型上验证通用性。这是单目、无多机位同步，相机为输入轨迹加受控虚拟相机（标定来自位姿输入，具体流程未核实）。限制是生成幻觉仍可能引入误差，依赖视频生成模型质量；代码状态未核实。</p>
+<h2>相机可控视频到视频生成：CamPrompt</h2>
+<p><a href="https://arxiv.org/abs/2612.09374">arXiv</a>
+研究问题是用一句自然语言指令完成相机运动控制的重拍式视频生成，降低相机控制格式的门槛。方法标注多相机视频数据集并配自然语言相机运动描述，设计稠密提示条件与文本-相机对齐模块，从源视频按指令指定的新轨迹重拍。证据差异：相较此前最优方法 FVD 下降 6.7%，并在复杂指令上稳健泛化。相机条件为显式新轨迹，具备跨视角一致性潜力，可用于补视角监督；但多相机数据的同步与标定细节未在摘要中说明，标注未核实。限制在于控制精度依赖文本-相机对齐，复杂场景一致性仍需额外评估；代码状态未核实。</p>
+<h2>统一重建与生成的视图合成：Atlas</h2>
+<p><a href="https://arxiv.org/abs/2612.12474">arXiv</a>
+研究问题是将 3D 重建与生成视为同一谱系的两端，按输入约束多少连续过渡。Atlas 是逐帧自回归扩散模型，以文本、图像、深度图和时间戳为条件，引入新的相机编码，把世界表示为带位姿的时空图像，从而可在大规模图像与视频数据上训练，并对观测帧和生成帧统一条件化。证据差异：在新视角合成基准上密集到稀疏输入几乎全面优于此前方法；深度数据后训练后在 3D 重建上超过专用模型。适用场景为稀疏输入补视角与几何优化监督。限制是自回归生成长序列的误差累积与效率问题未在摘要量化，相机条件来自位姿输入、标定前提未核实；代码状态未核实。</p>
+<p>（备选）## 世界模型统一评测：WorldAA
+<a href="https://arxiv.org/abs/2612.13258">arXiv</a>
+整合四类任务、八个能力维度、20 个模型与 24 个基准，用于跨范式比较视频世界模型与 VLA 等，发现能力重叠但优势依赖任务。可作为世界模型方向的评测参考，非生成方法本身。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>新仓库 · <a href="https://github.com/liangjian0533/text-to-image">liangjian0533/text-to-image</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

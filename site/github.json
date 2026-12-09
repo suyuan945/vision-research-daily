@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T16:08:42+08:00",
+  "checked_at": "2026-12-09T15:38:24+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -92,6 +92,20 @@
       "paper_ids": [
         "2611.12411"
       ]
+    },
+    {
+      "id": "1483937346",
+      "name": "aion-4d/aion-4d.github.io",
+      "url": "https://github.com/aion-4d/aion-4d.github.io",
+      "description": "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time (project page)",
+      "created_at": "2026-12-04T19:40:05Z",
+      "first_seen": "2026-12-09",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1469381740",
@@ -336,6 +350,46 @@
         "图像生成"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1488195922",
+      "name": "AzureRossi/Awesome-Code-World-Model",
+      "url": "https://github.com/AzureRossi/Awesome-Code-World-Model",
+      "description": "Curated papers and resources on Code World Models.",
+      "created_at": "2026-12-08T08:53:05Z",
+      "first_seen": "2026-12-09",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "1912.13007",
+        "2311.01455",
+        "2312.09067",
+        "2403.01248",
+        "2404.13026",
+        "2405.15383",
+        "2409.17652",
+        "2504.01786",
+        "2510.02387",
+        "2510.04542",
+        "2602.03419",
+        "2602.07672",
+        "2602.11757",
+        "2605.09423",
+        "2605.19587",
+        "2606.01057",
+        "2606.01538",
+        "2607.01766",
+        "2607.14169",
+        "2607.21522",
+        "2607.25236",
+        "2607.27380",
+        "2608.15265",
+        "2608.17956",
+        "2608.25927"
+      ]
     },
     {
       "id": "1469479696",
@@ -1190,7 +1244,9 @@
       "topics": [
         "高斯渲染"
       ],
-      "paper_ids": []
+      "paper_ids": [
+        "2612.12538"
+      ]
     },
     {
       "id": "1482921904",
@@ -1215,6 +1271,20 @@
       "description": "Short-video editing suite with timeline tools, effects, and export presets.",
       "created_at": "2026-11-27T15:29:29Z",
       "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1485061494",
+      "name": "israelbabalola049-cmd/arsis-studio",
+      "url": "https://github.com/israelbabalola049-cmd/arsis-studio",
+      "description": "video editing ",
+      "created_at": "2026-12-05T19:55:27Z",
+      "first_seen": "2026-12-09",
       "license": "",
       "license_name": "",
       "topics": [
@@ -1515,6 +1585,20 @@
       "paper_ids": []
     },
     {
+      "id": "1489357444",
+      "name": "liangjian0533/text-to-image",
+      "url": "https://github.com/liangjian0533/text-to-image",
+      "description": "文生图工具：基于 Runway 官方 SDK，将文字描述生成图片",
+      "created_at": "2026-12-09T04:01:53Z",
+      "first_seen": "2026-12-09",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1465732238",
       "name": "liming0724/Auto-RTL-4DGS-EDA",
       "url": "https://github.com/liming0724/Auto-RTL-4DGS-EDA",
@@ -1527,6 +1611,38 @@
         "动态重建"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1486826929",
+      "name": "LingQiong-AI-Lab/LQ-Molecule",
+      "url": "https://github.com/LingQiong-AI-Lab/LQ-Molecule",
+      "description": "Modeling all-atom biomolecular dynamics with Molecular World Model",
+      "created_at": "2026-12-07T09:36:29Z",
+      "first_seen": "2026-12-09",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.11317"
+      ]
+    },
+    {
+      "id": "1483222698",
+      "name": "liyuyao1216/SemWM",
+      "url": "https://github.com/liyuyao1216/SemWM",
+      "description": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
+      "created_at": "2026-12-04T08:21:27Z",
+      "first_seen": "2026-12-09",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.10366"
+      ]
     },
     {
       "id": "1475697369",
@@ -2046,6 +2162,25 @@
       "paper_ids": []
     },
     {
+      "id": "1484973605",
+      "name": "rkparikh77/text-to-image-diffusion",
+      "url": "https://github.com/rkparikh77/text-to-image-diffusion",
+      "description": "Text-to-image diffusion model from scratch in PyTorch: 6M-param U-Net, DDIM sampling, classifier-free guidance, MiniLM text encoder. 99.7% prompt accuracy, measured guidance/realism trade-off, 10-step sampling; runs fully in the browser (ONNX Runtime Web).",
+      "created_at": "2026-12-05T18:11:20Z",
+      "first_seen": "2026-12-09",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": [
+        "2006.11239",
+        "2010.02502",
+        "2102.09672",
+        "2207.12598"
+      ]
+    },
+    {
       "id": "1485002909",
       "name": "robingg1/CodeV",
       "url": "https://github.com/robingg1/CodeV",
@@ -2202,6 +2337,20 @@
       "license_name": "Other",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1483354821",
+      "name": "shenahah666-cloud/splat-studio",
+      "url": "https://github.com/shenahah666-cloud/splat-studio",
+      "description": "SplatStudio — 3D Gaussian Splatting reconstruction workbench",
+      "created_at": "2026-12-04T10:30:00Z",
+      "first_seen": "2026-12-09",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
       ],
       "paper_ids": []
     },
@@ -2915,6 +3064,24 @@
   ],
   "events": [
     {
+      "id": "repo:1489357444",
+      "repository_id": "1489357444",
+      "kind": "new",
+      "date": "2026-12-09T04:01:53Z",
+      "first_seen": "2026-12-09",
+      "title": "liangjian0533/text-to-image",
+      "url": "https://github.com/liangjian0533/text-to-image"
+    },
+    {
+      "id": "repo:1488195922",
+      "repository_id": "1488195922",
+      "kind": "new",
+      "date": "2026-12-08T08:53:05Z",
+      "first_seen": "2026-12-09",
+      "title": "AzureRossi/Awesome-Code-World-Model",
+      "url": "https://github.com/AzureRossi/Awesome-Code-World-Model"
+    },
+    {
       "id": "repo:1488042751",
       "repository_id": "1488042751",
       "kind": "new",
@@ -2952,6 +3119,15 @@
       "prerelease": false,
       "weights": [],
       "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame/releases/tag/v1.2.0"
+    },
+    {
+      "id": "repo:1486826929",
+      "repository_id": "1486826929",
+      "kind": "new",
+      "date": "2026-12-07T09:36:29Z",
+      "first_seen": "2026-12-09",
+      "title": "LingQiong-AI-Lab/LQ-Molecule",
+      "url": "https://github.com/LingQiong-AI-Lab/LQ-Molecule"
     },
     {
       "id": "release:471739251",
@@ -3077,6 +3253,27 @@
       "url": "https://github.com/topoego/TopoEgo"
     },
     {
+      "id": "release:470763422",
+      "repository_id": "1485061494",
+      "kind": "release",
+      "date": "2026-12-06T00:17:12Z",
+      "first_seen": "2026-12-09",
+      "title": "v0.1.0",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/israelbabalola049-cmd/arsis-studio/releases/tag/v0.1.0"
+    },
+    {
+      "id": "repo:1485061494",
+      "repository_id": "1485061494",
+      "kind": "new",
+      "date": "2026-12-05T19:55:27Z",
+      "first_seen": "2026-12-09",
+      "title": "israelbabalola049-cmd/arsis-studio",
+      "url": "https://github.com/israelbabalola049-cmd/arsis-studio"
+    },
+    {
       "id": "repo:1485002909",
       "repository_id": "1485002909",
       "kind": "new",
@@ -3084,6 +3281,15 @@
       "first_seen": "2026-12-08",
       "title": "robingg1/CodeV",
       "url": "https://github.com/robingg1/CodeV"
+    },
+    {
+      "id": "repo:1484973605",
+      "repository_id": "1484973605",
+      "kind": "new",
+      "date": "2026-12-05T18:11:20Z",
+      "first_seen": "2026-12-09",
+      "title": "rkparikh77/text-to-image-diffusion",
+      "url": "https://github.com/rkparikh77/text-to-image-diffusion"
     },
     {
       "id": "repo:1484617081",
@@ -3102,6 +3308,15 @@
       "first_seen": "2026-12-08",
       "title": "Leng-mx/reconstruction-atlas",
       "url": "https://github.com/Leng-mx/reconstruction-atlas"
+    },
+    {
+      "id": "repo:1483937346",
+      "repository_id": "1483937346",
+      "kind": "new",
+      "date": "2026-12-04T19:40:05Z",
+      "first_seen": "2026-12-09",
+      "title": "aion-4d/aion-4d.github.io",
+      "url": "https://github.com/aion-4d/aion-4d.github.io"
     },
     {
       "id": "repo:1483915405",
@@ -3141,6 +3356,24 @@
       "first_seen": "2026-12-05",
       "title": "BIT-MSense/CHARME4D",
       "url": "https://github.com/BIT-MSense/CHARME4D"
+    },
+    {
+      "id": "repo:1483354821",
+      "repository_id": "1483354821",
+      "kind": "new",
+      "date": "2026-12-04T10:30:00Z",
+      "first_seen": "2026-12-09",
+      "title": "shenahah666-cloud/splat-studio",
+      "url": "https://github.com/shenahah666-cloud/splat-studio"
+    },
+    {
+      "id": "repo:1483222698",
+      "repository_id": "1483222698",
+      "kind": "new",
+      "date": "2026-12-04T08:21:27Z",
+      "first_seen": "2026-12-09",
+      "title": "liyuyao1216/SemWM",
+      "url": "https://github.com/liyuyao1216/SemWM"
     },
     {
       "id": "release:468858070",

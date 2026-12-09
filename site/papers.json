@@ -1,5 +1,125 @@
 [
   {
+    "id": "2612.13258",
+    "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+    "url": "https://arxiv.org/abs/2612.13258",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "digests": [
+      "2026-12-09"
+    ],
+    "tags": [
+      "世界模型",
+      "视频生成",
+      "多模态 / 具身视觉"
+    ],
+    "abstract": "World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet their relative strengths remain task-dependent. Foundation models rival specialized policies on selected manipulation tasks, while strong world understanding and planning do not necessarily translate in",
+    "published": "2026-12-08T14:19:46Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.12890",
+    "title": "GG4D: Geometry-Guided Dynamic Novel-View Synthesis",
+    "url": "https://arxiv.org/abs/2612.12890",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "digests": [
+      "2026-12-09"
+    ],
+    "tags": [
+      "动态重建",
+      "三维几何",
+      "图像生成"
+    ],
+    "abstract": "Dynamic novel-view synthesis lets us freely explore a captured moving scene from any viewpoint, enabling free-viewpoint video and immersive VR and AR. To this end, feedforward methods synthesize novel views in a single forward pass without per-scene optimization. Among them, one line predicts explicit 3D representations such as 3D Gaussians, while another directly predicts target views from input images using a learned implicit renderer. Yet explicit methods are limited in fidelity by geometry errors and their fixed rendering process, and implicit renderers without shared 3D geometry struggle to maintain multi-view consistency. In this paper, we present GG4D, a feedforward framework for dynamic novel-view synthesis that combines explicit scene geometry with implicit image synthesis to achieve both multi-view consistency and high rendering fidelity. First, to aggregate geometry across frames without mixing dynamic regions from different timesteps, we propose an efficient segmentation module that separates static and dynamic regions without off-the-shelf optical flow or segmentation models. Using this separation, we construct a 4D point cloud for explicit 3D representation that guide",
+    "published": "2026-12-08T10:32:34Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.12859",
+    "title": "Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.12859",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "digests": [
+      "2026-12-09"
+    ],
+    "tags": [
+      "动态重建",
+      "高斯渲染",
+      "视频生成",
+      "可控生成",
+      "三维几何"
+    ],
+    "abstract": "Monocular dynamic reconstruction is severely ill-posed, as each dynamic region is observed from a single viewpoint per time step. Camera-controlled video generation can fill in missing views, but its hallucinations can corrupt reconstruction. Therefore, we present Truth from Dreams, a framework that uses generated videos as pseudo observations for monocular dynamic Gaussian Splatting. We place virtual cameras around the dynamic content within a bounded angular deviation from the input views, and generate novel-view videos sequentially. A shared 4D point cloud conditions each generation step and is progressively expanded with generated pixels selected using geometric confidence and view-level consistency. During reconstruction, a learnable real-view visibility scales each Gaussian's opacity only in input views, absorbing conflicts between input and generated supervision while preserving observed textures. Experiments on DyCheck and N3DV show improved reconstruction quality, especially under large viewpoint deviations. Further experiments with different dynamic Gaussian Splatting frameworks and video generation models demonstrate the generality of our approach.",
+    "published": "2026-12-08T10:06:07Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.12474",
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+    "url": "https://arxiv.org/abs/2612.12474",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "digests": [
+      "2026-12-09"
+    ],
+    "tags": [
+      "三维几何"
+    ],
+    "abstract": "Reconstructing and generating 3D worlds are critical problems in computer vision and AI that share the requirement of producing consistent views of a world. Yet the community has studied reconstruction and generation as separate tasks. We argue that they lie at opposite ends of a single spectrum with inputs that constrain it to varying degrees. We present Atlas, a framewise autoregressive model, which spans this spectrum and unifies the two tasks. Atlas is a diffusion model that operates on text, images, depth maps, and timestamps, producing one frame at a time conditioned on all prior frames, whether observed or generated. We introduce a novel camera encoding scheme and represent worlds as posed spacetime images. This design allows Atlas to train on large-scale image and video data. On novel view synthesis benchmarks, Atlas beats previous methods in nearly every setting, from dense to sparse inputs. When post-trained on depth data, Atlas outperforms specialist models designed for 3D reconstruction.",
+    "published": "2026-12-08T04:55:21Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.12136",
+    "title": "AGT: Amodal 4D Reconstruction from Obstructed Driving Videos",
+    "url": "https://arxiv.org/abs/2612.12136",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "digests": [
+      "2026-12-09"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "高斯渲染"
+    ],
+    "abstract": "With the recent advancement of 4D Gaussian Splatting (4DGS) reconstruction, autonomous driving policies are increasingly trained and evaluated in reconstructed simulation worlds. However, these reconstructions rely on clean, curated data from dedicated autonomous driving datasets, which limits their scale. In-the-wild driving videos are abundant on the web, but they carry no annotations and are obstructed by occluders, reflections and watermarks. To bridge this gap, we present Amodal Gaussian Transformer (AGT), a feed-forward model for amodal 4D reconstruction. It reconstructs the full 4D scene from obstructed driving videos, including the parts that camera-attached occluders hide. As the camera moves, other frames observe part of each occluded region, and no input frame observes the rest. AGT therefore reconstructs the observed part from the input frames in a single forward pass and fills only the unobserved part with generative completion. To train and evaluate the model, we build AmodalDrive, a dataset synthesized from dashcam videos and curated driving datasets. Trained only on the Waymo part of AmodalDrive, AGT outperforms prior feed-forward and per-scene optimization methods ",
+    "published": "2026-12-07T21:57:17Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.09374",
+    "title": "CamPrompt: Camera-Controlled Video-to-Video Generation from Text Prompt",
+    "url": "https://arxiv.org/abs/2612.09374",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "digests": [
+      "2026-12-09"
+    ],
+    "tags": [
+      "视频生成",
+      "可控生成",
+      "三维几何"
+    ],
+    "abstract": "Controlling camera motion is essential for video generation, as it offers creators a powerful cinematic tool for shaping visual narratives. However, existing camera-controlled video generation models rely on complex and opaque control formats that are inaccessible to everyday users. In this work, we introduce CamPrompt, a video-to-video generation model that enables natural camera control through a single text prompt. Given a source video, its caption, and a simple text instruction describing the desired camera motion (e.g., \"Turn the camera to the right.\"), CamPrompt re-shoots the video from a novel camera trajectory specified by the instruction. We annotate a high quality multi-camera video dataset with natural language descriptions of camera movement for training, and design a novel dense prompt conditioning strategy and a text-camera alignment module for effective control. Extensive experiments show that CamPrompt attains strong visual quality and accurate camera control, with a 6.7% decrease in FVD compared to the state-of-the-art approach while generalizing robustly across complex instructions. CamPrompt represents a step toward more user-accessible and intuitive controlled v",
+    "published": "2026-12-06T04:06:39Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
     "id": "2612.11717",
     "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
     "url": "https://arxiv.org/abs/2612.11717",
