@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="今日候选集中于视频与世界模型、可控生成与三维/4D重建。优先选取了具备明确相机条件与跨视角一致性证据的生成工作（Object Anchor、Rig Attention），以及连续时间4D重建（Aion）与单目动态重建（Mono4D）；4D生成方向本批次缺乏满足「随时间变化三维表示+跨视角一致性」证据的论文，故不强行覆盖。同步稀疏多视角动态重建暂无直接命中论文，按实际数量收录6篇。"><title>视觉生成与4D重建研究日报：连续时间4D表征、相机条件生成与可控视频 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-10 / 自动生成 · 网页日报</div><h1>视觉生成与4D重建研究日报：连续时间4D表征、相机条件生成与可控视频</h1><p class="article-intro">今日候选集中于视频与世界模型、可控生成与三维/4D重建。优先选取了具备明确相机条件与跨视角一致性证据的生成工作（Object Anchor、Rig Attention），以及连续时间4D重建（Aion）与单目动态重建（Mono4D）；4D生成方向本批次缺乏满足「随时间变化三维表示+跨视角一致性」证据的论文，故不强行覆盖。同步稀疏多视角动态重建暂无直接命中论文，按实际数量收录6篇。</p><div class="tag-list"><span class="tag">视频生成</span><span class="tag">可控生成</span><span class="tag">4D重建</span><span class="tag">动态重建</span><span class="tag">三维几何</span><span class="tag">世界模型</span></div></div><article class="prose"><h2>Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time</h2>
+<p><a href="https://arxiv.org/abs/2612.15409">arXiv</a>
+研究问题：几何基础模型只在输入帧时刻重建场景，帧间与帧后的运动未被建模。方法：将带时间戳的RGB帧编码为全局连续时间4D场景表示，对任意时刻查询任意观测点位置，同时建模相机与物体运动；在帧间可直接从LiDAR等异步传感器测量学习，帧后则外推度量3D轨迹。证据：在输入帧上报告3D跟踪、视频深度与相机位姿的领先结果（度量、按尺度），帧后预测较最强基线约提升30%，并支持数千帧稀疏编码视频的跟踪。适用场景：动态场景重建、长视频跟踪与运动预测。限制：来源未给出多机位/标定与同步条件的细节，归档状态未核实；代码未提及，复现状态未核实。</p>
+<h2>Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos</h2>
+<p><a href="https://arxiv.org/abs/2612.14568">arXiv</a>
+研究问题：单目4D重建受限于多视角输入与逐场景优化；相机可控视频生成又缺乏显式3D表示。方法：以几何对齐的时序高斯整合，将单图前馈3DGS提升到单目动态视频，无需额外4D训练或逐场景优化；先估计相机位姿与逐帧3DGS，再通过几何对齐与跨帧对应统一到世界坐标，背景做空间融合、前景建模为时序表示。证据：支持高效邻近新视角渲染，声称缓解逐帧几何与帧间不一致。条件：单目视频，相机位姿由流程内估计，非多机位同步采集。限制：仅验证邻近视角，远视角与大基线外推可靠性未在摘要中量化；代码状态未核实。</p>
+<h2>Object Anchor: Scaling Instance-Centric Generative Video Rendering</h2>
+<p><a href="https://arxiv.org/abs/2612.14777">arXiv</a>
+研究问题：生成式渲染中几何条件只控制物体出现位置，未显式建立跨视角与跨时间对应，导致运动与场景重访时外观不一致。方法：为每个物体在世界坐标定义持久空间锚点，提出InstRoPE，在旋转位置嵌入中编码实例身份与6自由度相机到锚点变换，使注意力在一致的物体中心参考系中推理。证据：构建HyperScene真实艺术家建模室内场景数据集（实例级网格与标注，含5–15秒与1–2分钟渲染视频），面向跨视角一致性评估。适用场景：可控/相机条件生成、补视角监督与几何优化辅助。限制：依赖较精确的相机与实例标注，真实拍摄场景推广未证实；代码未核实。</p>
+<h2>Rig Attention: Training-Free Multi-Camera Video Generation</h2>
+<p><a href="https://arxiv.org/abs/2612.14551">arXiv</a>
+研究问题：文生视频扩散模型没有多机位概念，同提示多次采样场景互不相关；共享注意力在RoPE视频Transformer上因位置重合导致视角互相复制。方法：将相机标定作为生成输入，每台相机独立运行冻结模型，自注意力额外读取邻近相机token，并把其RoPE位置按光线在本机位画面中的落点重映射、越界延续。证据：在相机间无共享像素的rig上，是唯一既能拼接视角又保持接近骨干质量的方法，各视角维持全分辨率与独立提示。适用场景：多机位一致数据合成、补视角监督。限制：需已知标定；动态一致性与长时间稳定性未在摘要量化。</p>
+<h2>Genius-Holo: Unified Robot Learning with Semantic World Prediction</h2>
+<p><a href="https://arxiv.org/abs/2612.15208">arXiv</a>
+研究问题：世界-动作模型中视觉预测表示难以兼顾物理保真与动作相关性，且任务语义与动作诱导的状态变化解耦。方法：提出Mixture-of-Transformers模型联合学习视觉语言理解、世界预测与动作生成；用时间一致表示自编码器T-RAE融合预训练视觉语义特征与时序一致重建，构建可解码视频潜空间；所有任务条件进入单一理解塔联合优化。证据：主张在保持视频生成保真的同时提供更有效的视觉预测监督。限制：摘要被截断，定量指标与真实机器人结果未核实；代码状态未核实。</p>
+<h2>JanusWorld: Your World Generator is Also a World Memorizer</h2>
+<p><a href="https://arxiv.org/abs/2612.13205">arXiv</a>
+研究问题：视频世界模型需在相机探索与重访中保持场景内容，现有取帧规则或独立编码器压缩历史存在信息丢失与特征失配。方法：让生成器自身充当记忆器，记忆读写共享预训练视频扩散Transformer；两阶段训练先并行独立编码历史块，再用累积记忆联合预测与重建，推理时把记忆压缩并入最终去噪调用。证据：声称在重访一致性上优于选帧与独立编码器方案。限制：以生成一致性为主，缺乏显式三维几何与度量评估；未涉及多机位标定，代码未核实。</p>
+<p>说明：本批次未检索到满足「同步稀疏多视角动态重建」严格证据（同步采集、标定流程、稀疏视角基线对比）的论文，故不虚构该方向；4D生成亦未收录，仅收4D重建。所有代码状态均为未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>版本发布 · <a href="https://github.com/q75511/infinall-proxy/releases/tag/v1.2.0">q75511/infinall-proxy · v1.2.0</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T15:38:24+08:00",
+  "checked_at": "2026-12-10T19:14:42+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -670,6 +670,20 @@
       "paper_ids": []
     },
     {
+      "id": "1483064738",
+      "name": "codewithsuraj33-sketch/suraj-ai-skills",
+      "url": "https://github.com/codewithsuraj33-sketch/suraj-ai-skills",
+      "description": "66 AI Agent Skills Mega Pack (AntiGem, Antigravity, Claude Code, Codex, OpenCode) - Video Editing, Motion Graphics, REA, Coding & Cloud",
+      "created_at": "2026-12-04T05:25:10Z",
+      "first_seen": "2026-12-10",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1455966158",
       "name": "cs184-fa26-gaussiansplatting/final-project-proposal",
       "url": "https://github.com/cs184-fa26-gaussiansplatting/final-project-proposal",
@@ -680,6 +694,20 @@
       "license_name": "",
       "topics": [
         "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1490068426",
+      "name": "CSI-PHY/csi-4d2.github.io",
+      "url": "https://github.com/CSI-PHY/csi-4d2.github.io",
+      "description": "CSI-4D2 Project Page — Observation-Bound 4D-ACI + physloop Infra for Programmatic 4D Reconstruction",
+      "created_at": "2026-12-09T15:15:54Z",
+      "first_seen": "2026-12-10",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
       ],
       "paper_ids": []
     },
@@ -1704,6 +1732,20 @@
       "paper_ids": []
     },
     {
+      "id": "1489022660",
+      "name": "maghraby995-maker/creator-video-studio",
+      "url": "https://github.com/maghraby995-maker/creator-video-studio",
+      "description": "A video-editing and weekly content studio that runs on Claude Code: raw phone video in, upload-ready video, cover and captions out. Arabic-first.",
+      "created_at": "2026-12-08T20:55:39Z",
+      "first_seen": "2026-12-10",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1466003525",
       "name": "mahmed9321/capcut-pro-malelin-video-editor",
       "url": "https://github.com/mahmed9321/capcut-pro-malelin-video-editor",
@@ -1730,6 +1772,22 @@
         "视频编辑"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1488006110",
+      "name": "MassLab-SII/WorldAAKit",
+      "url": "https://github.com/MassLab-SII/WorldAAKit",
+      "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+      "created_at": "2026-12-08T05:36:00Z",
+      "first_seen": "2026-12-10",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.13258"
+      ]
     },
     {
       "id": "1479319565",
@@ -1950,6 +2008,22 @@
       "paper_ids": []
     },
     {
+      "id": "1488104754",
+      "name": "pacer12321/F2Edit",
+      "url": "https://github.com/pacer12321/F2Edit",
+      "description": "F²Edit: Sparsity for Streaming, Towards Real-Time Video Editing on Minimax-H3",
+      "created_at": "2026-12-08T07:23:08Z",
+      "first_seen": "2026-12-10",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": [
+        "2612.13358"
+      ]
+    },
+    {
       "id": "1479164053",
       "name": "palash-alt/youtube-ai-video-editing-system",
       "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
@@ -2078,6 +2152,20 @@
       "paper_ids": []
     },
     {
+      "id": "1487837471",
+      "name": "q75511/infinall-proxy",
+      "url": "https://github.com/q75511/infinall-proxy",
+      "description": "OpenAI-compatible gateway for infinall.ai: chat, video generation, account pool, admin panel. Single Go binary.",
+      "created_at": "2026-12-08T02:05:23Z",
+      "first_seen": "2026-12-10",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1477591441",
       "name": "quantskills/agent-world-model-scientist",
       "url": "https://github.com/quantskills/agent-world-model-scientist",
@@ -2158,6 +2246,20 @@
       "license_name": "",
       "topics": [
         "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1489560248",
+      "name": "ritaxavier765-prog/coregold-usdt-vcc-amd-fei-fei-li-world-model-atlas-3d-gpu-billing-guide",
+      "url": "https://github.com/ritaxavier765-prog/coregold-usdt-vcc-amd-fei-fei-li-world-model-atlas-3d-gpu-billing-guide",
+      "description": "AMD 旗下 World Labs 发布世界模型 Atlas 技术报告（支持文本/图像/视频/3D 统一建模与 1440p 视频生成），AMD CEO 苏姿丰确认明年初开源——深度拆解空间计算与 3D 渲染开发者租赁海外高配云 GPU 时，怎么用 CoreGold 虚拟卡 锁死算力上限。",
+      "created_at": "2026-12-09T07:49:17Z",
+      "first_seen": "2026-12-10",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "世界模型"
       ],
       "paper_ids": []
     },
@@ -2411,6 +2513,20 @@
       "paper_ids": []
     },
     {
+      "id": "1487876091",
+      "name": "Sixxxb/Afterfield",
+      "url": "https://github.com/Sixxxb/Afterfield",
+      "description": "Real-time 3D Gaussian Splatting SLAM, fully on iPhone (ARKit + LiDAR + Metal)",
+      "created_at": "2026-12-08T02:54:24Z",
+      "first_seen": "2026-12-10",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1462494818",
       "name": "skygaul/my-open-space-3d",
       "url": "https://github.com/skygaul/my-open-space-3d",
@@ -2449,6 +2565,20 @@
       "license_name": "",
       "topics": [
         "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1488147456",
+      "name": "StefanMSchulz/Inter-Trajectory_webpage",
+      "url": "https://github.com/StefanMSchulz/Inter-Trajectory_webpage",
+      "description": "Accompanying webpage to our paper \"Exploiting Inter-Trajectory Redundancy for Compressing 4D Gaussian Splatting\" (VISAPP 2027) ",
+      "created_at": "2026-12-08T08:06:33Z",
+      "first_seen": "2026-12-10",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
       ],
       "paper_ids": []
     },
@@ -2602,6 +2732,22 @@
         "视频编辑"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1490029355",
+      "name": "theSleepyPig/Sight-RLT",
+      "url": "https://github.com/theSleepyPig/Sight-RLT",
+      "description": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+      "created_at": "2026-12-09T14:44:48Z",
+      "first_seen": "2026-12-10",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2612.07033"
+      ]
     },
     {
       "id": "1474774471",
@@ -2778,6 +2924,20 @@
         "2610.28480",
         "2611.16422"
       ]
+    },
+    {
+      "id": "1486541522",
+      "name": "Vochsel/splat-people",
+      "url": "https://github.com/Vochsel/splat-people",
+      "description": "One image of a person in, a 3D Gaussian splat out. HumanOrbit + gsplat on Modal.",
+      "created_at": "2026-12-07T04:31:56Z",
+      "first_seen": "2026-12-10",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1467140980",
@@ -3064,6 +3224,57 @@
   ],
   "events": [
     {
+      "id": "release:476413242",
+      "repository_id": "1487837471",
+      "kind": "release",
+      "date": "2026-12-10T09:13:25Z",
+      "first_seen": "2026-12-10",
+      "title": "v1.2.0 — cancel running renders, request queue",
+      "version": "v1.2.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/q75511/infinall-proxy/releases/tag/v1.2.0"
+    },
+    {
+      "id": "repo:1490068426",
+      "repository_id": "1490068426",
+      "kind": "new",
+      "date": "2026-12-09T15:15:54Z",
+      "first_seen": "2026-12-10",
+      "title": "CSI-PHY/csi-4d2.github.io",
+      "url": "https://github.com/CSI-PHY/csi-4d2.github.io"
+    },
+    {
+      "id": "repo:1490029355",
+      "repository_id": "1490029355",
+      "kind": "new",
+      "date": "2026-12-09T14:44:48Z",
+      "first_seen": "2026-12-10",
+      "title": "theSleepyPig/Sight-RLT",
+      "url": "https://github.com/theSleepyPig/Sight-RLT"
+    },
+    {
+      "id": "repo:1489560248",
+      "repository_id": "1489560248",
+      "kind": "new",
+      "date": "2026-12-09T07:49:17Z",
+      "first_seen": "2026-12-10",
+      "title": "ritaxavier765-prog/coregold-usdt-vcc-amd-fei-fei-li-world-model-atlas-3d-gpu-billing-guide",
+      "url": "https://github.com/ritaxavier765-prog/coregold-usdt-vcc-amd-fei-fei-li-world-model-atlas-3d-gpu-billing-guide"
+    },
+    {
+      "id": "release:474780925",
+      "repository_id": "1487837471",
+      "kind": "release",
+      "date": "2026-12-09T06:43:24Z",
+      "first_seen": "2026-12-10",
+      "title": "v1.1.0 — recover stranded video jobs",
+      "version": "v1.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/q75511/infinall-proxy/releases/tag/v1.1.0"
+    },
+    {
       "id": "repo:1489357444",
       "repository_id": "1489357444",
       "kind": "new",
@@ -3071,6 +3282,15 @@
       "first_seen": "2026-12-09",
       "title": "liangjian0533/text-to-image",
       "url": "https://github.com/liangjian0533/text-to-image"
+    },
+    {
+      "id": "repo:1489022660",
+      "repository_id": "1489022660",
+      "kind": "new",
+      "date": "2026-12-08T20:55:39Z",
+      "first_seen": "2026-12-10",
+      "title": "maghraby995-maker/creator-video-studio",
+      "url": "https://github.com/maghraby995-maker/creator-video-studio"
     },
     {
       "id": "repo:1488195922",
@@ -3082,6 +3302,24 @@
       "url": "https://github.com/AzureRossi/Awesome-Code-World-Model"
     },
     {
+      "id": "repo:1488147456",
+      "repository_id": "1488147456",
+      "kind": "new",
+      "date": "2026-12-08T08:06:33Z",
+      "first_seen": "2026-12-10",
+      "title": "StefanMSchulz/Inter-Trajectory_webpage",
+      "url": "https://github.com/StefanMSchulz/Inter-Trajectory_webpage"
+    },
+    {
+      "id": "repo:1488104754",
+      "repository_id": "1488104754",
+      "kind": "new",
+      "date": "2026-12-08T07:23:08Z",
+      "first_seen": "2026-12-10",
+      "title": "pacer12321/F2Edit",
+      "url": "https://github.com/pacer12321/F2Edit"
+    },
+    {
       "id": "repo:1488042751",
       "repository_id": "1488042751",
       "kind": "new",
@@ -3089,6 +3327,33 @@
       "first_seen": "2026-12-08",
       "title": "Weiyu0726/MiDiVLA",
       "url": "https://github.com/Weiyu0726/MiDiVLA"
+    },
+    {
+      "id": "repo:1488006110",
+      "repository_id": "1488006110",
+      "kind": "new",
+      "date": "2026-12-08T05:36:00Z",
+      "first_seen": "2026-12-10",
+      "title": "MassLab-SII/WorldAAKit",
+      "url": "https://github.com/MassLab-SII/WorldAAKit"
+    },
+    {
+      "id": "repo:1487876091",
+      "repository_id": "1487876091",
+      "kind": "new",
+      "date": "2026-12-08T02:54:24Z",
+      "first_seen": "2026-12-10",
+      "title": "Sixxxb/Afterfield",
+      "url": "https://github.com/Sixxxb/Afterfield"
+    },
+    {
+      "id": "repo:1487837471",
+      "repository_id": "1487837471",
+      "kind": "new",
+      "date": "2026-12-08T02:05:23Z",
+      "first_seen": "2026-12-10",
+      "title": "q75511/infinall-proxy",
+      "url": "https://github.com/q75511/infinall-proxy"
     },
     {
       "id": "repo:1487818620",
@@ -3128,6 +3393,15 @@
       "first_seen": "2026-12-09",
       "title": "LingQiong-AI-Lab/LQ-Molecule",
       "url": "https://github.com/LingQiong-AI-Lab/LQ-Molecule"
+    },
+    {
+      "id": "repo:1486541522",
+      "repository_id": "1486541522",
+      "kind": "new",
+      "date": "2026-12-07T04:31:56Z",
+      "first_seen": "2026-12-10",
+      "title": "Vochsel/splat-people",
+      "url": "https://github.com/Vochsel/splat-people"
     },
     {
       "id": "release:471739251",
@@ -3395,6 +3669,15 @@
       "first_seen": "2026-12-04",
       "title": "jidaivita/traceable-vla-adaptation",
       "url": "https://github.com/jidaivita/traceable-vla-adaptation"
+    },
+    {
+      "id": "repo:1483064738",
+      "repository_id": "1483064738",
+      "kind": "new",
+      "date": "2026-12-04T05:25:10Z",
+      "first_seen": "2026-12-10",
+      "title": "codewithsuraj33-sketch/suraj-ai-skills",
+      "url": "https://github.com/codewithsuraj33-sketch/suraj-ai-skills"
     },
     {
       "id": "repo:1482955970",

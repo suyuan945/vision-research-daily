@@ -1,5 +1,127 @@
 [
   {
+    "id": "2612.15409",
+    "title": "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time",
+    "url": "https://arxiv.org/abs/2612.15409",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "digests": [
+      "2026-12-10"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "三维几何",
+      "几何基础模型"
+    ],
+    "abstract": "The world evolves continuously, yet geometry foundation models reconstruct it only at the instants their input frames were captured, leaving the motion between and beyond them unmodeled. We present Aion, which encodes timestamped RGB frames into a global, continuous-time 4D scene representation. Queried at, between, or beyond the input frames, it locates any observed point at any time by modeling camera and object motion. Trained only on public data, it achieves state-of-the-art 3D tracking, video depth, and camera pose at the input frames, up to scale and in meters. Queried between frames, it learns directly from asynchronous sensor measurements such as LiDAR, and tracks sparsely encoded videos of thousands of frames more accurately and faster than dedicated long-video trackers. Queried beyond the last frame, it forecasts metric 3D tracks, outperforming the strongest baselines by about 30%.",
+    "published": "2026-12-09T18:15:00Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.15208",
+    "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+    "url": "https://arxiv.org/abs/2612.15208",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "digests": [
+      "2026-12-10"
+    ],
+    "tags": [
+      "视频生成",
+      "多模态 / 具身视觉"
+    ],
+    "abstract": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrat",
+    "published": "2026-12-09T15:59:55Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.14777",
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "url": "https://arxiv.org/abs/2612.14777",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "digests": [
+      "2026-12-10"
+    ],
+    "tags": [
+      "视频生成",
+      "可控生成",
+      "三维几何"
+    ],
+    "abstract": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring",
+    "published": "2026-12-09T11:04:13Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.14568",
+    "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+    "url": "https://arxiv.org/abs/2612.14568",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "digests": [
+      "2026-12-10"
+    ],
+    "tags": [
+      "视频生成",
+      "可控生成",
+      "动态重建",
+      "4D 重建",
+      "高斯渲染",
+      "三维几何",
+      "几何基础模型"
+    ],
+    "abstract": "Monocular 4D scene reconstruction is a challenging yet important task for immersive 3D applications. Existing optimization-based methods require multi-view inputs and costly per-scene optimization, while camera-controlled video generation lacks explicit 3D representations and demands repeated inference for new camera trajectories; recent feedforward 3D reconstruction models perform well on static scenes but suffer from severe geometric and inter-frame inconsistencies on dynamic scenes. To address these challenges, we introduce Mono4D, a framework built upon geometry-aligned temporal Gaussian consolidation that lifts single-image feedforward 3DGS models to monocular dynamic videos without extra 4D training or per-scene optimization, enabling efficient nearby novel view rendering. Given a monocular video, Mono4D first estimates camera poses and obtains frame-wise 3DGS predictions from the feedforward backbone, then aligns per-frame Gaussian primitives into a shared world coordinate via geometry alignment and cross-frame correspondence. Background Gaussians across frames are aggregated into a globally coherent representation via spatial fusion, while foregrounds are modeled as tempora",
+    "published": "2026-12-09T08:36:22Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.14551",
+    "title": "Rig Attention: Training-Free Multi-Camera Video Generation",
+    "url": "https://arxiv.org/abs/2612.14551",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "digests": [
+      "2026-12-10"
+    ],
+    "tags": [
+      "视频生成",
+      "三维几何"
+    ],
+    "abstract": "Text-to-video diffusion models have no notion of a multi-camera rig: separate runs from one prompt yield unrelated scenes. Training-free methods trade cross-view consistency for per-view quality: panorama methods join the views at low per-view quality under one global condition, while overlap-editing methods align only the pixels that cameras share. Shared attention across cameras, the standard training-free alternative, fails on RoPE-based video transformers: every camera uses the same positions, so a neighbour lands on top of the attending camera's frame and the views copy one another. We introduce Rig Attention (RigAttn), a training-free mechanism that makes the camera calibration an input to generation. Each camera runs its own copy of the frozen model, and its self-attention also reads the tokens of neighbouring cameras, with their RoPE positions reassigned to where their rays fall in its own frame and continued past its borders. Each view thus remains a full-resolution video with its own prompt or condition, yet the views form one scene, even when the cameras share no pixels. On such a rig, RigAttn is the only method that joins the views while staying close to the backbone's ",
+    "published": "2026-12-09T08:22:24Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.13205",
+    "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+    "url": "https://arxiv.org/abs/2612.13205",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "digests": [
+      "2026-12-10"
+    ],
+    "tags": [
+      "视频生成",
+      "世界模型"
+    ],
+    "abstract": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while separate encoders require aligning their outputs with the generator's feature space. In contrast to these approaches, our core idea is to make the world generator its own memorizer. Memory writing and reading share a pretrained video diffusion transformer, so memory is formed within the feature space of the model that later uses it for generation. Its generative priors from large-scale video pretraining help compress history into representations suited to generation, while sharing reuses the generator's full capacity without additional memory encoder parameters. We introduce JanusWorld with a two-pass training strategy that encodes historical chunks independently in parallel, then uses their accumulated memory for joint prediction and reconstruction to learn both the retention and use of historical information. At inference, the final denoising call integrates memory compression into generat",
+    "published": "2026-12-08T13:54:48Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
     "id": "2612.13258",
     "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
     "url": "https://arxiv.org/abs/2612.13258",

@@ -9,7 +9,7 @@
     },
     "我爱计算机视觉": {
       "state": "ok",
-      "newest": "2026-12-08"
+      "newest": "2026-12-09"
     },
     "3D视觉工坊": {
       "state": "manual"
@@ -19,6 +19,16 @@
     }
   },
   "articles": [
+    {
+      "account": "我爱计算机视觉",
+      "title": "南洋理工S-Lab等提出Embo-Harness：大模型直接控机械臂成功率达83.3%，超越专用策略模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ%3D%3D&mid=2247668372&idx=1&sn=80101c42f08070c82509b582b566d2c8",
+      "date": "2026-12-09",
+      "tags": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "量子位",
       "title": "只剩3天！AI圈一年一度的年终聚会等你来！",
