@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期从2026年12月10日前后arXiv记录中筛选6篇视觉研究重点论文，覆盖视频生成、世界模型、可控生成、三维几何与动态重建。重点保留具备相机条件、跨视角一致性或可补视角监督证据的生成工作，并对4D重建的相机与同步条件作明确说明。"><title>视觉研究日报：世界模型、可控生成与动态重建前沿 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-11 / 自动生成 · 网页日报</div><h1>视觉研究日报：世界模型、可控生成与动态重建前沿</h1><p class="article-intro">本期从2026年12月10日前后arXiv记录中筛选6篇视觉研究重点论文，覆盖视频生成、世界模型、可控生成、三维几何与动态重建。重点保留具备相机条件、跨视角一致性或可补视角监督证据的生成工作，并对4D重建的相机与同步条件作明确说明。</p><div class="tag-list"><span class="tag">视频生成</span><span class="tag">世界模型</span><span class="tag">可控生成</span><span class="tag">三维几何</span><span class="tag">动态重建</span></div></div><article class="prose"><h2>视频DiT中的相机适配器与SfM监督</h2>
+<p><a href="https://arxiv.org/abs/2612.16999">arXiv</a>
+研究问题：视频扩散Transformer（DiT）隐含编码三维先验，但能否显式用于新视角合成尚不清楚。方法上，作者在冻结的1.3B参数视频DiT中加入并行相机注意力适配器，通过相机感知位置编码注入相对相机几何，并用已知相机极线几何验证的稀疏SIFT对应，以InfoNCE目标直接监督适配器的query-key投影，仅增加2.7%可训练参数。证据支持：在SeVA基准三个评测划分中的两个优于此前方法，最高28.1 dB PSNR，单次端到端可从一张或多张输入图像生成最多20个任意相机角度的几何一致新视角，且生成视图足以支撑下游3D高斯泼溅重建。适用场景为新视角合成与补视角监督；限制是依赖SIFT对应质量，跨视角一致性由重建结果间接评估。复现状态：未核实。</p>
+<h2>多玩家世界模型与生成式世界状态</h2>
+<p><a href="https://arxiv.org/abs/2612.17162">arXiv</a>
+研究问题：多玩家世界模型需在保持各玩家动作后果的同时合成共享环境的一致视图，现有方法或将物理状态留在视觉特征中，或借助外部状态模型分离演化。方法提出DONK，以共享状态扩散将每个实体建模为共享状态行中的token，与视频在同一网络中联合去噪，使物理动态与视觉合成耦合；共享状态蒸馏结合flow-map学习与在线策略分布匹配实现单步生成。证据支持：在四人Rocket League上取得最优表现，单步模型可实时运行，在视觉质量、控制与跨视角一致性上超过所有对比方法，并支持状态读取与编辑。适用场景为交互式多视角世界建模；限制是评测集中于单一游戏域。复现状态：未核实。</p>
+<h2>视频扩散模型的相机控制与自渲染深度</h2>
+<p><a href="https://arxiv.org/abs/2612.16863">arXiv</a>
+研究问题：相机控制的图像到视频生成需沿目标轨迹生成视角，同时场景物体持续运动；主流方法用外部分深度估计器渲染首帧，但深度与轨迹单位不一致且把运动物体当静态。方法VideoSRC发现视频DiT的相机适配器已编码场景几何，用轻量头通过适配器读出深度，沿轨迹渲染首帧后经inpainting输入回同一DiT，使相机控制与深度共享同一表示，训练视频的已知相机固定深度单位。证据支持：相比冻结DiT上的深度头，通过适配器读深度在未受深度监督前旋转误差降低11%，通过适配器监督深度使深度误差降低41%。适用场景为可控相机视频生成与几何优化；限制是定量证据集中于旋转与深度误差指标。复现状态：未核实。</p>
+<h2>长时程视频世界模型的持续3D记忆</h2>
+<p><a href="https://arxiv.org/abs/2612.16990">arXiv</a>
+研究问题：视频世界模型在长时程生成中维持空间一致性困难，尤其重访已建立场景时记忆机制效果随生成延长而衰减。方法PersistentMem维护经几何对齐的持久RGB-D记忆，并据此构建后续视频生成所需的三维几何，同时引入训练策略将记忆有效整合进长期视频生成。证据支持：实验表明在延长rollout中比现有方法保持更稳定的空间一致性，具体指标摘要未给出。适用场景为长时程交互式世界模型；限制是证据以定性一致性与相对比较为主。复现状态：未核实。</p>
+<h2>可时间重采样的4D高斯泼溅</h2>
+<p><a href="https://arxiv.org/abs/2612.16838">arXiv</a>
+研究问题：动态场景的可渲染资产需支持任意子帧时刻的连续新视角与新时间渲染，用于高帧率回放、慢动作与交互相应。方法TimeResGS引入多个局部规范锚点，以时间条件运动场将锚点变形到查询子帧时刻，实现帧间非线性运动，避免单一规范形变或逐高斯速度；并以Beta核不透明度公式自适应调制每个基元在时间区间内的贡献。证据支持：摘要称该表示支持连续新时间与新视角渲染，具体定量结果未在摘要列出；输入为多视角视频型拍摄，相机标定与同步条件来源未说明，标注未核实。适用场景为体积视频与动态渲染；限制是同步多视角采集条件未核实。复现状态：未核实。</p>
+<h2>单目视频的4D Blender场景重建</h2>
+<p><a href="https://arxiv.org/abs/2612.08678">arXiv</a>
+研究问题：从单目视频重建可编辑、物理合理的4D多物体交互场景用于具身仿真。方法Harness4D为两阶段agentic Real2Sim框架，Stage I在闭环harness中集成VGGT-1B、SAM 2.1、CoTracker3等4D感知与校验器，审计碰撞、实心包含与对比度；Stage II以冻结父分支与回归门控回滚精化。证据支持：摘要称实现零人工点击、推理时零多视角GT，将单RGB视频提升为可编辑4D Blender场景；输入为单目视频，无需相机标定与多机同步，具体精度指标摘要未给出。适用场景为具身仿真与场景编辑；限制是验证依赖自动校验器，定量证据有限。复现状态：未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>新仓库 · <a href="https://github.com/Raiden-MeixElysia/the-immaculate-sump">Raiden-MeixElysia/the-immaculate-sump</a></li><li>新仓库 · <a href="https://github.com/Utsav92/world-studio-4d">Utsav92/world-studio-4d</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

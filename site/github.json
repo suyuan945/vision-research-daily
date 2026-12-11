@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T19:14:42+08:00",
+  "checked_at": "2026-12-11T20:00:03+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -1585,6 +1585,22 @@
       ]
     },
     {
+      "id": "1490016501",
+      "name": "ky-ji/WM4VLA",
+      "url": "https://github.com/ky-ji/WM4VLA",
+      "description": "[AAAI 2027] Real-time VLAs with World Model Foresight",
+      "created_at": "2026-12-09T14:34:49Z",
+      "first_seen": "2026-12-11",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.17132"
+      ]
+    },
+    {
       "id": "1484555571",
       "name": "Leng-mx/reconstruction-atlas",
       "url": "https://github.com/Leng-mx/reconstruction-atlas",
@@ -1783,7 +1799,8 @@
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "topics": [
-        "世界模型"
+        "世界模型",
+        "视频生成"
       ],
       "paper_ids": [
         "2612.13258"
@@ -2194,6 +2211,20 @@
       "paper_ids": []
     },
     {
+      "id": "1492127942",
+      "name": "Raiden-MeixElysia/the-immaculate-sump",
+      "url": "https://github.com/Raiden-MeixElysia/the-immaculate-sump",
+      "description": "Zero-mesh 3D pixel diorama horror RPG in Godot 4 — pure GLSL compute SDF modeling + 3D Gaussian Splatting (EWA) + OKLab Bayer palette quantization.",
+      "created_at": "2026-12-11T03:19:07Z",
+      "first_seen": "2026-12-11",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1466712144",
       "name": "rajpoootanasss789-oss/power-director",
       "url": "https://github.com/rajpoootanasss789-oss/power-director",
@@ -2204,6 +2235,20 @@
       "license_name": "",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1489288086",
+      "name": "ranajahanzaib/vla-robustness-autopsy",
+      "url": "https://github.com/ranajahanzaib/vla-robustness-autopsy",
+      "description": "Evidence-led robustness evaluation and failure autopsy workspace for vision-language-action (VLA) robotics policies.",
+      "created_at": "2026-12-09T02:34:11Z",
+      "first_seen": "2026-12-11",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
       ],
       "paper_ids": []
     },
@@ -2513,6 +2558,20 @@
       "paper_ids": []
     },
     {
+      "id": "1483509549",
+      "name": "Silmas-Labs/ComfyUI-Ideogram46",
+      "url": "https://github.com/Silmas-Labs/ComfyUI-Ideogram46",
+      "description": "Native ComfyUI nodes for Ideogram 4.6 dev open weights (text-to-image and reference editing)",
+      "created_at": "2026-12-04T13:00:20Z",
+      "first_seen": "2026-12-11",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1487876091",
       "name": "Sixxxb/Afterfield",
       "url": "https://github.com/Sixxxb/Afterfield",
@@ -2737,7 +2796,7 @@
       "id": "1490029355",
       "name": "theSleepyPig/Sight-RLT",
       "url": "https://github.com/theSleepyPig/Sight-RLT",
-      "description": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+      "description": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models. Includes ManiSkill-Fine and code to reproduce RLT.",
       "created_at": "2026-12-09T14:44:48Z",
       "first_seen": "2026-12-10",
       "license": "Apache-2.0",
@@ -2866,6 +2925,20 @@
       "paper_ids": []
     },
     {
+      "id": "1491521389",
+      "name": "Ultimateplusoul/vegas-pro-free-2026",
+      "url": "https://github.com/Ultimateplusoul/vegas-pro-free-2026",
+      "description": "Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre-activated distributions of MAGIX's non-linear video editing suite VEGAS Pro that bypass licensing and activation DRM to unlock multi-track video editing, HDR color grading, audio mixing, and GPU-accelerated rendering without a paid license.",
+      "created_at": "2026-12-10T15:53:49Z",
+      "first_seen": "2026-12-11",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1462754088",
       "name": "urbandronedesign/4D-Studio",
       "url": "https://github.com/urbandronedesign/4D-Studio",
@@ -2876,6 +2949,20 @@
       "license_name": "",
       "topics": [
         "动态重建"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1491593380",
+      "name": "Utsav92/world-studio-4d",
+      "url": "https://github.com/Utsav92/world-studio-4d",
+      "description": "Image-to-4D and multi-view 3D Gaussian splatting on Apple Silicon (MLX + Metal)",
+      "created_at": "2026-12-10T16:54:23Z",
+      "first_seen": "2026-12-11",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 生成"
       ],
       "paper_ids": []
     },
@@ -2965,7 +3052,9 @@
       "topics": [
         "多模态 / 具身视觉"
       ],
-      "paper_ids": []
+      "paper_ids": [
+        "2612.16918"
+      ]
     },
     {
       "id": "1472870922",
@@ -3116,6 +3205,22 @@
       ]
     },
     {
+      "id": "1486555379",
+      "name": "zhangdongwei111/spvla-Research",
+      "url": "https://github.com/zhangdongwei111/spvla-Research",
+      "description": "ZDW research implementation of efficient Vision-Language-Action models",
+      "created_at": "2026-12-07T04:49:19Z",
+      "first_seen": "2026-12-11",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2506.12723"
+      ]
+    },
+    {
       "id": "1465247728",
       "name": "zhifeiji20/plush-contact-reconstruction",
       "url": "https://github.com/zhifeiji20/plush-contact-reconstruction",
@@ -3208,6 +3313,20 @@
       ]
     },
     {
+      "id": "1491109843",
+      "name": "ZSHYC/tennis4d",
+      "url": "https://github.com/ZSHYC/tennis4d",
+      "description": "Monocular tennis 4D reconstruction and replay based on TT4D",
+      "created_at": "2026-12-10T09:55:04Z",
+      "first_seen": "2026-12-11",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1468848873",
       "name": "ZzxArthur/vla-learning",
       "url": "https://github.com/ZzxArthur/vla-learning",
@@ -3223,6 +3342,54 @@
     }
   ],
   "events": [
+    {
+      "id": "repo:1492127942",
+      "repository_id": "1492127942",
+      "kind": "new",
+      "date": "2026-12-11T03:19:07Z",
+      "first_seen": "2026-12-11",
+      "title": "Raiden-MeixElysia/the-immaculate-sump",
+      "url": "https://github.com/Raiden-MeixElysia/the-immaculate-sump"
+    },
+    {
+      "id": "repo:1491593380",
+      "repository_id": "1491593380",
+      "kind": "new",
+      "date": "2026-12-10T16:54:23Z",
+      "first_seen": "2026-12-11",
+      "title": "Utsav92/world-studio-4d",
+      "url": "https://github.com/Utsav92/world-studio-4d"
+    },
+    {
+      "id": "repo:1491521389",
+      "repository_id": "1491521389",
+      "kind": "new",
+      "date": "2026-12-10T15:53:49Z",
+      "first_seen": "2026-12-11",
+      "title": "Ultimateplusoul/vegas-pro-free-2026",
+      "url": "https://github.com/Ultimateplusoul/vegas-pro-free-2026"
+    },
+    {
+      "id": "release:476569099",
+      "repository_id": "1487837471",
+      "kind": "release",
+      "date": "2026-12-10T11:29:31Z",
+      "first_seen": "2026-12-11",
+      "title": "v1.2.1 — fresh-token guarantees, full browser headers",
+      "version": "v1.2.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/q75511/infinall-proxy/releases/tag/v1.2.1"
+    },
+    {
+      "id": "repo:1491109843",
+      "repository_id": "1491109843",
+      "kind": "new",
+      "date": "2026-12-10T09:55:04Z",
+      "first_seen": "2026-12-11",
+      "title": "ZSHYC/tennis4d",
+      "url": "https://github.com/ZSHYC/tennis4d"
+    },
     {
       "id": "release:476413242",
       "repository_id": "1487837471",
@@ -3254,6 +3421,15 @@
       "url": "https://github.com/theSleepyPig/Sight-RLT"
     },
     {
+      "id": "repo:1490016501",
+      "repository_id": "1490016501",
+      "kind": "new",
+      "date": "2026-12-09T14:34:49Z",
+      "first_seen": "2026-12-11",
+      "title": "ky-ji/WM4VLA",
+      "url": "https://github.com/ky-ji/WM4VLA"
+    },
+    {
       "id": "repo:1489560248",
       "repository_id": "1489560248",
       "kind": "new",
@@ -3282,6 +3458,15 @@
       "first_seen": "2026-12-09",
       "title": "liangjian0533/text-to-image",
       "url": "https://github.com/liangjian0533/text-to-image"
+    },
+    {
+      "id": "repo:1489288086",
+      "repository_id": "1489288086",
+      "kind": "new",
+      "date": "2026-12-09T02:34:11Z",
+      "first_seen": "2026-12-11",
+      "title": "ranajahanzaib/vla-robustness-autopsy",
+      "url": "https://github.com/ranajahanzaib/vla-robustness-autopsy"
     },
     {
       "id": "repo:1489022660",
@@ -3393,6 +3578,15 @@
       "first_seen": "2026-12-09",
       "title": "LingQiong-AI-Lab/LQ-Molecule",
       "url": "https://github.com/LingQiong-AI-Lab/LQ-Molecule"
+    },
+    {
+      "id": "repo:1486555379",
+      "repository_id": "1486555379",
+      "kind": "new",
+      "date": "2026-12-07T04:49:19Z",
+      "first_seen": "2026-12-11",
+      "title": "zhangdongwei111/spvla-Research",
+      "url": "https://github.com/zhangdongwei111/spvla-Research"
     },
     {
       "id": "repo:1486541522",
@@ -3621,6 +3815,15 @@
       "prerelease": false,
       "weights": [],
       "url": "https://github.com/HappyFox001/CleanJepa/releases/tag/v0.2.0"
+    },
+    {
+      "id": "repo:1483509549",
+      "repository_id": "1483509549",
+      "kind": "new",
+      "date": "2026-12-04T13:00:20Z",
+      "first_seen": "2026-12-11",
+      "title": "Silmas-Labs/ComfyUI-Ideogram46",
+      "url": "https://github.com/Silmas-Labs/ComfyUI-Ideogram46"
     },
     {
       "id": "repo:1483485528",

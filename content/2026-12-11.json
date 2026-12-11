@@ -1,0 +1,94 @@
+{
+  "title": "视觉研究日报：世界模型、可控生成与动态重建前沿",
+  "summary": "本期从2026年12月10日前后arXiv记录中筛选6篇视觉研究重点论文，覆盖视频生成、世界模型、可控生成、三维几何与动态重建。重点保留具备相机条件、跨视角一致性或可补视角监督证据的生成工作，并对4D重建的相机与同步条件作明确说明。",
+  "tags": [
+    "视频生成",
+    "世界模型",
+    "可控生成",
+    "三维几何",
+    "动态重建"
+  ],
+  "highlights": [
+    "视频DiT相机适配器以SfM稀疏对应监督，生成视图可反哺三维重建",
+    "多玩家世界模型联合生成多视角视频与显式实体状态，强调跨视角一致性",
+    "综述涵盖可控相机视频生成、持久3D记忆、4D高斯时间重采样等方向"
+  ],
+  "markdown": "## 视频DiT中的相机适配器与SfM监督\n[arXiv](https://arxiv.org/abs/2612.16999)\n研究问题：视频扩散Transformer（DiT）隐含编码三维先验，但能否显式用于新视角合成尚不清楚。方法上，作者在冻结的1.3B参数视频DiT中加入并行相机注意力适配器，通过相机感知位置编码注入相对相机几何，并用已知相机极线几何验证的稀疏SIFT对应，以InfoNCE目标直接监督适配器的query-key投影，仅增加2.7%可训练参数。证据支持：在SeVA基准三个评测划分中的两个优于此前方法，最高28.1 dB PSNR，单次端到端可从一张或多张输入图像生成最多20个任意相机角度的几何一致新视角，且生成视图足以支撑下游3D高斯泼溅重建。适用场景为新视角合成与补视角监督；限制是依赖SIFT对应质量，跨视角一致性由重建结果间接评估。复现状态：未核实。\n\n## 多玩家世界模型与生成式世界状态\n[arXiv](https://arxiv.org/abs/2612.17162)\n研究问题：多玩家世界模型需在保持各玩家动作后果的同时合成共享环境的一致视图，现有方法或将物理状态留在视觉特征中，或借助外部状态模型分离演化。方法提出DONK，以共享状态扩散将每个实体建模为共享状态行中的token，与视频在同一网络中联合去噪，使物理动态与视觉合成耦合；共享状态蒸馏结合flow-map学习与在线策略分布匹配实现单步生成。证据支持：在四人Rocket League上取得最优表现，单步模型可实时运行，在视觉质量、控制与跨视角一致性上超过所有对比方法，并支持状态读取与编辑。适用场景为交互式多视角世界建模；限制是评测集中于单一游戏域。复现状态：未核实。\n\n## 视频扩散模型的相机控制与自渲染深度\n[arXiv](https://arxiv.org/abs/2612.16863)\n研究问题：相机控制的图像到视频生成需沿目标轨迹生成视角，同时场景物体持续运动；主流方法用外部分深度估计器渲染首帧，但深度与轨迹单位不一致且把运动物体当静态。方法VideoSRC发现视频DiT的相机适配器已编码场景几何，用轻量头通过适配器读出深度，沿轨迹渲染首帧后经inpainting输入回同一DiT，使相机控制与深度共享同一表示，训练视频的已知相机固定深度单位。证据支持：相比冻结DiT上的深度头，通过适配器读深度在未受深度监督前旋转误差降低11%，通过适配器监督深度使深度误差降低41%。适用场景为可控相机视频生成与几何优化；限制是定量证据集中于旋转与深度误差指标。复现状态：未核实。\n\n## 长时程视频世界模型的持续3D记忆\n[arXiv](https://arxiv.org/abs/2612.16990)\n研究问题：视频世界模型在长时程生成中维持空间一致性困难，尤其重访已建立场景时记忆机制效果随生成延长而衰减。方法PersistentMem维护经几何对齐的持久RGB-D记忆，并据此构建后续视频生成所需的三维几何，同时引入训练策略将记忆有效整合进长期视频生成。证据支持：实验表明在延长rollout中比现有方法保持更稳定的空间一致性，具体指标摘要未给出。适用场景为长时程交互式世界模型；限制是证据以定性一致性与相对比较为主。复现状态：未核实。\n\n## 可时间重采样的4D高斯泼溅\n[arXiv](https://arxiv.org/abs/2612.16838)\n研究问题：动态场景的可渲染资产需支持任意子帧时刻的连续新视角与新时间渲染，用于高帧率回放、慢动作与交互相应。方法TimeResGS引入多个局部规范锚点，以时间条件运动场将锚点变形到查询子帧时刻，实现帧间非线性运动，避免单一规范形变或逐高斯速度；并以Beta核不透明度公式自适应调制每个基元在时间区间内的贡献。证据支持：摘要称该表示支持连续新时间与新视角渲染，具体定量结果未在摘要列出；输入为多视角视频型拍摄，相机标定与同步条件来源未说明，标注未核实。适用场景为体积视频与动态渲染；限制是同步多视角采集条件未核实。复现状态：未核实。\n\n## 单目视频的4D Blender场景重建\n[arXiv](https://arxiv.org/abs/2612.08678)\n研究问题：从单目视频重建可编辑、物理合理的4D多物体交互场景用于具身仿真。方法Harness4D为两阶段agentic Real2Sim框架，Stage I在闭环harness中集成VGGT-1B、SAM 2.1、CoTracker3等4D感知与校验器，审计碰撞、实心包含与对比度；Stage II以冻结父分支与回归门控回滚精化。证据支持：摘要称实现零人工点击、推理时零多视角GT，将单RGB视频提升为可编辑4D Blender场景；输入为单目视频，无需相机标定与多机同步，具体精度指标摘要未给出。适用场景为具身仿真与场景编辑；限制是验证依赖自动校验器，定量证据有限。复现状态：未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.16999",
+      "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+      "summary": "Video diffusion transformers (DiTs), trained on large-scale video data, have been shown to encode rich 3D spatial priors. We show that this latent understanding can be made explicit for novel view synthesis through two lightweight interventions: (1) parallel camera attention adapters that inject relative camera geometry directly into attention through camera-aware positional encoding. (2) a sparse correspondence loss that uses sparse SIFT correspondences verified by known-camera epipolar geometry to directly supervise adapter query-key projections with an InfoNCE objective. Adding only 2.7% trainable parameters to a frozen 1.3B-parameter video DiT, our method generates a variable number of geometrically consistent novel views (up to 20) at arbitrary camera angles from one or more input images in a single end-to-end pass. On the SeVA benchmark, we outperform all prior methods on two of three evaluation splits, achieving up to 28.1 dB PSNR, while being significantly more parameter-efficient than dedicated NVS models. We further show that generated views are geometrically coherent enough for downstream 3D Gaussian Splatting reconstruction, producing 3D scene representations from a sin",
+      "url": "https://arxiv.org/abs/2612.16999",
+      "published": "2026-12-10T16:06:21Z",
+      "topics": [
+        "视频生成",
+        "高斯渲染",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.17162",
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world model that jointly generates multi-view video and explicit entity states. Shared-state diffusion represents each entity as a token in a shared state row and denoises these tokens together with the video in one network. This formulation couples physical dynamics with visual synthesis, grounds all views in a common world state, and enables state readout and editing throughout a rollout. Shared-state distillation combines flow-map learning with on-policy distribution matching to produce video and state in a single step, and aligns every view with the generated state. On four-player Rocket League, our method achieves state-of-the-art performance, and its one-step model runs in real time while surpassing every compared method in visual quality, control, and cross-view consistency and giving the best one-minute rollouts. Edits of the generated state carry ov",
+      "url": "https://arxiv.org/abs/2612.17162",
+      "published": "2026-12-10T17:31:12Z",
+      "topics": [
+        "视频生成",
+        "世界模型",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.16863",
+      "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+      "summary": "Camera-controlled image-to-video generation must follow a target camera trajectory while the objects in the scene keep moving. The most accurate methods render the first frame along the trajectory with depth from an external estimator. This depth is not in the units of the trajectory, so its scale has to be estimated for every clip, and it renders moving objects as if they were static. We show that the estimator is not needed: the adapters that steer the camera of a video diffusion transformer (DiT) already encode the geometry of the scene, so the DiT can predict the depth that controls its own camera. In Video Self-Rendered Conditioning (VideoSRC), a lightweight head reads depth through these adapters, the first frame is rendered along the trajectory with this depth, and the rendered frames return to the same DiT through its inpainting input. Camera control and depth share one representation. Compared to a depth head on the frozen DiT, reading depth through the adapters reduces the rotation error by 11% before they receive any depth supervision, and supervising depth through them reduces the depth error by 41%. The known cameras of the training videos fix the unit of depth, so no ",
+      "url": "https://arxiv.org/abs/2612.16863",
+      "published": "2026-12-10T14:50:12Z",
+      "topics": [
+        "视频生成",
+        "可控生成"
+      ]
+    },
+    {
+      "id": "2612.16990",
+      "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+      "summary": "Video world models predict future states through video generation conditioned on scene history and interactive controls.Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory mechanisms have improved generation consistency, yet their effectiveness degrades as generation extends. We present PersistentMem, a continual 3D memory mechanism for long-horizon video world models. Our method maintains a persistent RGB-D memory through geometric alignment and constructs 3D geometry for subsequent video generation. We further introduce a training strategy to effectively integrate this memory into long-term video generation. Extensive experiments demonstrate that PersistentMem maintains more stable spatial consistency than existing methods over extended rollouts.",
+      "url": "https://arxiv.org/abs/2612.16990",
+      "published": "2026-12-10T16:02:38Z",
+      "topics": [
+        "视频生成",
+        "世界模型"
+      ]
+    },
+    {
+      "id": "2612.16838",
+      "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video",
+      "summary": "3D reconstruction becomes valuable as a renderable asset by enabling continuous novel-view rendering beyond the captured cameras. For dynamic scenes, this capability should also extend along time, enabling rendering at arbitrary sub-frame moments for high-frame-rate playback, slow motion, and interactive control of volumetric videos. We present TimeResGS, a temporally resamplable 4D Gaussian representation for continuous novel-time and novel-view rendering. Our insight is that reliable temporal resampling requires each Gaussian to persist across multiple neighboring observations and capture complex, continuous motion between them. For motion, instead of representing the entire sequence by deforming a single canonical state or assigning each Gaussian primitive a velocity, we introduce multiple local canonical anchors over time and warp them to query sub-frame times using a time-conditioned motion field, enabling nonlinear motion between frames. For temporal visibility, we introduce a Beta-kernel opacity formulation that adaptively modulates each primitive's contribution within a temporal interval. This flexible profile allows each primitive to maintain sufficient temporal coverage w",
+      "url": "https://arxiv.org/abs/2612.16838",
+      "published": "2026-12-10T14:35:12Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "高斯渲染",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.08678",
+      "title": "Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim",
+      "summary": "Reconstructing editable, physically grounded 4D multi-object interactions from a monocular video is vital for embodied simulation. Neural 4DGS pipelines (e.g., HAT-4D) lack watertight collision meshes and require manual clicks under heavy occlusion, whereas blind video-to-Blender agents (e.g., Mini-BVB) suffer depth-scale illusions, inter-object penetration, solid-object engulfment, and pale-contour washout. We present Harness4D, a two-stage agentic Real2Sim framework lifting a single RGB video into an editable 4D Blender scene with zero human clicks and zero multi-view GT at inference. In Stage I (Harness4D v2), a multimodal coding agent runs inside a closed-loop harness uniting honest 4D sensing (obs4d: VGGT-1B, SAM 2.1, CoTracker3 with depth erosion and explicit NaN occlusion ledgers), 12+4 event sampling, on-demand track4d, and a SHA-256-gated verifier (check4d) auditing Collection-grouped BVH collisions, 6-ray Jordan-Brouwer solid containment, real-RGB studio backgrounds, and CIE Lab contrast. In Stage II, frozen-parent branching pairs source-only refinement (FTCD) and ray-visibility occlusion memory (M) with regression-gated rollback (Meta-Harness) plus dedicated kernels for ",
+      "url": "https://arxiv.org/abs/2612.08678",
+      "published": "2026-12-05T08:13:00Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "三维几何",
+        "几何基础模型",
+        "多模态 / 具身视觉"
+      ]
+    }
+  ],
+  "date": "2026-12-11",
+  "kind": "自动生成 · 网页日报"
+}
