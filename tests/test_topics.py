@@ -25,7 +25,8 @@ class ResearchCoverageTests(unittest.TestCase):
             ("2611.00001v1", "Video generation", "2026-11-13T00:00:00Z"),
             ("2611.00002v1", "Video generation", "2026-11-01T00:00:00Z"),
             ("2611.00003v1", "Video generation", "2026-11-15T00:00:00Z"),
-        ]), feed([("2611.00001v2", "Video generation with a world model", "2026-11-13T00:00:00Z")]), feed([]), feed([])]
+        ]), feed([("2611.00001v2", "Video generation with a world model", "2026-11-13T00:00:00Z")])]
+        feeds.extend(feed([]) for _ in range(len(ARXIV_QUERIES) - len(feeds)))
         with patch.object(generate, "request_data", side_effect=feeds) as request, patch.object(generate.time, "sleep"):
             papers = generate.collect_papers(datetime(2026, 11, 14, tzinfo=timezone.utc))
         self.assertEqual(len(papers), 1)
