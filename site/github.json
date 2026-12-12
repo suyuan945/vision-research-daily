@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-11T20:00:03+08:00",
+  "checked_at": "2026-12-12T20:17:58+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -899,6 +899,20 @@
       "paper_ids": []
     },
     {
+      "id": "1487848464",
+      "name": "editin-labs/awesome-video-editing",
+      "url": "https://github.com/editin-labs/awesome-video-editing",
+      "description": "A list of the best free tools and free assets for video editors: editors, sound effects, music, fonts, stock footage, captions and more.",
+      "created_at": "2026-12-08T02:19:32Z",
+      "first_seen": "2026-12-12",
+      "license": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1461307378",
       "name": "Edward-eng-crypto/LigSplat",
       "url": "https://github.com/Edward-eng-crypto/LigSplat",
@@ -1071,6 +1085,22 @@
         "图像生成"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1488789930",
+      "name": "Goya-ye/Everworld_main",
+      "url": "https://github.com/Goya-ye/Everworld_main",
+      "description": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+      "created_at": "2026-12-08T17:16:27Z",
+      "first_seen": "2026-12-12",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "2612.08518"
+      ]
     },
     {
       "id": "662028682",
@@ -1432,6 +1462,46 @@
         "视频编辑"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1491890474",
+      "name": "jqtangust/Awesome-Code2Video",
+      "url": "https://github.com/jqtangust/Awesome-Code2Video",
+      "description": "🎬 Official Repository of Code-to-Video Generation: Paradigms, Agents, Systems, and Evaluation",
+      "created_at": "2026-12-10T21:56:04Z",
+      "first_seen": "2026-12-12",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "1706.03762",
+        "1707.06347",
+        "2103.00020",
+        "2202.05822",
+        "2204.03458",
+        "2209.14792",
+        "2210.06877",
+        "2211.11559",
+        "2212.09748",
+        "2302.05543",
+        "2303.08128",
+        "2304.14400",
+        "2305.15393",
+        "2306.09310",
+        "2307.04725",
+        "2308.15224",
+        "2309.15091",
+        "2309.17444",
+        "2310.12945",
+        "2311.12631",
+        "2311.13608",
+        "2311.15127",
+        "2311.17982",
+        "2312.03641",
+        "2312.09067"
+      ]
     },
     {
       "id": "1479678290",
@@ -2357,6 +2427,22 @@
         "2104.02180",
         "2610.28480",
         "2611.01729"
+      ]
+    },
+    {
+      "id": "1490826052",
+      "name": "rocPAI-Forge/vla-hip",
+      "url": "https://github.com/rocPAI-Forge/vla-hip",
+      "description": "HIP inference engine for Vision-Language-Action policies on AMD GPUs",
+      "created_at": "2026-12-10T05:05:04Z",
+      "first_seen": "2026-12-12",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2612.13120"
       ]
     },
     {
@@ -3352,6 +3438,15 @@
       "url": "https://github.com/Raiden-MeixElysia/the-immaculate-sump"
     },
     {
+      "id": "repo:1491890474",
+      "repository_id": "1491890474",
+      "kind": "new",
+      "date": "2026-12-10T21:56:04Z",
+      "first_seen": "2026-12-12",
+      "title": "jqtangust/Awesome-Code2Video",
+      "url": "https://github.com/jqtangust/Awesome-Code2Video"
+    },
+    {
       "id": "repo:1491593380",
       "repository_id": "1491593380",
       "kind": "new",
@@ -3401,6 +3496,195 @@
       "prerelease": false,
       "weights": [],
       "url": "https://github.com/q75511/infinall-proxy/releases/tag/v1.2.0"
+    },
+    {
+      "id": "release:476210111",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:21:54Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.4.1: the paper (arXiv:2612.13120) and G1 demo documents; outputs bit for bit v0.4.0's",
+      "version": "v0.4.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.4.1"
+    },
+    {
+      "id": "release:476210084",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:21:52Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.4.0: eleven models, X-VLA and LingBot-VLA-V2 new; outputs bit for bit v0.4.0-rc1's",
+      "version": "v0.4.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.4.0"
+    },
+    {
+      "id": "release:476209979",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:21:51Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.3.4: the G1 demo from scratch, its engines side by side, LIBERO-10 in real time; outputs bit for bit v0.3.3's",
+      "version": "v0.3.4",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.3.4"
+    },
+    {
+      "id": "release:476208131",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:21:41Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.3.3: GR00T N1.7 drives a simulated Unitree G1; outputs bit for bit v0.3.2's",
+      "version": "v0.3.3",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.3.3"
+    },
+    {
+      "id": "release:476208120",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:18:56Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.3.2: documents only; outputs bit for bit v0.3.1's",
+      "version": "v0.3.2",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.3.2"
+    },
+    {
+      "id": "release:476206674",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:18:55Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.3.1: VLA-JEPA faster; outputs bit for bit v0.3.0's",
+      "version": "v0.3.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.3.1"
+    },
+    {
+      "id": "release:476206649",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:48Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.3.0: VLA-JEPA's ViT attention on fp16 WMMA",
+      "version": "v0.3.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.3.0"
+    },
+    {
+      "id": "release:476206631",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:47Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.2.5",
+      "version": "v0.2.5",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.2.5"
+    },
+    {
+      "id": "release:476206613",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:45Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.2.4: VLA-JEPA faster with 2 views, vla.cpp's ROCm backend timed on the same inputs; outputs bit for bit v0.2.3's",
+      "version": "v0.2.4",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.2.4"
+    },
+    {
+      "id": "release:476206566",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:44Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.2.3: the 2026-11-08 performance report and its export tool; outputs bit for bit v0.2.2's",
+      "version": "v0.2.3",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.2.3"
+    },
+    {
+      "id": "release:476206541",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:39Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.2.2: GR00T N1.7 and VLA-JEPA faster; outputs bit for bit v0.2.1's",
+      "version": "v0.2.2",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.2.2"
+    },
+    {
+      "id": "release:476206526",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:38Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.2.1: GR00T N1.7's GEAR-SONIC checkpoint on its own page; outputs bit for bit v0.2.0's",
+      "version": "v0.2.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.2.1"
+    },
+    {
+      "id": "release:476206476",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:36Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.2.0: VLA-JEPA, GR00T N1.7 on the GEAR-SONIC checkpoint",
+      "version": "v0.2.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.2.0"
+    },
+    {
+      "id": "release:476206446",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:32Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.1.1: opt-in blocking waits, half the CPU while predicting",
+      "version": "v0.1.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.1.1"
+    },
+    {
+      "id": "release:476206418",
+      "repository_id": "1490826052",
+      "kind": "release",
+      "date": "2026-12-10T05:16:30Z",
+      "first_seen": "2026-12-12",
+      "title": "v0.1.0: SmolVLA, pi0.5 and GR00T N1.7 on gfx1151",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/rocPAI-Forge/vla-hip/releases/tag/v0.1.0"
+    },
+    {
+      "id": "repo:1490826052",
+      "repository_id": "1490826052",
+      "kind": "new",
+      "date": "2026-12-10T05:05:04Z",
+      "first_seen": "2026-12-12",
+      "title": "rocPAI-Forge/vla-hip",
+      "url": "https://github.com/rocPAI-Forge/vla-hip"
     },
     {
       "id": "repo:1490068426",
@@ -3478,6 +3762,15 @@
       "url": "https://github.com/maghraby995-maker/creator-video-studio"
     },
     {
+      "id": "repo:1488789930",
+      "repository_id": "1488789930",
+      "kind": "new",
+      "date": "2026-12-08T17:16:27Z",
+      "first_seen": "2026-12-12",
+      "title": "Goya-ye/Everworld_main",
+      "url": "https://github.com/Goya-ye/Everworld_main"
+    },
+    {
       "id": "repo:1488195922",
       "repository_id": "1488195922",
       "kind": "new",
@@ -3530,6 +3823,15 @@
       "first_seen": "2026-12-10",
       "title": "Sixxxb/Afterfield",
       "url": "https://github.com/Sixxxb/Afterfield"
+    },
+    {
+      "id": "repo:1487848464",
+      "repository_id": "1487848464",
+      "kind": "new",
+      "date": "2026-12-08T02:19:32Z",
+      "first_seen": "2026-12-12",
+      "title": "editin-labs/awesome-video-editing",
+      "url": "https://github.com/editin-labs/awesome-video-editing"
     },
     {
       "id": "repo:1487837471",
