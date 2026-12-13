@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-12T20:17:58+08:00",
+  "checked_at": "2026-12-13T17:58:44+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -985,6 +985,20 @@
       ]
     },
     {
+      "id": "1489295500",
+      "name": "facebookresearch/surround",
+      "url": "https://github.com/facebookresearch/surround",
+      "description": "Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "created_at": "2026-12-09T02:43:21Z",
+      "first_seen": "2026-12-13",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "934997412",
       "name": "facebookresearch/vggt",
       "url": "https://github.com/facebookresearch/vggt",
@@ -1671,6 +1685,20 @@
       ]
     },
     {
+      "id": "1488307546",
+      "name": "lanbai212/OrbitCell",
+      "url": "https://github.com/lanbai212/OrbitCell",
+      "description": "OrbitCell: A Unified Multi-Omics Cellular World Model — Technical Report & Official Python SDK/CLI (Lightweight Cloud Edition)",
+      "created_at": "2026-12-08T10:32:29Z",
+      "first_seen": "2026-12-13",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1484555571",
       "name": "Leng-mx/reconstruction-atlas",
       "url": "https://github.com/Leng-mx/reconstruction-atlas",
@@ -1757,6 +1785,20 @@
       "paper_ids": [
         "2612.10366"
       ]
+    },
+    {
+      "id": "1494279052",
+      "name": "ljrseals-dev/Text-to-Image",
+      "url": "https://github.com/ljrseals-dev/Text-to-Image",
+      "description": "Building a Nano Banana-Class Model with the Boy Scouts Harness A systematic engineering guide to diffusion-transformer image generation and editing on consumer hardware",
+      "created_at": "2026-12-12T19:20:31Z",
+      "first_seen": "2026-12-13",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1475697369",
@@ -1856,6 +1898,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1494334259",
+      "name": "mahmoud2003mn-bit/Text_To_Image",
+      "url": "https://github.com/mahmoud2003mn-bit/Text_To_Image",
+      "description": "Fine-tuning Stable Diffusion v1.5 with LoRA (U-Net + Text Encoder) on Oxford 102 Flowers",
+      "created_at": "2026-12-12T20:29:57Z",
+      "first_seen": "2026-12-13",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -3110,7 +3166,9 @@
       "topics": [
         "高斯渲染"
       ],
-      "paper_ids": []
+      "paper_ids": [
+        "2608.20335"
+      ]
     },
     {
       "id": "1467140980",
@@ -3429,6 +3487,24 @@
   ],
   "events": [
     {
+      "id": "repo:1494334259",
+      "repository_id": "1494334259",
+      "kind": "new",
+      "date": "2026-12-12T20:29:57Z",
+      "first_seen": "2026-12-13",
+      "title": "mahmoud2003mn-bit/Text_To_Image",
+      "url": "https://github.com/mahmoud2003mn-bit/Text_To_Image"
+    },
+    {
+      "id": "repo:1494279052",
+      "repository_id": "1494279052",
+      "kind": "new",
+      "date": "2026-12-12T19:20:31Z",
+      "first_seen": "2026-12-13",
+      "title": "ljrseals-dev/Text-to-Image",
+      "url": "https://github.com/ljrseals-dev/Text-to-Image"
+    },
+    {
       "id": "repo:1492127942",
       "repository_id": "1492127942",
       "kind": "new",
@@ -3744,6 +3820,15 @@
       "url": "https://github.com/liangjian0533/text-to-image"
     },
     {
+      "id": "repo:1489295500",
+      "repository_id": "1489295500",
+      "kind": "new",
+      "date": "2026-12-09T02:43:21Z",
+      "first_seen": "2026-12-13",
+      "title": "facebookresearch/surround",
+      "url": "https://github.com/facebookresearch/surround"
+    },
+    {
       "id": "repo:1489288086",
       "repository_id": "1489288086",
       "kind": "new",
@@ -3769,6 +3854,15 @@
       "first_seen": "2026-12-12",
       "title": "Goya-ye/Everworld_main",
       "url": "https://github.com/Goya-ye/Everworld_main"
+    },
+    {
+      "id": "repo:1488307546",
+      "repository_id": "1488307546",
+      "kind": "new",
+      "date": "2026-12-08T10:32:29Z",
+      "first_seen": "2026-12-13",
+      "title": "lanbai212/OrbitCell",
+      "url": "https://github.com/lanbai212/OrbitCell"
     },
     {
       "id": "repo:1488195922",
