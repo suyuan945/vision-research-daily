@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-13T17:58:44+08:00",
+  "checked_at": "2026-12-14T18:39:51+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -389,6 +389,22 @@
         "2608.15265",
         "2608.17956",
         "2608.25927"
+      ]
+    },
+    {
+      "id": "1488405209",
+      "name": "bf2harven/Sample-and-Fuse",
+      "url": "https://github.com/bf2harven/Sample-and-Fuse",
+      "description": "Official repository for \"Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions\". Code coming soon.",
+      "created_at": "2026-12-08T12:03:30Z",
+      "first_seen": "2026-12-14",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": [
+        "2612.13496"
       ]
     },
     {
@@ -1404,6 +1420,20 @@
       "license_name": "",
       "topics": [
         "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1491207242",
+      "name": "JamChaos/PixWorld4D",
+      "url": "https://github.com/JamChaos/PixWorld4D",
+      "description": "Official code for PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport",
+      "created_at": "2026-12-10T11:25:46Z",
+      "first_seen": "2026-12-14",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
       ],
       "paper_ids": []
     },
@@ -2616,6 +2646,20 @@
       "paper_ids": []
     },
     {
+      "id": "1495606880",
+      "name": "sh1755/MiniVLA-Vision-Language-Action-Robotic-Manipulation",
+      "url": "https://github.com/sh1755/MiniVLA-Vision-Language-Action-Robotic-Manipulation",
+      "description": "An end-to-end Vision–Language–Action (VLA) framework for intelligent robotic manipulation, integrating computer vision, natural language understanding, imitation learning and closed-loop robotic control for simulation and real-world applications.",
+      "created_at": "2026-12-13T23:42:32Z",
+      "first_seen": "2026-12-14",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1462044853",
       "name": "shack8888/WorldModeler-app",
       "url": "https://github.com/shack8888/WorldModeler-app",
@@ -2754,6 +2798,22 @@
         "视频编辑"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1495736153",
+      "name": "SonyResearch/slice-edit",
+      "url": "https://github.com/SonyResearch/slice-edit",
+      "description": "Inference code for fast image/video editing",
+      "created_at": "2026-12-14T02:46:35Z",
+      "first_seen": "2026-12-14",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": [
+        "2612.16694"
+      ]
     },
     {
       "id": "1468726805",
@@ -3319,6 +3379,20 @@
       ]
     },
     {
+      "id": "1495772168",
+      "name": "yvehu/trajectory-video-generation",
+      "url": "https://github.com/yvehu/trajectory-video-generation",
+      "description": "DL4CV project on trajectory-controlled generation from first and last frames.",
+      "created_at": "2026-12-14T03:33:32Z",
+      "first_seen": "2026-12-14",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "可控生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1456959703",
       "name": "zerokhong1/gs4d_viewer",
       "url": "https://github.com/zerokhong1/gs4d_viewer",
@@ -3487,6 +3561,33 @@
   ],
   "events": [
     {
+      "id": "repo:1495772168",
+      "repository_id": "1495772168",
+      "kind": "new",
+      "date": "2026-12-14T03:33:32Z",
+      "first_seen": "2026-12-14",
+      "title": "yvehu/trajectory-video-generation",
+      "url": "https://github.com/yvehu/trajectory-video-generation"
+    },
+    {
+      "id": "repo:1495736153",
+      "repository_id": "1495736153",
+      "kind": "new",
+      "date": "2026-12-14T02:46:35Z",
+      "first_seen": "2026-12-14",
+      "title": "SonyResearch/slice-edit",
+      "url": "https://github.com/SonyResearch/slice-edit"
+    },
+    {
+      "id": "repo:1495606880",
+      "repository_id": "1495606880",
+      "kind": "new",
+      "date": "2026-12-13T23:42:32Z",
+      "first_seen": "2026-12-14",
+      "title": "sh1755/MiniVLA-Vision-Language-Action-Robotic-Manipulation",
+      "url": "https://github.com/sh1755/MiniVLA-Vision-Language-Action-Robotic-Manipulation"
+    },
+    {
       "id": "repo:1494334259",
       "repository_id": "1494334259",
       "kind": "new",
@@ -3551,6 +3652,15 @@
       "prerelease": false,
       "weights": [],
       "url": "https://github.com/q75511/infinall-proxy/releases/tag/v1.2.1"
+    },
+    {
+      "id": "repo:1491207242",
+      "repository_id": "1491207242",
+      "kind": "new",
+      "date": "2026-12-10T11:25:46Z",
+      "first_seen": "2026-12-14",
+      "title": "JamChaos/PixWorld4D",
+      "url": "https://github.com/JamChaos/PixWorld4D"
     },
     {
       "id": "repo:1491109843",
@@ -3854,6 +3964,15 @@
       "first_seen": "2026-12-12",
       "title": "Goya-ye/Everworld_main",
       "url": "https://github.com/Goya-ye/Everworld_main"
+    },
+    {
+      "id": "repo:1488405209",
+      "repository_id": "1488405209",
+      "kind": "new",
+      "date": "2026-12-08T12:03:30Z",
+      "first_seen": "2026-12-14",
+      "title": "bf2harven/Sample-and-Fuse",
+      "url": "https://github.com/bf2harven/Sample-and-Fuse"
     },
     {
       "id": "repo:1488307546",

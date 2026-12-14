@@ -1,0 +1,75 @@
+{
+  "title": "视觉生成与动态重建：从可控视频到几何感知世界模型",
+  "summary": "本期重点选出 5 篇近期视觉研究，覆盖 4D 网格生成、可控世界生成、视频运动编辑、流式视频推荐与几何基础模型。Mosaic4D 以相机射线锚定逐帧三维输出，是唯一具备明确 4D 生成证据的论文；ArchaeoRestore 和 AnchorWorld 提供三维几何与多提示空间控制线索，但相机条件与跨视角一致性证据仍需核实；其余两篇分别补充点轨迹可控视频编辑和几何模型位姿优化。未发现满足“同步稀疏多视角”明确证据的动态重建论文，因此未强行归类为 4D 重建。",
+  "tags": [
+    "4D 生成",
+    "三维几何",
+    "可控生成",
+    "视频生成",
+    "几何基础模型"
+  ],
+  "highlights": [
+    "Mosaic4D：射线锚定的逐帧三维网格生成，统一单图、多视角和动态 4D 输出。",
+    "ArchaeoRestore：以视频生成和证据锚定提升修复的三维几何与纹理一致性。",
+    "AnchorWorld：面向稀疏文本锚点的可空间控制三维世界生成。",
+    "Agentic Video Motion Editing：点轨迹条件实现显式动作与事件编辑。",
+    "EPO：无关键点匹配的边缘位姿优化，显著提升冻结 3D 基础模型的相机估计。"
+  ],
+  "markdown": "## Mosaic4D: Ray-Anchored 4D Mesh Generation\n[arXiv](https://arxiv.org/abs/2612.18685)\n\n研究问题是从视频生成高质量 4D 网格时，逐帧图像证据与生成几何之间的对应易失配，且固定规范包围盒会在大位移或大形变下损失分辨率。Mosaic4D 为每帧建立锚定相机射线的紧包围盒，联合求解各盒体位置，并引入 box token 解析帧间相对尺度与深度，使几何投影对齐像素；同一架构覆盖单图、多视角和动态生成。论文报告其在 ActionBench 及新基准上达到 SOTA，是本期最明确的 4D 生成候选；但方法以视频为条件、未聚焦同步多视角采集，相机标定与跨视角一致性未核实。适用动态资产与虚拟世界构建，代码状态未核实。\n\n## ArchaeoRestore: Text-Guided Video Generation for 3D Archaeological Restoration\n[arXiv](https://arxiv.org/abs/2612.18421)\n\n针对多类型退化下三维文物修复中纹理、完整几何与保留完好表面的矛盾，论文提出文本引导的视频修复框架，并用证据锚定提升机制仅在输入网格不完整处补全。作者构建 damaged-intact 对的 ArchaeoPairs 数据集，覆盖渲染视频、文本和损伤掩码；基准比较图像到三维、直接三维和视频方法。其优势是保留未损伤表面并联合恢复几何与纹理，但相机条件、跨视角几何约束细节未核实，不能据此确认可用于补视角监督。适用文化遗产数字修复，代码状态未核实。\n\n## AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport\n[arXiv](https://arxiv.org/abs/2612.18458)\n\n研究稀疏文本锚点下的多提示三维世界生成，现有融合策略未显式建模提示间特征对应且局部解码导致高斯参数与边界不一致。AnchorWorld 采用无训练框架，引入空间 token 传输，以经验分布和空间加权 Wasserstein 重心建立特征级对应，并处理重叠区域一致性。其价值在于空间可控的三维场景生成；但输入为文本/布局锚点而非相机条件，跨视角一致性仅有局部重叠融合线索，细节未核实。适用可探索三维环境与仿真内容创作，代码状态未核实。\n\n## Agentic Video Motion Editing with Point Tracks\n[arXiv](https://arxiv.org/abs/2612.17336)\n\n针对“改变发生了什么而非外观”的视频编辑，论文让编程智能体用视觉工具提取源视频点轨迹，并按提示编写目标轨迹代码，再由轨迹条件视频到视频模型生成编辑结果，最后经新会话复查修订。其可控性来自显式轨迹，而非从文本推断动作，未变化轨迹用于保持场景。实验报告在动作、交互与物理事件编辑上优于开源编辑器与商业视频生成模型。适用事件级视频改写；限制是依赖点跟踪质量且需人审，代码状态未核实。\n\n## Edge-based Pose Optimization for 3D Foundation Models Revisited\n[arXiv](https://arxiv.org/abs/2612.18375)\n\n多视角三维基础模型重建快但相机位姿不及传统 SfM。论文仅用图像边缘与亚像素残差，在由粗到细计划下联合优化冻结 3DFM 的相机与深度，无需关键点匹配或轨迹；支持离线、在线重建与重定位。作者报告在 ETH3D 将 VGGT-Ω 的 AUC@1 从 23.1 提至 86.4，并匹配或超过 COLMAP+LoMa 且最高 16 倍加速。该工作提供相机标定与几何优化证据，但对象是静态多视角而非同步动态 4D；代码已在来源中给出链接，状态已核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.18685",
+      "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+      "summary": "Generating high-quality 4D meshes from video, a key step toward building dynamic virtual worlds, requires a precise correspondence between each frame's image evidence and the generated geometry. Existing 4D generators generate the whole sequence in one canonical box, which costs resolution and quality under large translations and deformations. We introduce Mosaic4D, which generates every frame in its own tight box anchored on the frame's camera rays and solves for the placement of all boxes jointly, so the geometry always projects exactly onto its pixels while the frames exchange information implicitly in latent space. By design, this per-frame conditioning avoids inconsistent feature aggregation, remains valid under deformation, and enables single-image, multi-view and dynamic generation in one unified architecture. We further propose a novel box token from which the model resolves each frame's relative scale, which moves the box along its rays and recovers the object's relative depth; at test time, a ray-anchored box optimization places a tight box around the object. Mosaic4D generates high-quality 4D meshes and sets the state of the art on ActionBench and on our new, more challe",
+      "url": "https://arxiv.org/abs/2612.18685",
+      "published": "2026-12-11T15:24:53Z",
+      "topics": [
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.18421",
+      "title": "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation",
+      "summary": "Digital restoration of archaeological artifacts is important for cultural heritage preservation. However, under multi-type degradation, reconstructing fine texture and complete 3D geometry while preserving the intact surface remains challenging. 2D inpainting often introduces cross-view 3D inconsistencies, while 3D generative models rarely restore geometry and texture jointly under text guidance. We introduce ArchaeoRestore, a text-guided framework that repairs damaged scans using video restoration and Evidence-Anchored Lifting, preserving the intact surface and adding fill only where the input mesh is incomplete. Since paired data are scarce, we build ArchaeoPairs Dataset with damaged-intact pairs, rendered videos, text descriptions, and damage masks for domain adaptation and evaluation. Benchmarking image-to-3D, direct 3D, and video-based methods across intact, damaged, and missing regions in 2D and 3D shows that ArchaeoRestore preserves the intact surface while restoring damaged regions and the missing shape with minimal invented surface.",
+      "url": "https://arxiv.org/abs/2612.18421",
+      "published": "2026-12-11T12:28:13Z",
+      "topics": [
+        "视频生成",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.18458",
+      "title": "AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport",
+      "summary": "3D world generation aims to create coherent, explorable 3D environments from sparse high-level inputs such as text prompts or spatial layouts, supporting applications including immersive content creation, virtual reality, and autonomous driving simulation. Recent works have scaled pretrained 3D asset generators to worlds by composing local assets or coordinating overlapping windows, reducing reliance on scene-level training data. However, multi-prompt spatial control remains challenging because existing fusion strategies do not explicitly model feature correspondences between prompts: they either assume that matching sequence positions imply semantic correspondence or blend independently computed predictions. Local decoding of overlapping regions can also cause inconsistent Gaussian parameters and boundary artifacts. To address these limitations, we propose AnchorWorld, a training-free framework for spatially controllable 3D world generation from sparse text anchors, integrating three key components: 1) Spatial token transport: We represent contextual tokens as empirical distributions and compute spatially weighted Wasserstein barycenters to establish feature-level correspondences ",
+      "url": "https://arxiv.org/abs/2612.18458",
+      "published": "2026-12-11T12:57:50Z",
+      "topics": [
+        "世界模型"
+      ]
+    },
+    {
+      "id": "2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-mo",
+      "url": "https://arxiv.org/abs/2612.17336",
+      "published": "2026-12-10T18:59:33Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2612.18375",
+      "title": "Edge-based Pose Optimization for 3D Foundation Models Revisited",
+      "summary": "Multi-view 3D foundation models (3DFMs) reconstruct scenes in seconds, but their camera poses are less accurate than those of classical Structure-from-Motion (SfM), which relies on feature matching and bundle adjustment. We show that edge alignment, with no keypoint matching or tracks, closes the gap once its ambiguity, discretization, and conditioning are addressed. Our method jointly optimizes the cameras and depth of a frozen 3DFM by aligning image edges with sub-pixel residuals on a coarse-to-fine schedule. It serves offline and online reconstruction and visual relocalization. On ETH3D, it lifts the AUC@1 of VGGT-$Ω$ from 23.1 to 86.4 (87.4 with the featuremetric stage) and matches or exceeds COLMAP+LoMa on every offline pose benchmark at up to 16$\\times$ lower runtime. Applied unchanged to six 3DFMs, it brings all of them above 80 AUC@1 averaged over ETH3D and DTU. Online, it has the lowest trajectory error on six of eight datasets, and in relocalization it matches or exceeds the state of the art. Code is available at https://github.com/mattiadurso/EPO.",
+      "url": "https://arxiv.org/abs/2612.18375",
+      "published": "2026-12-11T11:40:09Z",
+      "topics": [
+        "三维几何",
+        "几何基础模型"
+      ]
+    }
+  ],
+  "date": "2026-12-14",
+  "kind": "自动生成 · 网页日报"
+}
