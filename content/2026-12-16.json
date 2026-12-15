@@ -1,0 +1,83 @@
+{
+  "title": "视觉研究日报：几何基础模型、可控4D重建与生成",
+  "summary": "本日筛选出5篇高相关视觉研究论文：GenMap利用视频扩散先验提升稀疏视图三维重建；Surround实现稀疏视角下的相机可控360度视频生成；Bri4Dge以4D点轨迹连接智能体推理与视频世界模型；COG4D完成对象完整几何的4D场景重建；Fast4DGS加速4D高斯泼溅优化。这些工作覆盖几何基础模型、可控生成、具身视觉、4D重建与高斯渲染。所有论文均来自arXiv 2026年12月11日至14日的记录，代码与复现状态未在来源中说明。",
+  "tags": [
+    "几何基础模型",
+    "可控生成",
+    "4D重建",
+    "高斯渲染",
+    "多模态与具身视觉"
+  ],
+  "highlights": [
+    "GenMap表明视频扩散骨干在三维重建精度上随规模扩展显著优于DINO初始化",
+    "Surround以点云渲染为条件实现稀疏无序视角的360度相机可控视频生成",
+    "Bri4Dge通过可编辑4D点轨迹将智能体推理接入世界模型预测与动作生成",
+    "COG4D从RGB视频重建对象完整几何并保持场景相对尺度与时间姿态",
+    "Fast4DGS以块结构二阶优化将4D高斯训练从迭代密集型转向分钟级"
+  ],
+  "markdown": "## GenMap：用视频生成先验扩展前馈三维重建\n[arXiv](https://arxiv.org/abs/2612.22925)\n研究问题是如何利用视频扩散模型作为三维重建的更强基础。GenMap将预训练视频扩散Transformer与直接几何解码结合，从稀疏无位姿图像单次前向联合预测场景几何、相机位姿、内参和度量尺度。证据显示，在相同训练数据与监督下，1.3B至14B视频扩散骨干的几何精度增益显著陡于0.3B至6.7B的DINO初始化MapAnything；14B模型在MapAnything公开基准上取得最佳点图精度。适用场景包括稀疏视角重建与相机位姿联合估计；限制是依赖视频生成预训练先验。代码状态未核实。\n\n## Surround：稀疏视角下的360度相机可控视频生成\n[arXiv](https://arxiv.org/abs/2612.22924)\n研究问题是如何从少量无序透视图像生成相机可控的360度视频。Surround对预训练视频扩散模型做最小改动微调，以点云渲染为条件而非Plucker射线，从而提升相机控制精度并减少后训练；在透视渲染失效的视场外区域，360度渲染仍保留重建点以持续引导生成，并辅以输入图像作为上下文。该工作还蒸馏出少步自回归生成器以流式输出长视频。适用场景是沉浸式场景探索与稀疏视角补全；限制在于依赖输入图像质量与点云重建。代码状态未核实。\n\n## Bri4Dge：用4D点轨迹连接智能体推理与世界模型预测\n[arXiv](https://arxiv.org/abs/2612.19475)\n研究问题是视频世界模型的像素预测难以被检查和修正。Bri4Dge联合生成视频与度量3D点轨迹随时间演化，构成可编辑的4D点几何计划；动作仅从点潜变量解码。视觉语言智能体检查生成轨迹并编辑相关点，世界模型据此重新生成视频与轨迹，再解码动作，从而把几何修正同时接入未来预测与动作生成。仿真中智能体引导将FurnitureBench四任务平均成功率从20.8%提升至47.5%，RoboCasa365复合任务从7.7%提升至27.4%。限制是依赖预训练视频扩散Transformer与仿真环境。代码状态未核实。\n\n## COG4D：面向对象完整几何的4D场景重建\n[arXiv](https://arxiv.org/abs/2612.22443)\n研究问题是现有4D重建受限于输入帧中可见表面，难以保持对象完整几何、场景相对尺度与时间状态。COG4D给定RGB视频与对象查询，将场景表示为观测支持的环境和持续对象实体，每个实体具有先验补全的规范几何、场景相对尺度和时变位姿。其流程包含对象感知场景分解、轨迹级对象补全和对应引导的对象锚定，并用冻结的现成模型将补全对象与场景观测对齐。论文只说明输入为RGB视频与对象查询，相机标定、多机位与同步条件未在给定来源中说明，标注为未核实。适用场景包括具身系统动态场景表示；限制是对象查询需求与对现成模型的依赖。代码状态未核实。\n\n## Fast4DGS：分钟级优化4D高斯泼溅\n[arXiv](https://arxiv.org/abs/2612.21437)\n研究问题是4D高斯泼溅的大规模时空优化依赖Adam等迭代优化器，重建耗时高。Fast4DGS观察每个动态高斯的局部Hessian具有明显块结构，主导二阶交互集中在少数参数组，据此将参数分块并跨高斯并行求解局部Newton系统，避免构造全局Hessian，同时以时空稳定策略保持随机局部更新稳定。证据支持该方法在保留主导耦合的同时加速4DGS重建。适用场景是动态新视角合成的快速训练；限制是仅来自摘要描述，详细实验与代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.22925",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything models spanning 0.3B to 6.7B. After further training on the same datasets as MapAnything (Apache), our 14B model achieves the best pointmap accuracy in MapAnything's published benchmark, surpassing VGGT-$Ω",
+      "url": "https://arxiv.org/abs/2612.22925",
+      "published": "2026-12-14T18:55:41Z",
+      "topics": [
+        "视频生成",
+        "三维几何",
+        "几何基础模型"
+      ]
+    },
+    {
+      "id": "2612.22924",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8",
+      "url": "https://arxiv.org/abs/2612.22924",
+      "published": "2026-12-14T18:55:40Z",
+      "topics": [
+        "视频生成",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.19475",
+      "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+      "summary": "Video world models predict the consequences of robot actions, but their predictions are difficult to inspect and correct through pixels alone. We present a world model that exposes its predicted future as metric 3D point trajectories over time, i.e. 4D points, providing an editable geometric plan. The model jointly generates video and point trajectories using a pretrained video diffusion transformer and decodes robot actions solely from the point latent. A vision-language agent inspects the generated trajectories alongside current observations, identifies anticipated task failures, and edits the relevant points. The world model then regenerates video and point trajectories from the edited plan and decodes actions from the regenerated point latent. This connects geometric corrections to both future prediction and action generation. In simulation, agent steering increases average success from 20.8% to 47.5% on four FurnitureBench assembly tasks and from 7.7% to 27.4% on RoboCasa365 composite tasks. These results show that an explicit metric plan lets agent reasoning correct anticipated failures before execution, with the largest gains on long tasks whose later steps depend on earlier",
+      "url": "https://arxiv.org/abs/2612.19475",
+      "published": "2026-12-11T23:12:13Z",
+      "topics": [
+        "视频生成",
+        "世界模型",
+        "多模态 / 具身视觉"
+      ]
+    },
+    {
+      "id": "2612.22443",
+      "title": "Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction",
+      "summary": "Embodied systems require dynamic scene representations in which objects retain complete geometry, scene-relative size, and temporal state, rather than only the surfaces visible in each frame. Existing 4D reconstruction recovers increasingly coherent geometry and motion, but its completeness remains bounded by input-supported surfaces. We present COG4D, an object-complete 4D reconstruction framework that represents a scene as an observation-supported environment and persistent object entities, each with one prior-completed canonical geometry, one scene-relative scale, and time-varying poses. Given only RGB video and object queries, Object-Aware Scene Decomposition recovers the environment and track-indexed partial observations, Track-Level Object Completion instantiates one canonical geometry per track, and Correspondence-Guided Object Grounding anchors these objects in the scene using frozen, off-the-shelf models. A completed object is scale-ambiguous and canonical, whereas its observations are already registered to the scene; our framework bridges them by lifting render-indexed matches into object-to-scene 3D correspondences, and Track-Level Joint Grounding jointly estimates one s",
+      "url": "https://arxiv.org/abs/2612.22443",
+      "published": "2026-12-14T15:12:01Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "多模态 / 具身视觉"
+      ]
+    },
+    {
+      "id": "2612.21437",
+      "title": "Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes",
+      "summary": "4D Gaussian Splatting (4DGS) enables high-quality dynamic novel-view synthesis with real-time rendering, yet reconstruction remains slow due to large-scale spatiotemporal optimization. Existing 4DGS methods largely rely on iteration-intensive first-order optimizers such as Adam. Although recent work has explored second-order optimization to accelerate static 3DGS, extending them to 4DGS is non-trivial: global solvers are prohibitively expensive, whereas attribute-wise local solvers ignore structured couplings induced by motion and temporal visibility. To this end, we present Fast4DGS, a structure-aware second-order optimization framework for efficient 4DGS reconstruction. Our observation is that the local Hessian of each dynamic Gaussian exhibits a clear block structure, with dominant second-order interactions concentrated within a few parameter groups and weaker interactions across groups. We therefore partition each Gaussian parameters into compact blocks and solve the resulting local Newton systems in parallel across Gaussians, preserving dominant couplings without forming the global Hessian. To stabilize stochastic local updates across views and time, we introduce spatiotempora",
+      "url": "https://arxiv.org/abs/2612.21437",
+      "published": "2026-12-14T03:47:39Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "高斯渲染",
+        "三维几何"
+      ]
+    }
+  ],
+  "date": "2026-12-16",
+  "kind": "自动生成 · 网页日报"
+}

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-14T18:39:51+08:00",
+  "checked_at": "2026-12-16T00:43:10+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -352,6 +352,20 @@
       "paper_ids": []
     },
     {
+      "id": "1496028133",
+      "name": "azg-dev/supersplat",
+      "url": "https://github.com/azg-dev/supersplat",
+      "description": "3D Gaussian Splat Editor",
+      "created_at": "2026-12-14T08:26:05Z",
+      "first_seen": "2026-12-16",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1488195922",
       "name": "AzureRossi/Awesome-Code-World-Model",
       "url": "https://github.com/AzureRossi/Awesome-Code-World-Model",
@@ -390,6 +404,20 @@
         "2608.17956",
         "2608.25927"
       ]
+    },
+    {
+      "id": "1493940912",
+      "name": "BANXIA6616/holo-3dgs-card",
+      "url": "https://github.com/BANXIA6616/holo-3dgs-card",
+      "description": "3D Gaussian Splatting holographic card viewer",
+      "created_at": "2026-12-12T13:34:21Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1488405209",
@@ -668,6 +696,20 @@
       "license_name": "",
       "topics": [
         "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1497214823",
+      "name": "cnsdqd-dyb/MG4D",
+      "url": "https://github.com/cnsdqd-dyb/MG4D",
+      "description": "MG4D · Training-Free Spatiotemporal Multigrid Optimization for Online 4D Gaussian Splatting | Project website",
+      "created_at": "2026-12-15T03:32:31Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
       ],
       "paper_ids": []
     },
@@ -1045,6 +1087,20 @@
       "paper_ids": []
     },
     {
+      "id": "1497786173",
+      "name": "fornhere/edit-motoru",
+      "url": "https://github.com/fornhere/edit-motoru",
+      "description": "Forn AI • Ham ses ve ekran kaydından kurguya, kendi tarzınızı öğretebileceğiniz video edit skill’i.",
+      "created_at": "2026-12-15T12:56:31Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1463628169",
       "name": "franciscoliu/SAFI",
       "url": "https://github.com/franciscoliu/SAFI",
@@ -1169,6 +1225,20 @@
       "first_seen": "2026-11-14",
       "license": "MIT",
       "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1496263447",
+      "name": "haihai666666/ReelCraft-Studio",
+      "url": "https://github.com/haihai666666/ReelCraft-Studio",
+      "description": "**A video editing workbench, your way.**",
+      "created_at": "2026-12-14T11:55:50Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
       "topics": [
         "视频编辑"
       ],
@@ -1699,6 +1769,20 @@
       ]
     },
     {
+      "id": "1496217573",
+      "name": "kujirabiyori/4dgs-unity-colliders",
+      "url": "https://github.com/kujirabiyori/4dgs-unity-colliders",
+      "description": "Import 4D Gaussian Splatting (4DGS) into Unity with colliders / 4DGS をコライダ付きで Unity に取り込むツール",
+      "created_at": "2026-12-14T11:14:36Z",
+      "first_seen": "2026-12-16",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1490016501",
       "name": "ky-ji/WM4VLA",
       "url": "https://github.com/ky-ji/WM4VLA",
@@ -1725,6 +1809,20 @@
       "license_name": "Other",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1489494975",
+      "name": "LanceHE6/agy-google-flow",
+      "url": "https://github.com/LanceHE6/agy-google-flow",
+      "description": "Drive Google Flow directly inside Antigravity — with a native MCP App workbench, real-time credits & project sync, Nano Banana image generation, Omni/Veo video generation, and inline chat previews.",
+      "created_at": "2026-12-09T06:44:26Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
       ],
       "paper_ids": []
     },
@@ -1946,6 +2044,20 @@
       "paper_ids": []
     },
     {
+      "id": "1496086515",
+      "name": "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide",
+      "url": "https://github.com/MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide",
+      "description": "专注打开机器人神经网络“黑盒”的世界模型初创公司 World Mechanics 获 a16z 领投 3,000 万美元融资——深度拆解空间计算、仿真可视化与 AI 开发者在租用高显存云 GPU 与订阅工具时，怎么用 CoreGold 虚拟卡 做好精细控费。",
+      "created_at": "2026-12-14T09:19:01Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1488006110",
       "name": "MassLab-SII/WorldAAKit",
       "url": "https://github.com/MassLab-SII/WorldAAKit",
@@ -2045,6 +2157,20 @@
       "license_name": "",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1497553287",
+      "name": "MohammadImran906/Text-to-Image-Generator",
+      "url": "https://github.com/MohammadImran906/Text-to-Image-Generator",
+      "description": "An AI-powered Text-to-Image Generator built with Python, Flask, and Stable Diffusion v1.5. Transform natural language prompts into stunning AI-generated images with customizable artistic styles, aspect ratios, real-time previews, and PNG downloads.",
+      "created_at": "2026-12-15T09:30:14Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -2339,6 +2465,20 @@
       "paper_ids": []
     },
     {
+      "id": "1496414736",
+      "name": "qingqing-ucas/TimeResGS",
+      "url": "https://github.com/qingqing-ucas/TimeResGS",
+      "description": "Official project page for TimeResGS — Temporally Resamplable 4D Gaussian Splatting for Volumetric Video (AAAI 2027)",
+      "created_at": "2026-12-14T14:02:37Z",
+      "first_seen": "2026-12-16",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1477591441",
       "name": "quantskills/agent-world-model-scientist",
       "url": "https://github.com/quantskills/agent-world-model-scientist",
@@ -2419,6 +2559,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1493768322",
+      "name": "realyoking/Better-Muse-Video-Generate-Skill",
+      "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill",
+      "description": "A Muse skill for directed AI video generation — full script, timing, camera movement, character & voice consistency, multi-part merging, and an end check before delivery.",
+      "created_at": "2026-12-12T10:17:31Z",
+      "first_seen": "2026-12-16",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频生成"
       ],
       "paper_ids": []
     },
@@ -2600,6 +2754,20 @@
       "license_name": "",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1495275044",
+      "name": "SCAAAAAAR-lab/gaussian-scene-studio",
+      "url": "https://github.com/SCAAAAAAR-lab/gaussian-scene-studio",
+      "description": "3D Gaussian splat and mesh scene editor",
+      "created_at": "2026-12-13T16:56:47Z",
+      "first_seen": "2026-12-16",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
       ],
       "paper_ids": []
     },
@@ -3169,6 +3337,22 @@
       "paper_ids": []
     },
     {
+      "id": "1490093700",
+      "name": "valeoai/JoLI",
+      "url": "https://github.com/valeoai/JoLI",
+      "description": "JoLI: Boosting Driving World Models with LiDAR Supervision. Official implementation",
+      "created_at": "2026-12-09T15:35:44Z",
+      "first_seen": "2026-12-16",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.17126"
+      ]
+    },
+    {
       "id": "1460718377",
       "name": "Viprasol-Tech/claude-video-editing-skills",
       "url": "https://github.com/Viprasol-Tech/claude-video-editing-skills",
@@ -3561,6 +3745,78 @@
   ],
   "events": [
     {
+      "id": "repo:1497786173",
+      "repository_id": "1497786173",
+      "kind": "new",
+      "date": "2026-12-15T12:56:31Z",
+      "first_seen": "2026-12-16",
+      "title": "fornhere/edit-motoru",
+      "url": "https://github.com/fornhere/edit-motoru"
+    },
+    {
+      "id": "repo:1497553287",
+      "repository_id": "1497553287",
+      "kind": "new",
+      "date": "2026-12-15T09:30:14Z",
+      "first_seen": "2026-12-16",
+      "title": "MohammadImran906/Text-to-Image-Generator",
+      "url": "https://github.com/MohammadImran906/Text-to-Image-Generator"
+    },
+    {
+      "id": "repo:1497214823",
+      "repository_id": "1497214823",
+      "kind": "new",
+      "date": "2026-12-15T03:32:31Z",
+      "first_seen": "2026-12-16",
+      "title": "cnsdqd-dyb/MG4D",
+      "url": "https://github.com/cnsdqd-dyb/MG4D"
+    },
+    {
+      "id": "repo:1496414736",
+      "repository_id": "1496414736",
+      "kind": "new",
+      "date": "2026-12-14T14:02:37Z",
+      "first_seen": "2026-12-16",
+      "title": "qingqing-ucas/TimeResGS",
+      "url": "https://github.com/qingqing-ucas/TimeResGS"
+    },
+    {
+      "id": "repo:1496263447",
+      "repository_id": "1496263447",
+      "kind": "new",
+      "date": "2026-12-14T11:55:50Z",
+      "first_seen": "2026-12-16",
+      "title": "haihai666666/ReelCraft-Studio",
+      "url": "https://github.com/haihai666666/ReelCraft-Studio"
+    },
+    {
+      "id": "repo:1496217573",
+      "repository_id": "1496217573",
+      "kind": "new",
+      "date": "2026-12-14T11:14:36Z",
+      "first_seen": "2026-12-16",
+      "title": "kujirabiyori/4dgs-unity-colliders",
+      "url": "https://github.com/kujirabiyori/4dgs-unity-colliders"
+    },
+    {
+      "id": "repo:1496086515",
+      "repository_id": "1496086515",
+      "kind": "new",
+      "date": "2026-12-14T09:19:01Z",
+      "first_seen": "2026-12-16",
+      "title": "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide",
+      "url": "https://github.com/MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide"
+    },
+    {
+      "id": "repo:1496028133",
+      "repository_id": "1496028133",
+      "kind": "new",
+      "date": "2026-12-14T08:26:05Z",
+      "first_seen": "2026-12-16",
+      "title": "azg-dev/supersplat",
+      "url": "https://github.com/azg-dev/supersplat"
+    },
+    {
       "id": "repo:1495772168",
       "repository_id": "1495772168",
       "kind": "new",
@@ -3588,6 +3844,15 @@
       "url": "https://github.com/sh1755/MiniVLA-Vision-Language-Action-Robotic-Manipulation"
     },
     {
+      "id": "repo:1495275044",
+      "repository_id": "1495275044",
+      "kind": "new",
+      "date": "2026-12-13T16:56:47Z",
+      "first_seen": "2026-12-16",
+      "title": "SCAAAAAAR-lab/gaussian-scene-studio",
+      "url": "https://github.com/SCAAAAAAR-lab/gaussian-scene-studio"
+    },
+    {
       "id": "repo:1494334259",
       "repository_id": "1494334259",
       "kind": "new",
@@ -3604,6 +3869,24 @@
       "first_seen": "2026-12-13",
       "title": "ljrseals-dev/Text-to-Image",
       "url": "https://github.com/ljrseals-dev/Text-to-Image"
+    },
+    {
+      "id": "repo:1493940912",
+      "repository_id": "1493940912",
+      "kind": "new",
+      "date": "2026-12-12T13:34:21Z",
+      "first_seen": "2026-12-16",
+      "title": "BANXIA6616/holo-3dgs-card",
+      "url": "https://github.com/BANXIA6616/holo-3dgs-card"
+    },
+    {
+      "id": "repo:1493768322",
+      "repository_id": "1493768322",
+      "kind": "new",
+      "date": "2026-12-12T10:17:31Z",
+      "first_seen": "2026-12-16",
+      "title": "realyoking/Better-Muse-Video-Generate-Skill",
+      "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill"
     },
     {
       "id": "repo:1492127942",
@@ -3873,6 +4156,15 @@
       "url": "https://github.com/rocPAI-Forge/vla-hip"
     },
     {
+      "id": "repo:1490093700",
+      "repository_id": "1490093700",
+      "kind": "new",
+      "date": "2026-12-09T15:35:44Z",
+      "first_seen": "2026-12-16",
+      "title": "valeoai/JoLI",
+      "url": "https://github.com/valeoai/JoLI"
+    },
+    {
       "id": "repo:1490068426",
       "repository_id": "1490068426",
       "kind": "new",
@@ -3907,6 +4199,15 @@
       "first_seen": "2026-12-10",
       "title": "ritaxavier765-prog/coregold-usdt-vcc-amd-fei-fei-li-world-model-atlas-3d-gpu-billing-guide",
       "url": "https://github.com/ritaxavier765-prog/coregold-usdt-vcc-amd-fei-fei-li-world-model-atlas-3d-gpu-billing-guide"
+    },
+    {
+      "id": "repo:1489494975",
+      "repository_id": "1489494975",
+      "kind": "new",
+      "date": "2026-12-09T06:44:26Z",
+      "first_seen": "2026-12-16",
+      "title": "LanceHE6/agy-google-flow",
+      "url": "https://github.com/LanceHE6/agy-google-flow"
     },
     {
       "id": "release:474780925",

@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本日筛选出5篇高相关视觉研究论文：GenMap利用视频扩散先验提升稀疏视图三维重建；Surround实现稀疏视角下的相机可控360度视频生成；Bri4Dge以4D点轨迹连接智能体推理与视频世界模型；COG4D完成对象完整几何的4D场景重建；Fast4DGS加速4D高斯泼溅优化。这些工作覆盖几何基础模型、可控生成、具身视觉、4D重建与高斯渲染。所有论文均来自arXiv 2026年12月11日至14日的记录，代码与复现状态未在来源中说明。"><title>视觉研究日报：几何基础模型、可控4D重建与生成 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-16 / 自动生成 · 网页日报</div><h1>视觉研究日报：几何基础模型、可控4D重建与生成</h1><p class="article-intro">本日筛选出5篇高相关视觉研究论文：GenMap利用视频扩散先验提升稀疏视图三维重建；Surround实现稀疏视角下的相机可控360度视频生成；Bri4Dge以4D点轨迹连接智能体推理与视频世界模型；COG4D完成对象完整几何的4D场景重建；Fast4DGS加速4D高斯泼溅优化。这些工作覆盖几何基础模型、可控生成、具身视觉、4D重建与高斯渲染。所有论文均来自arXiv 2026年12月11日至14日的记录，代码与复现状态未在来源中说明。</p><div class="tag-list"><span class="tag">几何基础模型</span><span class="tag">可控生成</span><span class="tag">4D重建</span><span class="tag">高斯渲染</span><span class="tag">多模态与具身视觉</span></div></div><article class="prose"><h2>GenMap：用视频生成先验扩展前馈三维重建</h2>
+<p><a href="https://arxiv.org/abs/2612.22925">arXiv</a>
+研究问题是如何利用视频扩散模型作为三维重建的更强基础。GenMap将预训练视频扩散Transformer与直接几何解码结合，从稀疏无位姿图像单次前向联合预测场景几何、相机位姿、内参和度量尺度。证据显示，在相同训练数据与监督下，1.3B至14B视频扩散骨干的几何精度增益显著陡于0.3B至6.7B的DINO初始化MapAnything；14B模型在MapAnything公开基准上取得最佳点图精度。适用场景包括稀疏视角重建与相机位姿联合估计；限制是依赖视频生成预训练先验。代码状态未核实。</p>
+<h2>Surround：稀疏视角下的360度相机可控视频生成</h2>
+<p><a href="https://arxiv.org/abs/2612.22924">arXiv</a>
+研究问题是如何从少量无序透视图像生成相机可控的360度视频。Surround对预训练视频扩散模型做最小改动微调，以点云渲染为条件而非Plucker射线，从而提升相机控制精度并减少后训练；在透视渲染失效的视场外区域，360度渲染仍保留重建点以持续引导生成，并辅以输入图像作为上下文。该工作还蒸馏出少步自回归生成器以流式输出长视频。适用场景是沉浸式场景探索与稀疏视角补全；限制在于依赖输入图像质量与点云重建。代码状态未核实。</p>
+<h2>Bri4Dge：用4D点轨迹连接智能体推理与世界模型预测</h2>
+<p><a href="https://arxiv.org/abs/2612.19475">arXiv</a>
+研究问题是视频世界模型的像素预测难以被检查和修正。Bri4Dge联合生成视频与度量3D点轨迹随时间演化，构成可编辑的4D点几何计划；动作仅从点潜变量解码。视觉语言智能体检查生成轨迹并编辑相关点，世界模型据此重新生成视频与轨迹，再解码动作，从而把几何修正同时接入未来预测与动作生成。仿真中智能体引导将FurnitureBench四任务平均成功率从20.8%提升至47.5%，RoboCasa365复合任务从7.7%提升至27.4%。限制是依赖预训练视频扩散Transformer与仿真环境。代码状态未核实。</p>
+<h2>COG4D：面向对象完整几何的4D场景重建</h2>
+<p><a href="https://arxiv.org/abs/2612.22443">arXiv</a>
+研究问题是现有4D重建受限于输入帧中可见表面，难以保持对象完整几何、场景相对尺度与时间状态。COG4D给定RGB视频与对象查询，将场景表示为观测支持的环境和持续对象实体，每个实体具有先验补全的规范几何、场景相对尺度和时变位姿。其流程包含对象感知场景分解、轨迹级对象补全和对应引导的对象锚定，并用冻结的现成模型将补全对象与场景观测对齐。论文只说明输入为RGB视频与对象查询，相机标定、多机位与同步条件未在给定来源中说明，标注为未核实。适用场景包括具身系统动态场景表示；限制是对象查询需求与对现成模型的依赖。代码状态未核实。</p>
+<h2>Fast4DGS：分钟级优化4D高斯泼溅</h2>
+<p><a href="https://arxiv.org/abs/2612.21437">arXiv</a>
+研究问题是4D高斯泼溅的大规模时空优化依赖Adam等迭代优化器，重建耗时高。Fast4DGS观察每个动态高斯的局部Hessian具有明显块结构，主导二阶交互集中在少数参数组，据此将参数分块并跨高斯并行求解局部Newton系统，避免构造全局Hessian，同时以时空稳定策略保持随机局部更新稳定。证据支持该方法在保留主导耦合的同时加速4DGS重建。适用场景是动态新视角合成的快速训练；限制是仅来自摘要描述，详细实验与代码状态未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+</article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>
