@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T00:43:10+08:00",
+  "checked_at": "2026-12-16T18:09:58+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -188,6 +188,20 @@
       "first_seen": "2026-11-14",
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1493213916",
+      "name": "AltanEsmer/Video-Gen",
+      "url": "https://github.com/AltanEsmer/Video-Gen",
+      "description": "Video Generation Harness Test with Astra 6.3",
+      "created_at": "2026-12-11T21:40:40Z",
+      "first_seen": "2026-12-16",
+      "license": "MIT",
+      "license_name": "MIT License",
       "topics": [
         "视频生成"
       ],
@@ -1431,6 +1445,20 @@
       "first_seen": "2026-12-01",
       "license": "",
       "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1497375036",
+      "name": "isalikov/cinecut",
+      "url": "https://github.com/isalikov/cinecut",
+      "description": "A headless, agent-native video editing engine in Rust.",
+      "created_at": "2026-12-15T06:41:33Z",
+      "first_seen": "2026-12-16",
+      "license": "MIT",
+      "license_name": "MIT License",
       "topics": [
         "视频编辑"
       ],
@@ -2758,6 +2786,22 @@
       "paper_ids": []
     },
     {
+      "id": "1493923734",
+      "name": "sarapieri/plami",
+      "url": "https://github.com/sarapieri/plami",
+      "description": "PLAMI: agentic framework that PLAns, Monitors, and Intervenes with a frozen vision-language-action (VLA) policy. ",
+      "created_at": "2026-12-12T13:16:01Z",
+      "first_seen": "2026-12-16",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2612.19034"
+      ]
+    },
+    {
       "id": "1495275044",
       "name": "SCAAAAAAR-lab/gaussian-scene-studio",
       "url": "https://github.com/SCAAAAAAR-lab/gaussian-scene-studio",
@@ -2840,6 +2884,22 @@
         "世界模型"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1496210465",
+      "name": "shawksliang/DECODE",
+      "url": "https://github.com/shawksliang/DECODE",
+      "description": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
+      "created_at": "2026-12-14T11:08:08Z",
+      "first_seen": "2026-12-16",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "2612.18615"
+      ]
     },
     {
       "id": "1483354821",
@@ -3118,6 +3178,22 @@
       ],
       "paper_ids": [
         "2507.21809"
+      ]
+    },
+    {
+      "id": "1496191003",
+      "name": "TencentARC/JiT-World",
+      "url": "https://github.com/TencentARC/JiT-World",
+      "description": "An agentic world model that grows where you go.",
+      "created_at": "2026-12-14T10:50:44Z",
+      "first_seen": "2026-12-16",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.22951"
       ]
     },
     {
@@ -3745,6 +3821,18 @@
   ],
   "events": [
     {
+      "id": "release:483460904",
+      "repository_id": "1497375036",
+      "kind": "release",
+      "date": "2026-12-15T15:36:37Z",
+      "first_seen": "2026-12-16",
+      "title": "Cinecut v0.1.0",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/isalikov/cinecut/releases/tag/v0.1.0"
+    },
+    {
       "id": "repo:1497786173",
       "repository_id": "1497786173",
       "kind": "new",
@@ -3761,6 +3849,15 @@
       "first_seen": "2026-12-16",
       "title": "MohammadImran906/Text-to-Image-Generator",
       "url": "https://github.com/MohammadImran906/Text-to-Image-Generator"
+    },
+    {
+      "id": "repo:1497375036",
+      "repository_id": "1497375036",
+      "kind": "new",
+      "date": "2026-12-15T06:41:33Z",
+      "first_seen": "2026-12-16",
+      "title": "isalikov/cinecut",
+      "url": "https://github.com/isalikov/cinecut"
     },
     {
       "id": "repo:1497214823",
@@ -3797,6 +3894,24 @@
       "first_seen": "2026-12-16",
       "title": "kujirabiyori/4dgs-unity-colliders",
       "url": "https://github.com/kujirabiyori/4dgs-unity-colliders"
+    },
+    {
+      "id": "repo:1496210465",
+      "repository_id": "1496210465",
+      "kind": "new",
+      "date": "2026-12-14T11:08:08Z",
+      "first_seen": "2026-12-16",
+      "title": "shawksliang/DECODE",
+      "url": "https://github.com/shawksliang/DECODE"
+    },
+    {
+      "id": "repo:1496191003",
+      "repository_id": "1496191003",
+      "kind": "new",
+      "date": "2026-12-14T10:50:44Z",
+      "first_seen": "2026-12-16",
+      "title": "TencentARC/JiT-World",
+      "url": "https://github.com/TencentARC/JiT-World"
     },
     {
       "id": "repo:1496086515",
@@ -3880,6 +3995,15 @@
       "url": "https://github.com/BANXIA6616/holo-3dgs-card"
     },
     {
+      "id": "repo:1493923734",
+      "repository_id": "1493923734",
+      "kind": "new",
+      "date": "2026-12-12T13:16:01Z",
+      "first_seen": "2026-12-16",
+      "title": "sarapieri/plami",
+      "url": "https://github.com/sarapieri/plami"
+    },
+    {
       "id": "repo:1493768322",
       "repository_id": "1493768322",
       "kind": "new",
@@ -3887,6 +4011,15 @@
       "first_seen": "2026-12-16",
       "title": "realyoking/Better-Muse-Video-Generate-Skill",
       "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill"
+    },
+    {
+      "id": "repo:1493213916",
+      "repository_id": "1493213916",
+      "kind": "new",
+      "date": "2026-12-11T21:40:40Z",
+      "first_seen": "2026-12-16",
+      "title": "AltanEsmer/Video-Gen",
+      "url": "https://github.com/AltanEsmer/Video-Gen"
     },
     {
       "id": "repo:1492127942",
