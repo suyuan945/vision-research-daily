@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T18:09:58+08:00",
+  "checked_at": "2026-12-17T11:12:38+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -2381,6 +2381,20 @@
       ]
     },
     {
+      "id": "1496424070",
+      "name": "pavan-somarajupalli/VLA-annotation-portfolio",
+      "url": "https://github.com/pavan-somarajupalli/VLA-annotation-portfolio",
+      "description": "My Vision-Language-Action annotation portfolio",
+      "created_at": "2026-12-14T14:09:45Z",
+      "first_seen": "2026-12-17",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1457685899",
       "name": "PaxOrcnode/Cineloop-resp",
       "url": "https://github.com/PaxOrcnode/Cineloop-resp",
@@ -2433,6 +2447,20 @@
       "license_name": "",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1497928175",
+      "name": "PolyWorldModel/PolyWorldModel",
+      "url": "https://github.com/PolyWorldModel/PolyWorldModel",
+      "description": "Let AI explore the consequences of different choices in a world model before acting in the real world.",
+      "created_at": "2026-12-15T14:49:49Z",
+      "first_seen": "2026-12-17",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "世界模型"
       ],
       "paper_ids": []
     },
@@ -2916,6 +2944,20 @@
       "paper_ids": []
     },
     {
+      "id": "1494977672",
+      "name": "SherLockLiu4869/OldPages-Text-to-Image",
+      "url": "https://github.com/SherLockLiu4869/OldPages-Text-to-Image",
+      "description": "旧页 · 在浏览器中排印文字，自由叠加纸纹与油墨效果，复制或保存为 PNG。",
+      "created_at": "2026-12-13T12:05:43Z",
+      "first_seen": "2026-12-17",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1464196784",
       "name": "shraddhu1524/AI-Text-to-Image-Generator",
       "url": "https://github.com/shraddhu1524/AI-Text-to-Image-Generator",
@@ -3310,6 +3352,46 @@
       ],
       "paper_ids": [
         "2611.29259"
+      ]
+    },
+    {
+      "id": "1498019870",
+      "name": "Tommy-Bie/Awesome-Video-Code-World-Models",
+      "url": "https://github.com/Tommy-Bie/Awesome-Video-Code-World-Models",
+      "description": "A curated list of Code World Models for video generation, interactive games, and generative worlds, including papers, benchmarks, datasets, and implementations.",
+      "created_at": "2026-12-15T16:01:01Z",
+      "first_seen": "2026-12-17",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2510.01174",
+        "2602.11757",
+        "2608.25927",
+        "2609.15863",
+        "2609.25652",
+        "2609.35023",
+        "2610.01614",
+        "2610.02205",
+        "2610.02451",
+        "2610.05033",
+        "2610.12374",
+        "2610.15166",
+        "2610.20811",
+        "2610.21283",
+        "2610.26811",
+        "2610.27999",
+        "2610.28630",
+        "2610.28827",
+        "2610.31466",
+        "2610.35864",
+        "2610.38468",
+        "2610.40191",
+        "2610.40339",
+        "2610.40607",
+        "2611.09894"
       ]
     },
     {
@@ -3821,6 +3903,15 @@
   ],
   "events": [
     {
+      "id": "repo:1498019870",
+      "repository_id": "1498019870",
+      "kind": "new",
+      "date": "2026-12-15T16:01:01Z",
+      "first_seen": "2026-12-17",
+      "title": "Tommy-Bie/Awesome-Video-Code-World-Models",
+      "url": "https://github.com/Tommy-Bie/Awesome-Video-Code-World-Models"
+    },
+    {
       "id": "release:483460904",
       "repository_id": "1497375036",
       "kind": "release",
@@ -3831,6 +3922,15 @@
       "prerelease": false,
       "weights": [],
       "url": "https://github.com/isalikov/cinecut/releases/tag/v0.1.0"
+    },
+    {
+      "id": "repo:1497928175",
+      "repository_id": "1497928175",
+      "kind": "new",
+      "date": "2026-12-15T14:49:49Z",
+      "first_seen": "2026-12-17",
+      "title": "PolyWorldModel/PolyWorldModel",
+      "url": "https://github.com/PolyWorldModel/PolyWorldModel"
     },
     {
       "id": "repo:1497786173",
@@ -3867,6 +3967,15 @@
       "first_seen": "2026-12-16",
       "title": "cnsdqd-dyb/MG4D",
       "url": "https://github.com/cnsdqd-dyb/MG4D"
+    },
+    {
+      "id": "repo:1496424070",
+      "repository_id": "1496424070",
+      "kind": "new",
+      "date": "2026-12-14T14:09:45Z",
+      "first_seen": "2026-12-17",
+      "title": "pavan-somarajupalli/VLA-annotation-portfolio",
+      "url": "https://github.com/pavan-somarajupalli/VLA-annotation-portfolio"
     },
     {
       "id": "repo:1496414736",
@@ -3966,6 +4075,15 @@
       "first_seen": "2026-12-16",
       "title": "SCAAAAAAR-lab/gaussian-scene-studio",
       "url": "https://github.com/SCAAAAAAR-lab/gaussian-scene-studio"
+    },
+    {
+      "id": "repo:1494977672",
+      "repository_id": "1494977672",
+      "kind": "new",
+      "date": "2026-12-13T12:05:43Z",
+      "first_seen": "2026-12-17",
+      "title": "SherLockLiu4869/OldPages-Text-to-Image",
+      "url": "https://github.com/SherLockLiu4869/OldPages-Text-to-Image"
     },
     {
       "id": "repo:1494334259",

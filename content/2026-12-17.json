@@ -1,0 +1,88 @@
+{
+  "title": "视觉研究日报：动态几何、可控生成与具身世界模型",
+  "summary": "本期聚焦动态重建与生成式几何监督：JODY联合优化动态高斯与演员图，WorldTour以参考照片和点云投影驱动可相机控制的长程漫游，SemiColon用渲染监督弥合内窥镜几何基础模型缺口；同时选入多镜头世界建模、四维机器人场景预测与身份保持视频编辑，均注明实验条件与复现核实边界。",
+  "tags": [
+    "动态重建",
+    "高斯渲染",
+    "可控生成",
+    "几何基础模型",
+    "世界模型",
+    "4D 重建",
+    "视频生成"
+  ],
+  "highlights": [
+    "JODY联合优化动态高斯与演员图，处理碎片化身份与缺失状态",
+    "WorldTour用互联网稀疏照片生成相机控制、时间连续的飞越视频",
+    "SemiColon以精确渲染标签微调多视图几何模型，面向内窥镜",
+    "RoboWorld4D单次前向预测度量三维场景运动，服务机器人操作"
+  ],
+  "markdown": "## JODY: Joint Dynamic Actor Graph and Scene Reconstruction\n[arXiv](https://arxiv.org/abs/2612.24861)\n面向动态场景重建中“每个演员的观测如何聚合、随时间的轨迹如何保持”的耦合难题，JODY将动态高斯场景重建与演员图优化联合求解，把输入3D轨迹视为潜在物理演员的假设而非固定监督。该方法合并兼容的轨迹片段为持久演员根节点，并以渲染结果验证关联、优化时间耦合轨迹、恢复缺失生命周期状态。输入摘要报告在噪声人体轨迹、受控损坏与自动生成伪轨迹上评估；摘要未说明同步多视角、相机标定与场景类型，故相关条件未核实。适用于动态高斯资产构建与轨迹—重建互相校正的研究场景；限制在于仍依赖输入轨迹假设的质量与较长程优化的计算开销，代码复现状态未核实。\n\n## WorldTour: Tour the World Using Internet Photos\n[arXiv](https://arxiv.org/abs/2612.25140)\n针对少量互联网照片覆盖稀疏、光照天气与瞬态内容不一致的问题，WorldTour微调预训练视频世界模型，以参考照片、支撑照片与自生成帧为条件，结合点云投影与空间记忆生成可相机控制的长程飞越视频，无需逐场景优化。其设计让支撑照片提供场景结构、参考照片提供外观、生成帧提供时间连续性，并在MegaScenes上报告360度轨道等连贯飞越结果，与NeRF-OSR、Wild DL3DV对比。适用于稀疏照片到可漫游视频的补视角生成与几何监督预研；限制包括生成外观仍可能偏离真实未观测区域、长时记忆效果依赖训练分布，且摘要未给出可复现代码信息。\n\n## SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision\n[arXiv](https://arxiv.org/abs/2612.23533)\n内窥镜视频缺少精确几何标签，自然场景预训练的几何基础模型迁移到结肠时先验失配。SemiColon构建合成数据管线：在CT结肠造影的肠段上模拟内窥镜轨迹得到精确深度与相机位姿，用深度条件视频生成模型产生接近真实外观的片段，再拟合表面材质并在分割几何上重渲染，形成外观真实且几何、材质标签精确的监督。作者以25,000个片段微调Déjà View得到DV-Colon，预测深度、相机位姿、相对反照率与高光；在C3VD仿体基准上报告深度误差较最强基线降低46%，整段合成视频相机轨迹误差11.9 mm（次优47.0 mm）。适用于内窥镜多视图几何与材质恢复的合成监督研究；限制在真实临床分布、动态黏膜与场景泛化尚未充分验证，代码复现状态未核实。\n\n## Film World Model: Films as Observations of Executable Worlds\n[arXiv](https://arxiv.org/abs/2612.24488)\n现有小说到影片生成按镜头用描述与参考协调，无法在剪辑间继承场景状态。Film World Model将影片生成重构为“世界执行与观测”的耦合过程：从小说构建含演化实体状态与关系的动态世界图，编译为全局视觉设计与场景级执行—观测调度，再由3D世界模拟器沿统一时间线执行并以相机特定代理观测约束几何、运动与状态结果，参考图像与文本提示提供外观和表演线索。作者同时构建SceneWorldBench，从六个维度诊断多镜头场景中的世界持续性。适用于长程多镜头叙事生成与跨镜头一致性评估；限制是依赖从小说提取世界图的准确性，以及模拟器代理对写实细节的覆盖能力，代码复现状态未核实。\n\n## RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation\n[arXiv](https://arxiv.org/abs/2612.23210)\n机器人操作预测需要兼顾计算成本与度量三维精度，而视频或潜变量模型开销大、点式方法难以刻画交互场景的一致运动。RoboWorld4D把场景编码与轨迹解码分离，单次前馈在任意查询位置预测度量三维场景运动，并引入刚体运动耦合（RMC），无物体掩码地估计点对运动亲和度，通过可微配准把预测拉向共享刚体运动，再以显式三维目标流引导闭环动作策略。其输出为随时间变化的三维轨迹表示，可作为跨镜头一致性之外的动态几何监督；实验报告LIBERO 96.1%、ManiSkill3 87.2%成功率，且较扩散Transformer基线近20倍加速。适用于需实时预测操作场景运动的世界模型研究；限制在于仿真基准占主导，真实数据与传感器噪声下的表现未核实，代码复现状态未核实。\n\n## ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation\n[arXiv](https://arxiv.org/abs/2612.25882)\n流式生成中到达新参考图时需要替换主体、保留场景并续写视频，但缓存历史与新参考部分冲突。ReCast保持因果主干冻结，仅训练轻量组件：少步条件对齐与参考条件分布匹配蒸馏校准预训练参考分支；小头从注意力分数读取主体位置图；记忆引导历史路由在参考更新后阻止旧主体token进入后续块。作者还提出SwitchBench基准。适用于交互式主体替换与参考引导的可控流式生成；限制是依赖参考注意力提供的定位线索，长程切换稳定性需后续验证，代码与可复现性状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.24861",
+      "title": "JODY: Joint Dynamic Actor Graph and Scene Reconstruction",
+      "summary": "Dynamic scene reconstruction requires the reconstruction and tracking of dynamic objects. The first must aggregate observations of each actor over time while tracking determines which observations are fused, where the actor is placed and when it should be visible. This factorization is fragile: fragmented identities, missing actor states, and biased poses split observations of the same actor across multiple assets, blur dynamic objects, and let image reconstruction optimize an incorrect actor graph. Since reconstruction can be used to correct the tracks that determine the scene factorization, the two problems should be solved jointly. We therefore introduce Joint Dynamic Actor Graph and Scene Reconstruction (JODY), a method that jointly reconstructs dynamic Gaussian scenes and optimizes their actor graphs. JODY treats input $3$D tracks as hypotheses of latent physical actors rather than fixed supervision. It consolidates compatible track fragments into persistent actor roots and uses renders to verify associations, optimize temporally coupled trajectories, and recover missing lifecycle states. Across noisy human tracks, controlled corruptions, and automatically generated pseudo-tra",
+      "url": "https://arxiv.org/abs/2612.24861",
+      "published": "2026-12-15T16:46:37Z",
+      "topics": [
+        "动态重建"
+      ]
+    },
+    {
+      "id": "2612.25140",
+      "title": "Tour the World Using Internet Photos",
+      "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.",
+      "url": "https://arxiv.org/abs/2612.25140",
+      "published": "2026-12-15T18:58:38Z",
+      "topics": [
+        "世界模型",
+        "可控生成",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.23533",
+      "title": "SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
+      "summary": "Existing geometry foundation models carry priors from natural scenes that transfer poorly to the colon, but real colonoscopy video lacks the ground-truth labels needed to adapt them. We present SemiColon, a synthetic data pipeline that produces colonoscopy video with both realistic appearance and exact labels. First, we simulate endoscope trajectories through colon segments of CT colonography scans to produce exact depth and camera labels. Second, a video generation model conditioned on this depth produces clips with the appearance of real colonoscopy, but with only approximate geometry. Then, we fit surface materials to the generated frames and re-render each clip on the segmented geometry, giving the training images realistic appearance and exact geometry and material labels. We fine-tune the multi-view geometry model Déjà View on 25,000 SemiColon clips to obtain DV-Colon, which predicts depth, camera poses, relative albedo, and specular highlights from endoscopic video. DV-Colon reduces depth error by 46% relative to the strongest baseline on the C3VD phantom benchmark. On whole synthetic videos, DV-Colon's camera trajectory error is 11.9 mm, against 47.0 mm for the next best mo",
+      "url": "https://arxiv.org/abs/2612.23533",
+      "published": "2026-12-15T01:21:31Z",
+      "topics": [
+        "视频生成",
+        "三维几何",
+        "几何基础模型"
+      ]
+    },
+    {
+      "id": "2612.24488",
+      "title": "Film World Model: Films as Observations of Executable Worlds",
+      "summary": "Existing novel-to-film generation methods coordinate per-shot synthesis via descriptions and references. Lacking an explicit shared world, they reconstruct rather than inherit scene states across cuts. We instead reformulate this task as coupled world execution and observation, evolving a persistent story world and deriving every shot as a camera observation. To realize this paradigm, we propose Film World Model, which grounds film generation in explicit world simulation. From the input novel, our model constructs a dynamic world graph of evolving entity states and relations, and compiles it into global visual designs and scene-level execution-observation schedules. A 3D world simulator then executes these scheduled events along a unified timeline to render camera-specific proxy observations. These proxies govern spatial geometry, motion, and state outcomes, while reference images and text prompts supply appearance and performance cues, anchoring every synthesized shot in the persistent world. To systematically evaluate this capability, we further construct SceneWorldBench, a diagnostic benchmark probing world persistence across six dimensions in continuous multi-shot scenes. Exten",
+      "url": "https://arxiv.org/abs/2612.24488",
+      "published": "2026-12-15T13:44:05Z",
+      "topics": [
+        "世界模型"
+      ]
+    },
+    {
+      "id": "2612.23210",
+      "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+      "summary": "Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity. While generative video and latent models require heavy computation and lack metric 3D precision, point-based approaches either compute dense flow across static backgrounds or track isolated query points without capturing the coherent motion of interacting scenes. We introduce RoboWorld4D, a 4D world model that predicts metric 3D scene motion at arbitrary query locations in a single feed-forward pass. By separating scene encoding from trajectory decoding, RoboWorld4D focuses computation selectively on interacting bodies. To capture the intrinsic co-motion of the physical world without object masks, we introduce Rigid Motion Coupling (RMC), which estimates pairwise motion affinities and pulls point predictions towards shared rigid motions via differentiable registration. RoboWorld4D integrates physically coherent trajectories as an explicit 3D goal flow to guide a closed-loop action policy. Across simulation benchmarks, RoboWorld4D achieves success rates of 96.1% on LIBERO and 87.2% on ManiSkill3 while running nearly 20$\\times$ faster than Diffusion Transformer-based ba",
+      "url": "https://arxiv.org/abs/2612.23210",
+      "published": "2026-12-14T19:17:33Z",
+      "topics": [
+        "世界模型"
+      ]
+    },
+    {
+      "id": "2612.25882",
+      "title": "ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation",
+      "summary": "Reference-guided subject switching replaces the subject of a causal streaming video when a new reference image arrives during generation. A successful switch must replace the subject, preserve the scene, and continue the video. However, changing the subject makes the cached history partially incompatible with the new reference, while that same history remains essential for scene and temporal continuity. Retaining or recaching it thus keeps the previous subject, whereas discarding it loses the scene. We show that the outcome depends not on how much history is removed but on which part, and that the generator's reference attention carries cues to subject locations. We therefore present ReCast, which keeps the causal backbone frozen and trains only lightweight components. Few-Step Conditioning Alignment and reference-conditioned Distribution Matching Distillation calibrate a pretrained reference branch to the few-step backbone. Role Memory reads a location map of each subject from the attention scores with a small head, and Memory-Guided History Routing withholds the previous subject's tokens from subsequent chunks after a reference update. We also introduce SwitchBench, a benchmark f",
+      "url": "https://arxiv.org/abs/2612.25882",
+      "published": "2026-12-16T04:41:30Z",
+      "topics": [
+        "视频生成"
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "kind": "自动生成 · 网页日报"
+}
