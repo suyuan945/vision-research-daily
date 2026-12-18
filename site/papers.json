@@ -1,5 +1,102 @@
 [
   {
+    "id": "2612.27727",
+    "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
+    "url": "https://arxiv.org/abs/2612.27727",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "digests": [
+      "2026-12-18"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "三维几何"
+    ],
+    "abstract": "Reconstructing dynamic urban scenes from RGB videos requires disentangling camera motion, scene geometry, and object motion. Existing methods often simplify the task by relying on externally provided camera poses, LiDAR measurements, or object annotations. We present RigiTree, a method for reconstructing dynamic urban scenes as explicit 4D Gaussians using only images from a calibrated moving camera rig. Our central insight is that all cameras of a rig share one body trajectory, which constrains the reconstruction. RigiTree combines rig-aware structure-from-motion for pose estimation, cross-camera association that keeps a moving object as one track across camera views, and an ego-motion-compensated scene-flow test that also detects cars moving along the driving direction. To evaluate novel view synthesis away from the training path, we introduce ReplayDrive, a CARLA benchmark. We evaluate our approach using a single 360-degree camera in ReplayDrive and the surround-view camera rig of Argoverse 2. RigiTree reduces pose estimation error by an order of magnitude compared with single-camera estimation. With the same depth input, RigiTree outperforms methods that use ground-truth poses a",
+    "published": "2026-12-17T01:24:50Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.27264",
+    "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+    "url": "https://arxiv.org/abs/2612.27264",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "digests": [
+      "2026-12-18"
+    ],
+    "tags": [
+      "世界模型",
+      "视频生成",
+      "高斯渲染",
+      "三维几何"
+    ],
+    "abstract": "Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered methods constrain spatial consistency, geometric fidelity, and inference costs. In this work, we introduce a reconstruction-native world model, MoWorld-1.5, which unifies generative observation expansion and explicit 3D reconstruction, producing a persistent, navigable, and renderable spatial representation rather than transient video frames. Specifically, MoWorld-1.5 is realized through a multi-stage pipeline. First, we perform World Prior Initialization with MoPano-360 to enhance panorama fidelity and object richness, laying the foundation for the initial structure of the 3D scene. Next, MoLM carries out World Interpretation, grounding the world in semantic understanding and reasoning, upon which MoNav plans exploratory World Navigation. Then, in World Generation, we upgrade the geometric memory mechanism of MoWorld to explicitly enforce cross-view spatial consistency, expanding into unobserved regions. Finally, MoSpace performs World Reconstruction, lifting world observations into a 3D Gaussian Splatting representation with outlier",
+    "published": "2026-12-16T13:21:10Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.26568",
+    "title": "Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers",
+    "url": "https://arxiv.org/abs/2612.26568",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "digests": [
+      "2026-12-18"
+    ],
+    "tags": [
+      "视频生成"
+    ],
+    "abstract": "Camera control is commonly added to a pretrained video diffusion transformer by fine-tuning it to follow a prescribed camera trajectory. Existing fine-tuning methods add relative camera encodings through a separate attention branch, which must learn its own attention from scratch, or absolute rays to the pretrained queries and keys, which ties attention to an arbitrary world frame. Pretrained heads, however, already attend along cross-frame correspondences, so we let them carry the camera. InHeRE (In-Head Ray Encoding) gives a few of these heads extra value channels expressed in per-token ray cameras, so that their attention delivers the relative camera transform of every match. The camera never enters the attention logits, the model is unchanged at initialization, and its output is invariant to the world frame. Across experiments on text-to-video, image-to-video and multi-image-to-video generation with three video backbones, InHeRE consistently follows the requested camera trajectories more closely than state-of-the-art camera encodings and adapts faster, without degrading video quality.",
+    "published": "2026-12-16T13:34:39Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.26485",
+    "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+    "url": "https://arxiv.org/abs/2612.26485",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "digests": [
+      "2026-12-18"
+    ],
+    "tags": [
+      "高斯渲染",
+      "三维几何"
+    ],
+    "abstract": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian centers, implicitly assuming reliable geometry. However, depth estimation is inherently uncertain, especially in ambiguous regions such as human boundaries and occlusions, causing unreliable geometry to propagate into Gaussian representations and produce floaters, surface misalignment, and duplicated structures. To address this issue, we propose \\textbf{RASplat}, a reliability-aware human Gaussian Splatting framework that establishes an explicit reliability propagation pathway from geometric estimation to Gaussian attribute prediction. RASplat characterizes geometric reliability from multi-candidate responses and cross-view consistency, and incorporates this information with primary geometry in a unified 3D space to construct reliability-aware features for Gaussian prediction. Experiments on THuman2.0 and THumanSit demonstrate improved novel-view rendering quality, with fewer floating and ghosting artifacts and clea",
+    "published": "2026-12-16T12:37:19Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.25425",
+    "title": "MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction",
+    "url": "https://arxiv.org/abs/2612.25425",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "digests": [
+      "2026-12-18"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建"
+    ],
+    "abstract": "4D reconstruction from a single casual video is highly underconstrained. One of the competitive directions for solving monocular dynamic reconstruction remains the low-rank motion model, popularized by Shape of Motion (SoM). In SoM, the movement of every Gaussian is modelled as a blend of a small set of shared rigid motion bases, which regularizes the reconstruction and keeps it compact. We analyze the behaviour of the motion bases over two monocular reconstruction benchmarks and find that SoM's basis optimization leads to overfitting the training views after a mere three to five bases, and that additional bases do not accurately reflect the rigid body motion in the scenes. To solve these problems, we propose MoMo, a progressive bases optimization scheme that starts with only one prominent motion per scene and adds a basis only where the remaining track residual is high, optimizing the number of bases for each scene individually. MoMo matches SoM's novel-view quality on the DyCheck and NVIDIA datasets with fewer bases, 8.1 and 6.0 on average instead of 10, and fewer motion parameters, and it assigns its bases to the moving parts of the scene.",
+    "published": "2026-12-15T20:04:48Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
     "id": "2612.25882",
     "title": "ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation",
     "url": "https://arxiv.org/abs/2612.25882",

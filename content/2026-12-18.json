@@ -1,0 +1,79 @@
+{
+  "title": "视觉研究日报：动态4D重建、相机可控生成与重建型世界模型",
+  "summary": "本轮从近期 arXiv 视觉记录中选取 5 篇论文，覆盖4D重建、相机可控视频生成、高斯渲染、世界模型和具身视觉。重点保留有明确标定与相机控制证据的工作：RigiTree 使用标定移动相机平台重建动态城市场景，InHeRE 以头部光线编码实现相机轨迹控制，MoWorld-1.5 输出可导航三维高斯世界。动态单目重建与具身数据生成作为补充。记录中未发现满足“同步稀疏多视角动态重建”严格条件的论文，也未发现明确输出随时间变化三维表示或跨视角一致动态内容的4D生成论文；相关条件均未核实。",
+  "tags": [
+    "4D重建",
+    "动态重建",
+    "可控生成",
+    "高斯渲染",
+    "世界模型",
+    "具身视觉"
+  ],
+  "highlights": [
+    "RigiTree 明确使用标定的移动相机平台，并给出多相机同步条件证据，是本轮最贴近重点筛选的4D重建工作。",
+    "InHeRE 将相机位姿注入预训练注意力头，支持文生视频、图生视频和多图生视频的相机轨迹控制。",
+    "MoWorld-1.5 从有限观测重建可导航三维高斯世界，强调跨视角空间一致性而非短暂视频帧。"
+  ],
+  "markdown": "## RigiTree：标定移动相机平台上的无位姿4D城市场景重建\n[arXiv](https://arxiv.org/abs/2612.27727)\n\n研究问题：从RGB视频重建动态城市场景时，相机运动、静态几何与物体运动相互耦合；现有方法常依赖外部位姿、LiDAR或物体标注。方法以标定移动相机平台为约束，利用所有相机共享刚体轨迹这一假设，联合相机平台感知的SfM、跨相机运动关联和自运动补偿场景流检测，输出显式4D高斯。[来源](https://arxiv.org/abs/2612.27727)\n\n证据与差异：输入为标定移动相机平台的图像，评测使用单360度相机和Argoverse 2环视相机平台。摘要称其位姿误差较单相机估计降低一个数量级，并在相同深度输入下优于使用真值位姿的方法；这些是论文报告结果，未提供统一复现实验。\n\n适用场景与限制：适合城市场景动态重建、环视相机平台和新视角合成。它要求相机平台已标定且多相机共享刚体运动；摘要未说明帧级同步误差、稀疏视角条件下的鲁棒性、代码与训练资源状态，相关条件均未核实。相机标定：已说明为标定平台；同步条件：摘要未给出具体同步细节，未核实。\n\n## InHeRE：面向视频扩散Transformer的头部光线相机编码\n[arXiv](https://arxiv.org/abs/2612.26568)\n\n研究问题：已有相机控制方法或增加独立注意力分支，或把绝对光线写入查询和键，导致需从头学习对应关系或绑定任意世界坐标系。InHeRE向预训练注意力头增加以每令牌光线相机表示的值通道，使注意力传递匹配点间的相对相机变换。[来源](https://arxiv.org/abs/2612.26568)\n\n证据与差异：相机不进入注意力logits，初始化时模型不变，输出对世界坐标系不变。摘要报告在文生视频、图生视频和多图生视频、三个视频骨干上，轨迹跟随优于先进相机编码且适配更快，未报告视频质量下降；代码状态未核实。\n\n适用场景与限制：适合需要相机轨迹控制的图像到视频、多图到视频及补视角采样。论文强调轨迹控制而非动态4D生成；是否可直接用于补视角监督或几何优化需进一步验证，未核实。\n\n## MoWorld-1.5：重建原生世界模型与可导航三维世界\n[arXiv](https://arxiv.org/abs/2612.27264)\n\n研究问题：视频生成中心的世界模型难以同时保持空间一致性、几何保真和推理成本。该方法统一生成式观测扩展与显式三维重建，通过全景初始化、世界解释、探索导航、跨视角空间一致性生成，再提升为带离群处理的3D高斯表示。[来源](https://arxiv.org/abs/2612.27264)\n\n证据与差异：摘要声称输出持久、可导航、可渲染的空间表示，而非短暂视频帧，并通过几何记忆显式强化跨视角一致性。来源未提供可核实的统一基准数值，代码状态未核实。\n\n适用场景与限制：适合有限观测下的可交互三维世界构建、视角扩展和导航仿真。其跨视角一致性是生成模块设计目标，不等同于同步多视角动态采集；是否支持随时间变化的动态场景未核实。\n\n## RASplat：可靠性感知的人体高斯新视角合成\n[arXiv](https://arxiv.org/abs/2612.26485)\n\n研究问题：深度驱动的人体高斯通常直接把预测深度作为高斯中心，边界和遮挡区域的不可靠深度会传播为漂移物、表面错位和重复结构。RASplat从多候选响应和跨视角一致性估计几何可靠性，并与主几何在统一三维空间中构造可靠性特征以预测高斯属性。[来源](https://arxiv.org/abs/2612.26485)\n\n证据与差异：在THuman2.0和THumanSit上，摘要报告新视角渲染质量提升、漂浮与重影伪影减少；没有给出与跨视角一致性的独立量化指标，代码状态未核实。\n\n适用场景与限制：适合已知视角RGB观测下的人体新视角合成和几何不确定区域建模。方法针对人体静态或单帧观测，未说明动态时序建模；其跨视角一致性证据主要来自可靠性估计，而非补齐多视角监督的直接实验。\n\n## MoMo：面向单目4D高斯的增量运动建模\n[arXiv](https://arxiv.org/abs/2612.25425)\n\n研究问题：单目休闲视频的4D重建高度欠约束。MoMo重新审视SoM的低秩运动基，发现基优化在约3至5个基后可能过拟合训练视角，新增基未必对应真实刚体运动。方法渐进优化运动基，从每个场景一个显著运动开始，仅在剩余轨迹残差高处增加基。[来源](https://arxiv.org/abs/2612.25425)\n\n证据与差异：在DyCheck和NVIDIA数据集上，MoMo以更少基（平均8.1和6.0个，原方法为10个）匹配SoM的新视角质量，并减少运动参数；摘要称运动基可分配到场景运动部件。代码与完整复现状态未核实。\n\n适用场景与限制：适合单目、非标定、非同步休闲视频的动态重建。它属于单目条件，没有多机位同步或标定证据；相机内参、姿态求解及跨场景泛化细节未在摘要中说明，均未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.27727",
+      "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
+      "summary": "Reconstructing dynamic urban scenes from RGB videos requires disentangling camera motion, scene geometry, and object motion. Existing methods often simplify the task by relying on externally provided camera poses, LiDAR measurements, or object annotations. We present RigiTree, a method for reconstructing dynamic urban scenes as explicit 4D Gaussians using only images from a calibrated moving camera rig. Our central insight is that all cameras of a rig share one body trajectory, which constrains the reconstruction. RigiTree combines rig-aware structure-from-motion for pose estimation, cross-camera association that keeps a moving object as one track across camera views, and an ego-motion-compensated scene-flow test that also detects cars moving along the driving direction. To evaluate novel view synthesis away from the training path, we introduce ReplayDrive, a CARLA benchmark. We evaluate our approach using a single 360-degree camera in ReplayDrive and the surround-view camera rig of Argoverse 2. RigiTree reduces pose estimation error by an order of magnitude compared with single-camera estimation. With the same depth input, RigiTree outperforms methods that use ground-truth poses a",
+      "url": "https://arxiv.org/abs/2612.27727",
+      "published": "2026-12-17T01:24:50Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.26568",
+      "title": "Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers",
+      "summary": "Camera control is commonly added to a pretrained video diffusion transformer by fine-tuning it to follow a prescribed camera trajectory. Existing fine-tuning methods add relative camera encodings through a separate attention branch, which must learn its own attention from scratch, or absolute rays to the pretrained queries and keys, which ties attention to an arbitrary world frame. Pretrained heads, however, already attend along cross-frame correspondences, so we let them carry the camera. InHeRE (In-Head Ray Encoding) gives a few of these heads extra value channels expressed in per-token ray cameras, so that their attention delivers the relative camera transform of every match. The camera never enters the attention logits, the model is unchanged at initialization, and its output is invariant to the world frame. Across experiments on text-to-video, image-to-video and multi-image-to-video generation with three video backbones, InHeRE consistently follows the requested camera trajectories more closely than state-of-the-art camera encodings and adapts faster, without degrading video quality.",
+      "url": "https://arxiv.org/abs/2612.26568",
+      "published": "2026-12-16T13:34:39Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2612.27264",
+      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+      "summary": "Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered methods constrain spatial consistency, geometric fidelity, and inference costs. In this work, we introduce a reconstruction-native world model, MoWorld-1.5, which unifies generative observation expansion and explicit 3D reconstruction, producing a persistent, navigable, and renderable spatial representation rather than transient video frames. Specifically, MoWorld-1.5 is realized through a multi-stage pipeline. First, we perform World Prior Initialization with MoPano-360 to enhance panorama fidelity and object richness, laying the foundation for the initial structure of the 3D scene. Next, MoLM carries out World Interpretation, grounding the world in semantic understanding and reasoning, upon which MoNav plans exploratory World Navigation. Then, in World Generation, we upgrade the geometric memory mechanism of MoWorld to explicitly enforce cross-view spatial consistency, expanding into unobserved regions. Finally, MoSpace performs World Reconstruction, lifting world observations into a 3D Gaussian Splatting representation with outlier",
+      "url": "https://arxiv.org/abs/2612.27264",
+      "published": "2026-12-16T13:21:10Z",
+      "topics": [
+        "视频生成",
+        "世界模型",
+        "高斯渲染",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.26485",
+      "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+      "summary": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian centers, implicitly assuming reliable geometry. However, depth estimation is inherently uncertain, especially in ambiguous regions such as human boundaries and occlusions, causing unreliable geometry to propagate into Gaussian representations and produce floaters, surface misalignment, and duplicated structures. To address this issue, we propose \\textbf{RASplat}, a reliability-aware human Gaussian Splatting framework that establishes an explicit reliability propagation pathway from geometric estimation to Gaussian attribute prediction. RASplat characterizes geometric reliability from multi-candidate responses and cross-view consistency, and incorporates this information with primary geometry in a unified 3D space to construct reliability-aware features for Gaussian prediction. Experiments on THuman2.0 and THumanSit demonstrate improved novel-view rendering quality, with fewer floating and ghosting artifacts and clea",
+      "url": "https://arxiv.org/abs/2612.26485",
+      "published": "2026-12-16T12:37:19Z",
+      "topics": [
+        "高斯渲染",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.25425",
+      "title": "MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction",
+      "summary": "4D reconstruction from a single casual video is highly underconstrained. One of the competitive directions for solving monocular dynamic reconstruction remains the low-rank motion model, popularized by Shape of Motion (SoM). In SoM, the movement of every Gaussian is modelled as a blend of a small set of shared rigid motion bases, which regularizes the reconstruction and keeps it compact. We analyze the behaviour of the motion bases over two monocular reconstruction benchmarks and find that SoM's basis optimization leads to overfitting the training views after a mere three to five bases, and that additional bases do not accurately reflect the rigid body motion in the scenes. To solve these problems, we propose MoMo, a progressive bases optimization scheme that starts with only one prominent motion per scene and adds a basis only where the remaining track residual is high, optimizing the number of bases for each scene individually. MoMo matches SoM's novel-view quality on the DyCheck and NVIDIA datasets with fewer bases, 8.1 and 6.0 on average instead of 10, and fewer motion parameters, and it assigns its bases to the moving parts of the scene.",
+      "url": "https://arxiv.org/abs/2612.25425",
+      "published": "2026-12-15T20:04:48Z",
+      "topics": [
+        "动态重建",
+        "4D 重建"
+      ]
+    }
+  ],
+  "date": "2026-12-18",
+  "kind": "自动生成 · 网页日报"
+}

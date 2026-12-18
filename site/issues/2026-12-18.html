@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本轮从近期 arXiv 视觉记录中选取 5 篇论文，覆盖4D重建、相机可控视频生成、高斯渲染、世界模型和具身视觉。重点保留有明确标定与相机控制证据的工作：RigiTree 使用标定移动相机平台重建动态城市场景，InHeRE 以头部光线编码实现相机轨迹控制，MoWorld-1.5 输出可导航三维高斯世界。动态单目重建与具身数据生成作为补充。记录中未发现满足“同步稀疏多视角动态重建”严格条件的论文，也未发现明确输出随时间变化三维表示或跨视角一致动态内容的4D生成论文；相关条件均未核实。"><title>视觉研究日报：动态4D重建、相机可控生成与重建型世界模型 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-18 / 自动生成 · 网页日报</div><h1>视觉研究日报：动态4D重建、相机可控生成与重建型世界模型</h1><p class="article-intro">本轮从近期 arXiv 视觉记录中选取 5 篇论文，覆盖4D重建、相机可控视频生成、高斯渲染、世界模型和具身视觉。重点保留有明确标定与相机控制证据的工作：RigiTree 使用标定移动相机平台重建动态城市场景，InHeRE 以头部光线编码实现相机轨迹控制，MoWorld-1.5 输出可导航三维高斯世界。动态单目重建与具身数据生成作为补充。记录中未发现满足“同步稀疏多视角动态重建”严格条件的论文，也未发现明确输出随时间变化三维表示或跨视角一致动态内容的4D生成论文；相关条件均未核实。</p><div class="tag-list"><span class="tag">4D重建</span><span class="tag">动态重建</span><span class="tag">可控生成</span><span class="tag">高斯渲染</span><span class="tag">世界模型</span><span class="tag">具身视觉</span></div></div><article class="prose"><h2>RigiTree：标定移动相机平台上的无位姿4D城市场景重建</h2>
+<p><a href="https://arxiv.org/abs/2612.27727">arXiv</a></p>
+<p>研究问题：从RGB视频重建动态城市场景时，相机运动、静态几何与物体运动相互耦合；现有方法常依赖外部位姿、LiDAR或物体标注。方法以标定移动相机平台为约束，利用所有相机共享刚体轨迹这一假设，联合相机平台感知的SfM、跨相机运动关联和自运动补偿场景流检测，输出显式4D高斯。<a href="https://arxiv.org/abs/2612.27727">来源</a></p>
+<p>证据与差异：输入为标定移动相机平台的图像，评测使用单360度相机和Argoverse 2环视相机平台。摘要称其位姿误差较单相机估计降低一个数量级，并在相同深度输入下优于使用真值位姿的方法；这些是论文报告结果，未提供统一复现实验。</p>
+<p>适用场景与限制：适合城市场景动态重建、环视相机平台和新视角合成。它要求相机平台已标定且多相机共享刚体运动；摘要未说明帧级同步误差、稀疏视角条件下的鲁棒性、代码与训练资源状态，相关条件均未核实。相机标定：已说明为标定平台；同步条件：摘要未给出具体同步细节，未核实。</p>
+<h2>InHeRE：面向视频扩散Transformer的头部光线相机编码</h2>
+<p><a href="https://arxiv.org/abs/2612.26568">arXiv</a></p>
+<p>研究问题：已有相机控制方法或增加独立注意力分支，或把绝对光线写入查询和键，导致需从头学习对应关系或绑定任意世界坐标系。InHeRE向预训练注意力头增加以每令牌光线相机表示的值通道，使注意力传递匹配点间的相对相机变换。<a href="https://arxiv.org/abs/2612.26568">来源</a></p>
+<p>证据与差异：相机不进入注意力logits，初始化时模型不变，输出对世界坐标系不变。摘要报告在文生视频、图生视频和多图生视频、三个视频骨干上，轨迹跟随优于先进相机编码且适配更快，未报告视频质量下降；代码状态未核实。</p>
+<p>适用场景与限制：适合需要相机轨迹控制的图像到视频、多图到视频及补视角采样。论文强调轨迹控制而非动态4D生成；是否可直接用于补视角监督或几何优化需进一步验证，未核实。</p>
+<h2>MoWorld-1.5：重建原生世界模型与可导航三维世界</h2>
+<p><a href="https://arxiv.org/abs/2612.27264">arXiv</a></p>
+<p>研究问题：视频生成中心的世界模型难以同时保持空间一致性、几何保真和推理成本。该方法统一生成式观测扩展与显式三维重建，通过全景初始化、世界解释、探索导航、跨视角空间一致性生成，再提升为带离群处理的3D高斯表示。<a href="https://arxiv.org/abs/2612.27264">来源</a></p>
+<p>证据与差异：摘要声称输出持久、可导航、可渲染的空间表示，而非短暂视频帧，并通过几何记忆显式强化跨视角一致性。来源未提供可核实的统一基准数值，代码状态未核实。</p>
+<p>适用场景与限制：适合有限观测下的可交互三维世界构建、视角扩展和导航仿真。其跨视角一致性是生成模块设计目标，不等同于同步多视角动态采集；是否支持随时间变化的动态场景未核实。</p>
+<h2>RASplat：可靠性感知的人体高斯新视角合成</h2>
+<p><a href="https://arxiv.org/abs/2612.26485">arXiv</a></p>
+<p>研究问题：深度驱动的人体高斯通常直接把预测深度作为高斯中心，边界和遮挡区域的不可靠深度会传播为漂移物、表面错位和重复结构。RASplat从多候选响应和跨视角一致性估计几何可靠性，并与主几何在统一三维空间中构造可靠性特征以预测高斯属性。<a href="https://arxiv.org/abs/2612.26485">来源</a></p>
+<p>证据与差异：在THuman2.0和THumanSit上，摘要报告新视角渲染质量提升、漂浮与重影伪影减少；没有给出与跨视角一致性的独立量化指标，代码状态未核实。</p>
+<p>适用场景与限制：适合已知视角RGB观测下的人体新视角合成和几何不确定区域建模。方法针对人体静态或单帧观测，未说明动态时序建模；其跨视角一致性证据主要来自可靠性估计，而非补齐多视角监督的直接实验。</p>
+<h2>MoMo：面向单目4D高斯的增量运动建模</h2>
+<p><a href="https://arxiv.org/abs/2612.25425">arXiv</a></p>
+<p>研究问题：单目休闲视频的4D重建高度欠约束。MoMo重新审视SoM的低秩运动基，发现基优化在约3至5个基后可能过拟合训练视角，新增基未必对应真实刚体运动。方法渐进优化运动基，从每个场景一个显著运动开始，仅在剩余轨迹残差高处增加基。<a href="https://arxiv.org/abs/2612.25425">来源</a></p>
+<p>证据与差异：在DyCheck和NVIDIA数据集上，MoMo以更少基（平均8.1和6.0个，原方法为10个）匹配SoM的新视角质量，并减少运动参数；摘要称运动基可分配到场景运动部件。代码与完整复现状态未核实。</p>
+<p>适用场景与限制：适合单目、非标定、非同步休闲视频的动态重建。它属于单目条件，没有多机位同步或标定证据；相机内参、姿态求解及跨场景泛化细节未在摘要中说明，均未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>新仓库 · <a href="https://github.com/Borix-FX-Download/.github">Borix-FX-Download/.github</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-17T11:12:38+08:00",
+  "checked_at": "2026-12-18T10:09:41+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -538,6 +538,20 @@
       ]
     },
     {
+      "id": "1501036787",
+      "name": "Borix-FX-Download/.github",
+      "url": "https://github.com/Borix-FX-Download/.github",
+      "description": "Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.",
+      "created_at": "2026-12-17T18:00:26Z",
+      "first_seen": "2026-12-18",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1474165730",
       "name": "Brady-png/ParForce",
       "url": "https://github.com/Brady-png/ParForce",
@@ -686,6 +700,20 @@
       ]
     },
     {
+      "id": "1498451825",
+      "name": "cligir800/grass-valley-edius-x-pro",
+      "url": "https://github.com/cligir800/grass-valley-edius-x-pro",
+      "description": "Grass Valley Edius X Pro is a video editing application that cuts and assembles broadcast footage on Windows timelines.",
+      "created_at": "2026-12-15T22:49:31Z",
+      "first_seen": "2026-12-18",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1466669853",
       "name": "Cloudcode04/runway-ml-pro-win",
       "url": "https://github.com/Cloudcode04/runway-ml-pro-win",
@@ -750,6 +778,20 @@
       "first_seen": "2026-12-10",
       "license": "",
       "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1498420186",
+      "name": "Colinio4424/acdsee-luxea-video-editor-7",
+      "url": "https://github.com/Colinio4424/acdsee-luxea-video-editor-7",
+      "description": "ACDSee Luxea Video Editor 7 is video editing software for Windows that lets you cut, trim, and assemble clips into finished projects.",
+      "created_at": "2026-12-15T22:10:21Z",
+      "first_seen": "2026-12-18",
+      "license": "NOASSERTION",
+      "license_name": "Other",
       "topics": [
         "视频编辑"
       ],
@@ -1013,6 +1055,22 @@
       "paper_ids": []
     },
     {
+      "id": "1492208903",
+      "name": "Enderfga/DONK",
+      "url": "https://github.com/Enderfga/DONK",
+      "description": "DONK: Multiplayer World Models with Generative World State",
+      "created_at": "2026-12-11T04:59:38Z",
+      "first_seen": "2026-12-18",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.17162"
+      ]
+    },
+    {
       "id": "1474604675",
       "name": "erentufekli/premiere-pro-for-windows",
       "url": "https://github.com/erentufekli/premiere-pro-for-windows",
@@ -1257,6 +1315,46 @@
         "视频编辑"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1500071032",
+      "name": "haoran-jia/Awesome-Interactive-Streaming-Video-Generation",
+      "url": "https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation",
+      "description": "Perceive, Remember, Respond: Towards Interactive Streaming Video Generation • Survey, papers, datasets and benchmarks",
+      "created_at": "2026-12-17T02:47:44Z",
+      "first_seen": "2026-12-18",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "1704.00675",
+        "1808.00449",
+        "1812.01717",
+        "2010.02502",
+        "2010.11929",
+        "2202.00512",
+        "2206.08853",
+        "2206.11795",
+        "2207.12598",
+        "2210.03142",
+        "2210.05861",
+        "2211.01095",
+        "2211.10438",
+        "2302.00111",
+        "2302.04867",
+        "2303.01469",
+        "2303.14717",
+        "2304.13723",
+        "2305.15798",
+        "2306.02018",
+        "2306.03310",
+        "2306.07954",
+        "2307.06942",
+        "2307.08691",
+        "2307.10373"
+      ]
     },
     {
       "id": "1478131482",
@@ -3765,6 +3863,22 @@
       ]
     },
     {
+      "id": "1492481080",
+      "name": "zh-xinyu/RoboMOPD",
+      "url": "https://github.com/zh-xinyu/RoboMOPD",
+      "description": "Interaction-efficient multi-teacher on-policy distillation for flow-based vision-language-action models",
+      "created_at": "2026-12-11T09:54:26Z",
+      "first_seen": "2026-12-18",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2612.09185"
+      ]
+    },
+    {
       "id": "1486555379",
       "name": "zhangdongwei111/spvla-Research",
       "url": "https://github.com/zhangdongwei111/spvla-Research",
@@ -3902,6 +4016,42 @@
     }
   ],
   "events": [
+    {
+      "id": "repo:1501036787",
+      "repository_id": "1501036787",
+      "kind": "new",
+      "date": "2026-12-17T18:00:26Z",
+      "first_seen": "2026-12-18",
+      "title": "Borix-FX-Download/.github",
+      "url": "https://github.com/Borix-FX-Download/.github"
+    },
+    {
+      "id": "repo:1500071032",
+      "repository_id": "1500071032",
+      "kind": "new",
+      "date": "2026-12-17T02:47:44Z",
+      "first_seen": "2026-12-18",
+      "title": "haoran-jia/Awesome-Interactive-Streaming-Video-Generation",
+      "url": "https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation"
+    },
+    {
+      "id": "repo:1498451825",
+      "repository_id": "1498451825",
+      "kind": "new",
+      "date": "2026-12-15T22:49:31Z",
+      "first_seen": "2026-12-18",
+      "title": "cligir800/grass-valley-edius-x-pro",
+      "url": "https://github.com/cligir800/grass-valley-edius-x-pro"
+    },
+    {
+      "id": "repo:1498420186",
+      "repository_id": "1498420186",
+      "kind": "new",
+      "date": "2026-12-15T22:10:21Z",
+      "first_seen": "2026-12-18",
+      "title": "Colinio4424/acdsee-luxea-video-editor-7",
+      "url": "https://github.com/Colinio4424/acdsee-luxea-video-editor-7"
+    },
     {
       "id": "repo:1498019870",
       "repository_id": "1498019870",
@@ -4138,6 +4288,24 @@
       "first_seen": "2026-12-16",
       "title": "AltanEsmer/Video-Gen",
       "url": "https://github.com/AltanEsmer/Video-Gen"
+    },
+    {
+      "id": "repo:1492481080",
+      "repository_id": "1492481080",
+      "kind": "new",
+      "date": "2026-12-11T09:54:26Z",
+      "first_seen": "2026-12-18",
+      "title": "zh-xinyu/RoboMOPD",
+      "url": "https://github.com/zh-xinyu/RoboMOPD"
+    },
+    {
+      "id": "repo:1492208903",
+      "repository_id": "1492208903",
+      "kind": "new",
+      "date": "2026-12-11T04:59:38Z",
+      "first_seen": "2026-12-18",
+      "title": "Enderfga/DONK",
+      "url": "https://github.com/Enderfga/DONK"
     },
     {
       "id": "repo:1492127942",
