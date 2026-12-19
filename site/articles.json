@@ -5,11 +5,11 @@
     },
     "量子位": {
       "state": "ok",
-      "newest": "2026-12-16"
+      "newest": "2026-12-18"
     },
     "我爱计算机视觉": {
       "state": "ok",
-      "newest": "2026-12-17"
+      "newest": "2026-12-18"
     },
     "3D视觉工坊": {
       "state": "manual"
@@ -19,6 +19,16 @@
     }
   },
   "articles": [
+    {
+      "account": "量子位",
+      "title": "小扎新视频模型反超Seedance 2.5！真就北美字节呗",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247970974&idx=2&sn=9c0225814c10f974d42f146d4fc0db43",
+      "date": "2026-12-17",
+      "tags": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "我爱计算机视觉",
       "title": "武汉大学发布 SparCity 框架，单卡 RTX 4090 跑通城市级 3DGS 重建",

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-18T10:09:41+08:00",
+  "checked_at": "2026-12-19T10:00:12+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -494,6 +494,20 @@
       ]
     },
     {
+      "id": "1501395168",
+      "name": "BinCVER/Flash4DGS",
+      "url": "https://github.com/BinCVER/Flash4DGS",
+      "description": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)",
+      "created_at": "2026-12-18T01:03:04Z",
+      "first_seen": "2026-12-19",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1483485528",
       "name": "BIT-MSense/CHARME4D",
       "url": "https://github.com/BIT-MSense/CHARME4D",
@@ -666,6 +680,20 @@
       "license_name": "Apache License 2.0",
       "topics": [
         "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1502157061",
+      "name": "cheche20121206-pixel/text-to-image",
+      "url": "https://github.com/cheche20121206-pixel/text-to-image",
+      "description": "文字转图片工作台",
+      "created_at": "2026-12-18T14:43:56Z",
+      "first_seen": "2026-12-19",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -1441,6 +1469,20 @@
       ]
     },
     {
+      "id": "1498464044",
+      "name": "hrogers1989/aura-video-editor",
+      "url": "https://github.com/hrogers1989/aura-video-editor",
+      "description": "Aura Video Editor is a video editing tool for Windows. Supports 4K export, timeline multilayer compositing, GPU-accelerated rendering and built-in audio syncing.",
+      "created_at": "2026-12-15T23:05:22Z",
+      "first_seen": "2026-12-19",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "699641579",
       "name": "hustvl/4DGaussians",
       "url": "https://github.com/hustvl/4DGaussians",
@@ -1742,6 +1784,20 @@
         "2312.03641",
         "2312.09067"
       ]
+    },
+    {
+      "id": "1501428450",
+      "name": "Justike001/4DGSOnUnity",
+      "url": "https://github.com/Justike001/4DGSOnUnity",
+      "description": "4D Gaussian Splatting on Unity 6 XR: spatial album, passthrough, walk-through portal into a reconstructed dorm with 4DGS characters",
+      "created_at": "2026-12-18T01:51:18Z",
+      "first_seen": "2026-12-19",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1479678290",
@@ -2549,6 +2605,20 @@
       "paper_ids": []
     },
     {
+      "id": "1493429069",
+      "name": "pink-lxf/Video-Generation",
+      "url": "https://github.com/pink-lxf/Video-Generation",
+      "description": "视频生成",
+      "created_at": "2026-12-12T02:53:50Z",
+      "first_seen": "2026-12-19",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1497928175",
       "name": "PolyWorldModel/PolyWorldModel",
       "url": "https://github.com/PolyWorldModel/PolyWorldModel",
@@ -2559,6 +2629,20 @@
       "license_name": "",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1498450631",
+      "name": "poojaalvarez/filmora-business",
+      "url": "https://github.com/poojaalvarez/filmora-business",
+      "description": "Filmora Business is a video editing suite for teams that lets editors produce, review, and manage branded video projects in one shared workspace.",
+      "created_at": "2026-12-15T22:47:56Z",
+      "first_seen": "2026-12-19",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
       ],
       "paper_ids": []
     },
@@ -2731,6 +2815,20 @@
       "paper_ids": []
     },
     {
+      "id": "1502048672",
+      "name": "reconweave-twin/reconweave-twin.github.io",
+      "url": "https://github.com/reconweave-twin/reconweave-twin.github.io",
+      "description": "Reconweave builds and evaluates 3D and 4D reconstructions, from drone surveys and LiDAR to Gaussian splatting.",
+      "created_at": "2026-12-18T13:09:12Z",
+      "first_seen": "2026-12-19",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1486214182",
       "name": "Relic-Studios/ComfyUI-DWD-UltraFrame",
       "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
@@ -2755,6 +2853,20 @@
       "license_name": "",
       "topics": [
         "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1501653367",
+      "name": "Risuia/ai-shortdrama-workflow",
+      "url": "https://github.com/Risuia/ai-shortdrama-workflow",
+      "description": "AI 短剧工作流：条件链、预演、本地8GB可控生成与验收方法论。AI shortdrama workflow: condition chain, previz, 8GB controllable generation, verification.",
+      "created_at": "2026-12-18T06:41:16Z",
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "可控生成"
       ],
       "paper_ids": []
     },
@@ -3008,6 +3120,20 @@
       "license_name": "Other",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1498111290",
+      "name": "Shaswat2001/safety-leaderboard",
+      "url": "https://github.com/Shaswat2001/safety-leaderboard",
+      "description": "Safety leaderboard for vision-language-action policies",
+      "created_at": "2026-12-15T17:13:49Z",
+      "first_seen": "2026-12-19",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
       ],
       "paper_ids": []
     },
@@ -3715,6 +3841,22 @@
       "paper_ids": []
     },
     {
+      "id": "1502173145",
+      "name": "whuhangzhang/OmniTraffic",
+      "url": "https://github.com/whuhangzhang/OmniTraffic",
+      "description": "Official repository of OmniTraffic — A Controllable Generation Pipeline and Benchmark for Spatio-Temporal Traffic Reasoning",
+      "created_at": "2026-12-18T14:57:27Z",
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "可控生成"
+      ],
+      "paper_ids": [
+        "2606.15749"
+      ]
+    },
+    {
       "id": "1480128580",
       "name": "wxx827/EduWM",
       "url": "https://github.com/wxx827/EduWM",
@@ -4017,6 +4159,60 @@
   ],
   "events": [
     {
+      "id": "repo:1502173145",
+      "repository_id": "1502173145",
+      "kind": "new",
+      "date": "2026-12-18T14:57:27Z",
+      "first_seen": "2026-12-19",
+      "title": "whuhangzhang/OmniTraffic",
+      "url": "https://github.com/whuhangzhang/OmniTraffic"
+    },
+    {
+      "id": "repo:1502157061",
+      "repository_id": "1502157061",
+      "kind": "new",
+      "date": "2026-12-18T14:43:56Z",
+      "first_seen": "2026-12-19",
+      "title": "cheche20121206-pixel/text-to-image",
+      "url": "https://github.com/cheche20121206-pixel/text-to-image"
+    },
+    {
+      "id": "repo:1502048672",
+      "repository_id": "1502048672",
+      "kind": "new",
+      "date": "2026-12-18T13:09:12Z",
+      "first_seen": "2026-12-19",
+      "title": "reconweave-twin/reconweave-twin.github.io",
+      "url": "https://github.com/reconweave-twin/reconweave-twin.github.io"
+    },
+    {
+      "id": "repo:1501653367",
+      "repository_id": "1501653367",
+      "kind": "new",
+      "date": "2026-12-18T06:41:16Z",
+      "first_seen": "2026-12-19",
+      "title": "Risuia/ai-shortdrama-workflow",
+      "url": "https://github.com/Risuia/ai-shortdrama-workflow"
+    },
+    {
+      "id": "repo:1501428450",
+      "repository_id": "1501428450",
+      "kind": "new",
+      "date": "2026-12-18T01:51:18Z",
+      "first_seen": "2026-12-19",
+      "title": "Justike001/4DGSOnUnity",
+      "url": "https://github.com/Justike001/4DGSOnUnity"
+    },
+    {
+      "id": "repo:1501395168",
+      "repository_id": "1501395168",
+      "kind": "new",
+      "date": "2026-12-18T01:03:04Z",
+      "first_seen": "2026-12-19",
+      "title": "BinCVER/Flash4DGS",
+      "url": "https://github.com/BinCVER/Flash4DGS"
+    },
+    {
       "id": "repo:1501036787",
       "repository_id": "1501036787",
       "kind": "new",
@@ -4035,6 +4231,15 @@
       "url": "https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation"
     },
     {
+      "id": "repo:1498464044",
+      "repository_id": "1498464044",
+      "kind": "new",
+      "date": "2026-12-15T23:05:22Z",
+      "first_seen": "2026-12-19",
+      "title": "hrogers1989/aura-video-editor",
+      "url": "https://github.com/hrogers1989/aura-video-editor"
+    },
+    {
       "id": "repo:1498451825",
       "repository_id": "1498451825",
       "kind": "new",
@@ -4044,6 +4249,15 @@
       "url": "https://github.com/cligir800/grass-valley-edius-x-pro"
     },
     {
+      "id": "repo:1498450631",
+      "repository_id": "1498450631",
+      "kind": "new",
+      "date": "2026-12-15T22:47:56Z",
+      "first_seen": "2026-12-19",
+      "title": "poojaalvarez/filmora-business",
+      "url": "https://github.com/poojaalvarez/filmora-business"
+    },
+    {
       "id": "repo:1498420186",
       "repository_id": "1498420186",
       "kind": "new",
@@ -4051,6 +4265,15 @@
       "first_seen": "2026-12-18",
       "title": "Colinio4424/acdsee-luxea-video-editor-7",
       "url": "https://github.com/Colinio4424/acdsee-luxea-video-editor-7"
+    },
+    {
+      "id": "repo:1498111290",
+      "repository_id": "1498111290",
+      "kind": "new",
+      "date": "2026-12-15T17:13:49Z",
+      "first_seen": "2026-12-19",
+      "title": "Shaswat2001/safety-leaderboard",
+      "url": "https://github.com/Shaswat2001/safety-leaderboard"
     },
     {
       "id": "repo:1498019870",
@@ -4279,6 +4502,15 @@
       "first_seen": "2026-12-16",
       "title": "realyoking/Better-Muse-Video-Generate-Skill",
       "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill"
+    },
+    {
+      "id": "repo:1493429069",
+      "repository_id": "1493429069",
+      "kind": "new",
+      "date": "2026-12-12T02:53:50Z",
+      "first_seen": "2026-12-19",
+      "title": "pink-lxf/Video-Generation",
+      "url": "https://github.com/pink-lxf/Video-Generation"
     },
     {
       "id": "repo:1493213916",
