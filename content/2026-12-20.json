@@ -1,0 +1,75 @@
+{
+  "title": "视觉研究日报：物理感知生成、长时程世界模型与动态几何重建",
+  "summary": "本期从近24小时记录中筛选5篇视觉研究重点论文，覆盖视频生成、世界模型、三维几何、高斯渲染与动态重建。重点包括可控制物理事件分解的视频生成、统一特征规划与视频生成的世界模型、多视角立体视频生成、实现持久拓扑的动态三维重建，以及融合视频先验与稀疏街景度量的三维重建。记录中没有明确满足同步稀疏多视角动态重建或4D生成证据的论文，相关方向未作强行归类。",
+  "tags": [
+    "视频生成",
+    "世界模型",
+    "可控生成",
+    "三维几何",
+    "动态重建"
+  ],
+  "highlights": [
+    "OctoPhys用正交解耦与对齐目标处理并发物理事件，提升生成视频的物理合理性。",
+    "DualWM让同一扩散网络同时承担特征空间规划与视频世界建模，兼顾机器人闭环控制。",
+    "StereoGraft以深度引导与供体链机制实现免训练立体视频生成，强调跨视角共面一致性。",
+    "ShapeFlow面向任意形变物体输出持久拓扑网格与稠密时间对应，属动态三维重建而非4D生成。",
+    "PAGE以连续三维锚点桥接单图重建与遮挡区域合成，提供跨任务几何监督。"
+  ],
+  "markdown": "## AMoMo: The Future as a Query for World Motion Models\n[arXiv](https://arxiv.org/abs/2612.29449)\n研究问题：从单张RGB图像与语言指令预测未来运动，绕过生成未来图像的昂贵过程。方法：在预训练视频扩散Transformer的一次前向中聚合未来token到观测token的注意力，并与指令条件特征融合，再由解码器结合深度预测每个路点的热图与深度图，通过相机几何提升到3D。证据：在七个测试集上将平均位移误差从最强基线的24.7 cm降至13.8 cm，单次预测0.35 s。适用场景：世界运动模型、接触预测与具身导航中的低成本未来查询。限制：输入为单图，深度与相机几何依赖模型估计，摘要未报告多视角同步或标定条件；代码与数据已公开（项目页）。\n\n## DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network\n[arXiv](https://arxiv.org/abs/2612.29191)\n研究问题：特征空间世界模型不能生成视频，而视频扩散世界模型规划时去噪步数过多。方法：让同一视频扩散网络在首个去噪步预测DINOv2视觉基础模型特征，供规划器直接与目标图像比较；该网络同时生成视频。证据：在留出DROID回合上，规划运动误差由最佳特征空间基线的4.3 cm降至2.6 cm，并在仿真与真实机器人闭环中更常到达目标。适用场景：机器人规划与生成一体化的世界模型。限制：依赖动作候选与图像目标，真实机器人仅在摘要所述设置中验证；摘要未给出代码状态，未核实。\n\n## StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching\n[arXiv](https://arxiv.org/abs/2612.29130)\n研究问题：生成左右眼共享表面对应、并在独占可见区域连贯合成的立体视频。方法：利用采样早期估计深度稳定的观察，通过深度引导潜变量变形从左侧分支出右侧视角，并用“供体链”周期性对齐共享表面，同时保留右分支对遮挡解除区域的预测；同一方法可通过反演将已有视频转立体。证据：在Wan 2.1与LTX-2.3上验证跨视频骨干适用性，支持立体间距控制。适用场景：补视角监督与立体内容生成。限制：属跨视角一致性证据，但并非三维表示或4D生成；摘要未报告多机位同步采集，未核实。\n\n## ShapeFlow: High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence\n[arXiv](https://arxiv.org/abs/2612.28722)\n研究问题：现有网格变形依赖预定义模板，神经4D表示未必保持时间上一致的表面拓扑。方法：用隐式规范形状、显式尽可能刚体变形模型与可微网格提取联合表示动态物体，稀疏网格结构支持高分辨率处理，并同时提取稠密时间对应。证据：摘要称在对应方法上优于现有方法，输出为具有持久表面拓扑的高保真变形网格，可用于纹理迁移与动画。适用场景：任意形变物体的动态重建与动画。限制：属动态三维重建，不满足4D生成要求；摘要未说明单目或多机位、相机标定及同步条件，未核实；代码状态未核实。\n\n## PAGE: Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences\n[arXiv](https://arxiv.org/abs/2612.28724)\n研究问题：单图三维场景重建需恢复可见表面并合成遮挡区域，但相机中心与规范物体空间存在坐标不匹配。方法：以图像块为共享参考预测连续三维锚点，定位重建特征并注入生成器帧；锚场交叉注意力用锚点体素距离构造空间偏置，显式几何监督约束锚点与块—体素对应，并反向为重建骨干提供整体结构先验。证据：在3D-FRONT上几何与外观超过先前方法，可泛化至真实场景，并较VGGT提升多数据集重建精度。适用场景：单图场景重建、生成式补全与联合几何优化。限制：输入为单张图像，摘要未列出相机标定与动态条件，未核实；代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.29449",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
+      "url": "https://arxiv.org/abs/2612.29449",
+      "published": "2026-12-17T18:59:59Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2612.29191",
+      "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "summary": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation. First, we introduce DualWM, a video diffusion world model that also predicts the features of a vision foundation model (DINOv2) in its first denoising step, from the past frames and the candidate actions alone. These features capture the content and layout of the scene rather than its exact appearance, so a planner can compare the prediction directly with the goal image after a single denoising step, without generating the video. Second, we show that DualWM plans more accurately than three feature-space world models. On held-out DROID episodes, it reduces the error of the planned motion from 4.3 cm for the best of them to 2.6 cm, and it reaches the goal more often in closed loop, both in simulation and on a real robot. Third, we show that the network also generates better video than t",
+      "url": "https://arxiv.org/abs/2612.29191",
+      "published": "2026-12-17T17:21:22Z",
+      "topics": [
+        "视频生成",
+        "世界模型"
+      ]
+    },
+    {
+      "id": "2612.29130",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: periodic refreshes align shared surfaces with the evolving left view while preserving the right branch's own predictions in disoccluded regions. This mechanism supports concurrent sampling without modifying the generator's weights or architecture. The same approach converts existing videos to stereo through inversion, with direct control over stereo separation in both tasks. Experiments on Wan 2.1 and LTX-2.3 demonstrate the method's applicability across video backbones. On Wan 2.1, StereoGraft achieve",
+      "url": "https://arxiv.org/abs/2612.29130",
+      "published": "2026-12-17T16:53:57Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2612.28722",
+      "title": "High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence",
+      "summary": "We present ShapeFlow, a method for high-fidelity reconstruction of arbitrary deforming objects, ensuring persistent topology and dense temporal correspondences. Existing methods face different limitations: mesh deformation models typically rely on a predefined template, while neural 4D representations do not necessarily preserve consistent surface topology over time. To address these limitations, we introduce a new 4D representation that combines implicit, explicit and sparse elements. Given temporal observations of visual data, ShapeFlow represents the dynamic object as an implicit canonical shape and an explicit as-rigid-as-possible deformation model. Implicit and explicit geometry are linked through differentiable mesh extraction. This allows to simultaneously model geometry of arbitrary objects and extract dense correspondences over time. A sparse grid structure ensures efficient processing and mesh extraction at high resolution. The output is a high-fidelity deforming mesh with persistent surface topology, which benefits many downstream applications such as texture transfer or animation. Experiments demonstrate that ShapeFlow outperforms state-of-the-art correspondence methods",
+      "url": "https://arxiv.org/abs/2612.28722",
+      "published": "2026-12-17T14:01:28Z",
+      "topics": [
+        "动态重建",
+        "三维几何"
+      ]
+    },
+    {
+      "id": "2612.28724",
+      "title": "Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences",
+      "summary": "Recovering a 3D scene from a single image requires both faithful reconstruction of visible surfaces and plausible synthesis of occluded regions. However, coupling reconstruction with 3D generation is hindered by a coordinate mismatch between camera-centric and canonical object spaces. We present PAGE (Perception-Anchored Generation), a unified framework that bridges these two paradigms via continuous 3D spatial anchors. Using image patches as a shared reference, Patch Anchoring predicts 3D anchors that localize reconstruction features within the generator's frame. Anchor-Field Cross-Attention then conditions synthesis on these anchored features using spatial attention biases derived from anchor voxel distances. Explicit geometric supervision constrains both anchor positions and patch-voxel correspondences; crucially, this differentiable spatial coupling enables generative objectives to supervise the reconstruction backbone, imparting holistic structural priors that complement visible surface supervision. On 3D-FRONT, PAGE surpasses prior methods in geometry and appearance, generalizes to real-world scenes, and improves reconstruction accuracy over VGGT across diverse datasets. The ",
+      "url": "https://arxiv.org/abs/2612.28724",
+      "published": "2026-12-17T14:04:18Z",
+      "topics": [
+        "几何基础模型"
+      ]
+    }
+  ],
+  "date": "2026-12-20",
+  "kind": "自动生成 · 网页日报"
+}

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-19T10:00:12+08:00",
+  "checked_at": "2026-12-20T09:50:06+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -362,6 +362,20 @@
       "license_name": "",
       "topics": [
         "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1496951056",
+      "name": "Astera-org/warpcraft-engine",
+      "url": "https://github.com/Astera-org/warpcraft-engine",
+      "description": "GPU-accelerated, editable 3D voxel worlds for reinforcement learning and world models, built with NVIDIA Warp and PyTorch.",
+      "created_at": "2026-12-14T21:55:25Z",
+      "first_seen": "2026-12-20",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "世界模型"
       ],
       "paper_ids": []
     },
@@ -878,6 +892,20 @@
       "first_seen": "2026-11-14",
       "license": "",
       "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1501760655",
+      "name": "CyanHaze/AfterImage",
+      "url": "https://github.com/CyanHaze/AfterImage",
+      "description": "[ICLR2027] AfterImage: Object-Grounded Attention for Vision–Language–Action Policies",
+      "created_at": "2026-12-18T08:33:38Z",
+      "first_seen": "2026-12-20",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
       "topics": [
         "多模态 / 具身视觉"
       ],
@@ -2156,6 +2184,20 @@
       ]
     },
     {
+      "id": "1501761402",
+      "name": "m-i-n-h-a-j/Splatter",
+      "url": "https://github.com/m-i-n-h-a-j/Splatter",
+      "description": "Video-to-3D Gaussian Splat Converter",
+      "created_at": "2026-12-18T08:34:25Z",
+      "first_seen": "2026-12-20",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1474127793",
       "name": "madman008qqas/PAGE",
       "url": "https://github.com/madman008qqas/PAGE",
@@ -2385,6 +2427,20 @@
       "paper_ids": [
         "2611.32820"
       ]
+    },
+    {
+      "id": "1502738084",
+      "name": "nakamuraprocess/ofx3DGS",
+      "url": "https://github.com/nakamuraprocess/ofx3DGS",
+      "description": "A 3D Gaussian Splatting renderer addon for openFrameworks.",
+      "created_at": "2026-12-19T01:26:50Z",
+      "first_seen": "2026-12-20",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1481661020",
@@ -2675,6 +2731,20 @@
       "paper_ids": []
     },
     {
+      "id": "1500476007",
+      "name": "professorKK/muse-video-generation",
+      "url": "https://github.com/professorKK/muse-video-generation",
+      "description": "Muse视频生成AI复刻包，给Muse安装使用",
+      "created_at": "2026-12-17T09:59:38Z",
+      "first_seen": "2026-12-20",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1466714205",
       "name": "purvprajapati2504-design/premiere-pro-video-editor",
       "url": "https://github.com/purvprajapati2504-design/premiere-pro-video-editor",
@@ -2727,6 +2797,20 @@
       "license_name": "GNU General Public License v3.0",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1502836844",
+      "name": "rafaelmanzanillo18-coder/text-to-image-cli",
+      "url": "https://github.com/rafaelmanzanillo18-coder/text-to-image-cli",
+      "description": "Command-line text-to-image generator using free Cloudflare Workers AI or the Gemini API.",
+      "created_at": "2026-12-19T04:09:52Z",
+      "first_seen": "2026-12-20",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -3719,6 +3803,20 @@
       "paper_ids": []
     },
     {
+      "id": "1500447610",
+      "name": "vageesh-goswami/video-generation-prompts",
+      "url": "https://github.com/vageesh-goswami/video-generation-prompts",
+      "description": "Ready-to-use AI video generation prompts for cinematic scenes, product shots, vertical clips and animation, plus a reusable template.",
+      "created_at": "2026-12-17T09:34:22Z",
+      "first_seen": "2026-12-20",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1490093700",
       "name": "valeoai/JoLI",
       "url": "https://github.com/valeoai/JoLI",
@@ -4159,6 +4257,24 @@
   ],
   "events": [
     {
+      "id": "repo:1502836844",
+      "repository_id": "1502836844",
+      "kind": "new",
+      "date": "2026-12-19T04:09:52Z",
+      "first_seen": "2026-12-20",
+      "title": "rafaelmanzanillo18-coder/text-to-image-cli",
+      "url": "https://github.com/rafaelmanzanillo18-coder/text-to-image-cli"
+    },
+    {
+      "id": "repo:1502738084",
+      "repository_id": "1502738084",
+      "kind": "new",
+      "date": "2026-12-19T01:26:50Z",
+      "first_seen": "2026-12-20",
+      "title": "nakamuraprocess/ofx3DGS",
+      "url": "https://github.com/nakamuraprocess/ofx3DGS"
+    },
+    {
       "id": "repo:1502173145",
       "repository_id": "1502173145",
       "kind": "new",
@@ -4184,6 +4300,24 @@
       "first_seen": "2026-12-19",
       "title": "reconweave-twin/reconweave-twin.github.io",
       "url": "https://github.com/reconweave-twin/reconweave-twin.github.io"
+    },
+    {
+      "id": "repo:1501761402",
+      "repository_id": "1501761402",
+      "kind": "new",
+      "date": "2026-12-18T08:34:25Z",
+      "first_seen": "2026-12-20",
+      "title": "m-i-n-h-a-j/Splatter",
+      "url": "https://github.com/m-i-n-h-a-j/Splatter"
+    },
+    {
+      "id": "repo:1501760655",
+      "repository_id": "1501760655",
+      "kind": "new",
+      "date": "2026-12-18T08:33:38Z",
+      "first_seen": "2026-12-20",
+      "title": "CyanHaze/AfterImage",
+      "url": "https://github.com/CyanHaze/AfterImage"
     },
     {
       "id": "repo:1501653367",
@@ -4220,6 +4354,24 @@
       "first_seen": "2026-12-18",
       "title": "Borix-FX-Download/.github",
       "url": "https://github.com/Borix-FX-Download/.github"
+    },
+    {
+      "id": "repo:1500476007",
+      "repository_id": "1500476007",
+      "kind": "new",
+      "date": "2026-12-17T09:59:38Z",
+      "first_seen": "2026-12-20",
+      "title": "professorKK/muse-video-generation",
+      "url": "https://github.com/professorKK/muse-video-generation"
+    },
+    {
+      "id": "repo:1500447610",
+      "repository_id": "1500447610",
+      "kind": "new",
+      "date": "2026-12-17T09:34:22Z",
+      "first_seen": "2026-12-20",
+      "title": "vageesh-goswami/video-generation-prompts",
+      "url": "https://github.com/vageesh-goswami/video-generation-prompts"
     },
     {
       "id": "repo:1500071032",
@@ -4340,6 +4492,27 @@
       "first_seen": "2026-12-16",
       "title": "cnsdqd-dyb/MG4D",
       "url": "https://github.com/cnsdqd-dyb/MG4D"
+    },
+    {
+      "id": "release:482579619",
+      "repository_id": "1496951056",
+      "kind": "release",
+      "date": "2026-12-15T02:21:28Z",
+      "first_seen": "2026-12-20",
+      "title": "v0.2.0",
+      "version": "v0.2.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/Astera-org/warpcraft-engine/releases/tag/v0.2.0"
+    },
+    {
+      "id": "repo:1496951056",
+      "repository_id": "1496951056",
+      "kind": "new",
+      "date": "2026-12-14T21:55:25Z",
+      "first_seen": "2026-12-20",
+      "title": "Astera-org/warpcraft-engine",
+      "url": "https://github.com/Astera-org/warpcraft-engine"
     },
     {
       "id": "repo:1496424070",
