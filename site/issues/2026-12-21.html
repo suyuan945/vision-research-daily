@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期从最近两天记录中筛出 6 篇，覆盖视频生成、世界模型、动态重建、三维几何、具身视觉与图像生成。重点包括物理一致视频生成、单目动态高斯细节修复、物理驱动的 4D 潜空间预测及跨视角几何推理。"><title>视觉研究日报：物理视频、4D 高斯动态与跨视角几何 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-21 / 自动生成 · 网页日报</div><h1>视觉研究日报：物理视频、4D 高斯动态与跨视角几何</h1><p class="article-intro">本期从最近两天记录中筛出 6 篇，覆盖视频生成、世界模型、动态重建、三维几何、具身视觉与图像生成。重点包括物理一致视频生成、单目动态高斯细节修复、物理驱动的 4D 潜空间预测及跨视角几何推理。</p><div class="tag-list"><span class="tag">视频生成</span><span class="tag">世界模型</span><span class="tag">4D重建</span><span class="tag">高斯渲染</span><span class="tag">三维几何</span><span class="tag">具身视觉</span><span class="tag">图像生成</span></div></div><article class="prose"><h2>OctoPhys：并发物理事件的解耦视频生成</h2>
+<p><a href="https://arxiv.org/abs/2612.29445">arXiv</a>
+研究并发物理事件在视频生成中容易互相串扰的问题（如烟雾与滴落效果错配）。方法引入正交目标抑制独立事件间干扰，并以对齐目标促进每个事件的物理合理性；在 VideoPhy2、OctoPhysBench 与 Physics-IQ 上覆盖单事件和多事件设置，报告物理合理性优于基线和现有方法。适用于物理仿真式视频创作与生成评估；输入摘要未说明代码发布，复现状态未核实。</p>
+<h2>DaMN-GS：解耦外观与运动的非刚体高斯重建</h2>
+<p><a href="https://arxiv.org/abs/2612.22321">arXiv</a>
+面向动态高斯泼溅中逐帧变形查询开销大、可编辑性不足的问题，提出以 Quad 组织运动：可变形矩形父节点承载粗几何，嵌套高斯在其局部坐标系中共享解析局部扭曲，每个父节点每帧仅查询一次变形场。方法在 D-NeRF 上报告平均 PSNR 领先，且变形查询量比 Grid4D 少 13.5 倍；还支持无需重训练的重姿态编辑。适合动态场景重建与可编辑高斯资产；相机标定与同步条件未在摘要说明，未核实；代码状态未核实。</p>
+<h2>PhyState：从 RGB 到物理 4D 潜空间世界模型</h2>
+<p><a href="https://arxiv.org/abs/2612.28870">arXiv</a>
+研究从 RGB 观测预测物理一致未来状态的问题。方法在预训练视觉编码器上构建紧凑 4D 潜空间并进行多步滚动，再由 4D 感知模型解码未来 3D 点轨迹、速度与碰撞，而非重建像素；实验发现 4D 监督比 RGB 重建更利于潜空间预测。单帧 RGB 输入即可预测未来 3D 点，在真实绳索操作中优于视频生成基线并支持模型预测控制。属于 4D 未来预测而非稀疏多视角同步重建；相机与同步条件未核实；复现状态未核实。</p>
+<h2>GMWorld：自动驾驶的几何一致多模态生成</h2>
+<p><a href="https://arxiv.org/abs/2612.28461">arXiv</a>
+针对联合相机—LiDAR 生成中跨模态几何对应模糊的问题，方法以射线几何先验构造候选、用双向几何交互选择并传递互补信息，并以可靠性感知几何细化调控消息强度；同时提出 X-Metric 评估区域分布、边界对齐与测距一致性。nuScenes 上报告视频生成 FID/FVD 为 2.72/8.83，并给出点云 MMD/JSD 指标。适用于自动驾驶数据增广与仿真测试，可提供跨模态几何一致性证据；同步采集协议未在摘要说明，未核实；代码状态未核实。</p>
+<h2>CrossViewReasoner：主动感知的跨视角空间推理</h2>
+<p><a href="https://arxiv.org/abs/2612.28172">arXiv</a>
+研究地面与空中观测互补下的主动感知：如何用 3D 空间推理决定下一步观察位置。方法构建分层问答数据集 CrossView3D（局部结构、跨视角实体关联、全局空间关系）微调视觉语言模型，无需额外视角规划监督即可用于跨视角主动定位与主动重建。适用于机器人大范围定位与三维重建；视角同步与标定条件未核实；复现状态未核实。</p>
+<h2>ReSeed：免疫初始噪声的多主体图像生成对齐</h2>
+<p><a href="https://arxiv.org/abs/2612.24045">arXiv</a>
+针对多主体文本到图像中的主体混合与遗漏，特别是差初始噪声导致的失败，提出免训练流程：对初始潜变量做空间解耦，并用部分去噪生成单个主体与属性的早期语义特征，再注入解耦潜变量引导生成。方法聚焦图像生成的多主体组合对齐，不涉及跨视角一致性；摘要未给出统一量化主结果与代码发布情况，复现状态未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+</article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

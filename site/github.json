@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-20T09:50:06+08:00",
+  "checked_at": "2026-12-21T09:58:46+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -785,9 +785,9 @@
     },
     {
       "id": "1497214823",
-      "name": "cnsdqd-dyb/MG4D",
-      "url": "https://github.com/cnsdqd-dyb/MG4D",
-      "description": "MG4D · Training-Free Spatiotemporal Multigrid Optimization for Online 4D Gaussian Splatting | Project website",
+      "name": "cnsdqd-dyb/gradrelay",
+      "url": "https://github.com/cnsdqd-dyb/gradrelay",
+      "description": "GradRelay · Whose Gradient Moves a Gaussian? Few-Step Online Optimization for 4D Gaussian Splatting | Project website",
       "created_at": "2026-12-15T03:32:31Z",
       "first_seen": "2026-12-16",
       "license": "",
@@ -836,6 +836,20 @@
       "license_name": "Other",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1504535894",
+      "name": "CoLM-Humanoid/colm-humanoid.github.io",
+      "url": "https://github.com/CoLM-Humanoid/colm-humanoid.github.io",
+      "description": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation — project website",
+      "created_at": "2026-12-20T15:42:19Z",
+      "first_seen": "2026-12-21",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "可控生成"
       ],
       "paper_ids": []
     },
@@ -1507,6 +1521,20 @@
       "license_name": "Other",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1501587259",
+      "name": "hruthika0514/AgileX-Piper-OpenVLA",
+      "url": "https://github.com/hruthika0514/AgileX-Piper-OpenVLA",
+      "description": "Vision-Language-Action Based Robotic Pick and Place Using AgileX Piper",
+      "created_at": "2026-12-18T05:24:11Z",
+      "first_seen": "2026-12-21",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
       ],
       "paper_ids": []
     },
@@ -3080,6 +3108,20 @@
       "paper_ids": []
     },
     {
+      "id": "1504521403",
+      "name": "sachinrajsharma/Text-To-Image-Generator",
+      "url": "https://github.com/sachinrajsharma/Text-To-Image-Generator",
+      "description": "Text To Image Generator",
+      "created_at": "2026-12-20T15:28:14Z",
+      "first_seen": "2026-12-21",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1458131026",
       "name": "Sanjayyykumar/video-generations",
       "url": "https://github.com/Sanjayyykumar/video-generations",
@@ -3374,6 +3416,20 @@
       "license_name": "",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1504486736",
+      "name": "sonwezali/3dgs-refinement",
+      "url": "https://github.com/sonwezali/3dgs-refinement",
+      "description": "3D Gaussian Splatting with Learned Refinement ",
+      "created_at": "2026-12-20T14:55:26Z",
+      "first_seen": "2026-12-21",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
       ],
       "paper_ids": []
     },
@@ -4119,6 +4175,20 @@
       ]
     },
     {
+      "id": "1501542075",
+      "name": "ZhangChen2022/VanishGS-code",
+      "url": "https://github.com/ZhangChen2022/VanishGS-code",
+      "description": "[ICLR 2027] VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "created_at": "2026-12-18T04:25:37Z",
+      "first_seen": "2026-12-21",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1486555379",
       "name": "zhangdongwei111/spvla-Research",
       "url": "https://github.com/zhangdongwei111/spvla-Research",
@@ -4257,6 +4327,33 @@
   ],
   "events": [
     {
+      "id": "repo:1504535894",
+      "repository_id": "1504535894",
+      "kind": "new",
+      "date": "2026-12-20T15:42:19Z",
+      "first_seen": "2026-12-21",
+      "title": "CoLM-Humanoid/colm-humanoid.github.io",
+      "url": "https://github.com/CoLM-Humanoid/colm-humanoid.github.io"
+    },
+    {
+      "id": "repo:1504521403",
+      "repository_id": "1504521403",
+      "kind": "new",
+      "date": "2026-12-20T15:28:14Z",
+      "first_seen": "2026-12-21",
+      "title": "sachinrajsharma/Text-To-Image-Generator",
+      "url": "https://github.com/sachinrajsharma/Text-To-Image-Generator"
+    },
+    {
+      "id": "repo:1504486736",
+      "repository_id": "1504486736",
+      "kind": "new",
+      "date": "2026-12-20T14:55:26Z",
+      "first_seen": "2026-12-21",
+      "title": "sonwezali/3dgs-refinement",
+      "url": "https://github.com/sonwezali/3dgs-refinement"
+    },
+    {
       "id": "repo:1502836844",
       "repository_id": "1502836844",
       "kind": "new",
@@ -4327,6 +4424,24 @@
       "first_seen": "2026-12-19",
       "title": "Risuia/ai-shortdrama-workflow",
       "url": "https://github.com/Risuia/ai-shortdrama-workflow"
+    },
+    {
+      "id": "repo:1501587259",
+      "repository_id": "1501587259",
+      "kind": "new",
+      "date": "2026-12-18T05:24:11Z",
+      "first_seen": "2026-12-21",
+      "title": "hruthika0514/AgileX-Piper-OpenVLA",
+      "url": "https://github.com/hruthika0514/AgileX-Piper-OpenVLA"
+    },
+    {
+      "id": "repo:1501542075",
+      "repository_id": "1501542075",
+      "kind": "new",
+      "date": "2026-12-18T04:25:37Z",
+      "first_seen": "2026-12-21",
+      "title": "ZhangChen2022/VanishGS-code",
+      "url": "https://github.com/ZhangChen2022/VanishGS-code"
     },
     {
       "id": "repo:1501428450",

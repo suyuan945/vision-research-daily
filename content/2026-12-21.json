@@ -1,0 +1,86 @@
+{
+  "title": "视觉研究日报：物理视频、4D 高斯动态与跨视角几何",
+  "summary": "本期从最近两天记录中筛出 6 篇，覆盖视频生成、世界模型、动态重建、三维几何、具身视觉与图像生成。重点包括物理一致视频生成、单目动态高斯细节修复、物理驱动的 4D 潜空间预测及跨视角几何推理。",
+  "tags": [
+    "视频生成",
+    "世界模型",
+    "4D重建",
+    "高斯渲染",
+    "三维几何",
+    "具身视觉",
+    "图像生成"
+  ],
+  "highlights": [
+    "OctoPhys 以正交解耦抑制并发物理事件串扰，支持物理可信视频生成。",
+    "DetailTune4D 作为插件提升单目动态高斯模型的新视角局部细节。",
+    "PhyState 从单帧 RGB 预测 3D 点轨迹与碰撞，不依赖像素重建。"
+  ],
+  "markdown": "## OctoPhys：并发物理事件的解耦视频生成\n[arXiv](https://arxiv.org/abs/2612.29445)\n研究并发物理事件在视频生成中容易互相串扰的问题（如烟雾与滴落效果错配）。方法引入正交目标抑制独立事件间干扰，并以对齐目标促进每个事件的物理合理性；在 VideoPhy2、OctoPhysBench 与 Physics-IQ 上覆盖单事件和多事件设置，报告物理合理性优于基线和现有方法。适用于物理仿真式视频创作与生成评估；输入摘要未说明代码发布，复现状态未核实。\n\n## DaMN-GS：解耦外观与运动的非刚体高斯重建\n[arXiv](https://arxiv.org/abs/2612.22321)\n面向动态高斯泼溅中逐帧变形查询开销大、可编辑性不足的问题，提出以 Quad 组织运动：可变形矩形父节点承载粗几何，嵌套高斯在其局部坐标系中共享解析局部扭曲，每个父节点每帧仅查询一次变形场。方法在 D-NeRF 上报告平均 PSNR 领先，且变形查询量比 Grid4D 少 13.5 倍；还支持无需重训练的重姿态编辑。适合动态场景重建与可编辑高斯资产；相机标定与同步条件未在摘要说明，未核实；代码状态未核实。\n\n## PhyState：从 RGB 到物理 4D 潜空间世界模型\n[arXiv](https://arxiv.org/abs/2612.28870)\n研究从 RGB 观测预测物理一致未来状态的问题。方法在预训练视觉编码器上构建紧凑 4D 潜空间并进行多步滚动，再由 4D 感知模型解码未来 3D 点轨迹、速度与碰撞，而非重建像素；实验发现 4D 监督比 RGB 重建更利于潜空间预测。单帧 RGB 输入即可预测未来 3D 点，在真实绳索操作中优于视频生成基线并支持模型预测控制。属于 4D 未来预测而非稀疏多视角同步重建；相机与同步条件未核实；复现状态未核实。\n\n## GMWorld：自动驾驶的几何一致多模态生成\n[arXiv](https://arxiv.org/abs/2612.28461)\n针对联合相机—LiDAR 生成中跨模态几何对应模糊的问题，方法以射线几何先验构造候选、用双向几何交互选择并传递互补信息，并以可靠性感知几何细化调控消息强度；同时提出 X-Metric 评估区域分布、边界对齐与测距一致性。nuScenes 上报告视频生成 FID/FVD 为 2.72/8.83，并给出点云 MMD/JSD 指标。适用于自动驾驶数据增广与仿真测试，可提供跨模态几何一致性证据；同步采集协议未在摘要说明，未核实；代码状态未核实。\n\n## CrossViewReasoner：主动感知的跨视角空间推理\n[arXiv](https://arxiv.org/abs/2612.28172)\n研究地面与空中观测互补下的主动感知：如何用 3D 空间推理决定下一步观察位置。方法构建分层问答数据集 CrossView3D（局部结构、跨视角实体关联、全局空间关系）微调视觉语言模型，无需额外视角规划监督即可用于跨视角主动定位与主动重建。适用于机器人大范围定位与三维重建；视角同步与标定条件未核实；复现状态未核实。\n\n## ReSeed：免疫初始噪声的多主体图像生成对齐\n[arXiv](https://arxiv.org/abs/2612.24045)\n针对多主体文本到图像中的主体混合与遗漏，特别是差初始噪声导致的失败，提出免训练流程：对初始潜变量做空间解耦，并用部分去噪生成单个主体与属性的早期语义特征，再注入解耦潜变量引导生成。方法聚焦图像生成的多主体组合对齐，不涉及跨视角一致性；摘要未给出统一量化主结果与代码发布情况，复现状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.29445",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
+      "url": "https://arxiv.org/abs/2612.29445",
+      "published": "2026-12-17T18:59:57Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2612.22321",
+      "title": "DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting",
+      "summary": "Dynamic Gaussian splatting captures fine appearance detail with dense Gaussians, but querying a deformation field for each Gaussian per frame makes motion computation scale with appearance density. Organizing motion around scene structure allows many detail primitives to share a compact deformation model. We introduce DAMN-GS, a dynamic scene representation built from Quads, each comprising a deformable rectangular parent and nested Gaussians. We first reconstruct coarse geometry with the parents, then initialize Gaussians in their local frames. Each parent receives one deformation-field query per frame for rigid motion, while four learned corner controls define a spatially varying local warp that the Gaussians follow analytically. The same warp mechanism makes a trained scene editable without retraining. When a part is re-posed, the surrounding Quads follow, and each Quad absorbs residual non-rigid motion by warping its corners, allowing surfaces to stretch and bend, with fewer artifacts on average than prior editable methods. DAMN-GS outperforms state-of-the-art methods in average PSNR on D-NeRF with 13.5x fewer deformation queries than Grid4D, and at a matched number of Gaussian",
+      "url": "https://arxiv.org/abs/2612.22321",
+      "published": "2026-12-14T14:14:37Z",
+      "topics": [
+        "动态重建",
+        "高斯渲染"
+      ]
+    },
+    {
+      "id": "2612.28870",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.",
+      "url": "https://arxiv.org/abs/2612.28870",
+      "published": "2026-12-17T15:03:22Z",
+      "topics": [
+        "视频生成",
+        "世界模型"
+      ]
+    },
+    {
+      "id": "2612.28461",
+      "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+      "summary": "Joint camera and LiDAR generation supports data augmentation and simulation-based testing for autonomous driving. Existing cascaded methods rely on intermediate outputs. Although single-stage generation avoids this, cross-modal correspondence remains ambiguous due to differences in sensor projection and sampling. Moreover, existing single-modal fidelity metrics do not capture cross-modal geometric consistency. To this end, we propose GMWorld, a geometry-aware framework for multimodal generation. To establish cross-modal geometric correspondence, we introduce a Ray Geometry Prior (RGP) to construct geometric candidates and employ Bidirectional Geometric Interaction (BGI) to select and transfer complementary information. Reliability-aware Geometric Refinement (RGR) further adjusts candidate weights and modulates message strength during training. Besides, we introduce X-Metric, an evaluation suite that quantifies cross-modal geometric consistency in terms of regional distributions, boundary alignment, local range ordering, and pointwise range consistency. On nuScenes, GMWorld achieves an FID/FVD of 2.72/8.83 for video generation, an MMD/JSD of $0.13 \\times 10^{-4}$/0.027 for point-clo",
+      "url": "https://arxiv.org/abs/2612.28461",
+      "published": "2026-12-17T11:58:28Z",
+      "topics": [
+        "视频生成"
+      ]
+    },
+    {
+      "id": "2612.28172",
+      "title": "CrossViewReasoner: Spatial Reasoning for Active Perception",
+      "summary": "Visual localization and 3D reconstruction are fundamental to robotic perception in large-scale outdoor environments. Ground and aerial observations provide complementary information about the same scene, yet existing approaches primarily reason over a fixed set of acquired images and make limited use of the opportunity to actively gather additional evidence. In this work, we investigate whether 3D-grounded spatial reasoning can guide an agent to determine where to observe next. We introduce CrossViewReasoner, a framework that learns cross-view spatial reasoning from a hierarchical question-answering dataset, CrossView3D. The dataset provides supervision at three levels: local visual structures, cross-view physical entity associations, and global spatial relationships. We fine-tune a vision-language model (VLM) on CrossView3D and transfer the resulting capability to active perception through task-specific prompting, without additional viewpoint-planning supervision or task-specific parameter updates. We study two downstream tasks: cross-view active localization, in which the model selects or predicts an additional viewpoint to improve relative pose estimation, and active reconstruct",
+      "url": "https://arxiv.org/abs/2612.28172",
+      "published": "2026-12-17T08:28:32Z",
+      "topics": [
+        "三维几何",
+        "多模态 / 具身视觉"
+      ]
+    },
+    {
+      "id": "2612.24045",
+      "title": "Bad Seeds to Faithful Images - Noise Backstepping for Compositional T2I Alignment",
+      "summary": "Text-to-image (T2I) synthesis has been revolutionized by diffusion models. However, state-of-the-art (SOTA) like Stable Diffusion still suffers from well-known alignment issues like subject mixing and subject neglect when composing from multi-subject prompts. While recent efforts aim to address these misalignment issues, they remain vulnerable to bad initial noise seeds. We propose ReSeed: a training-free pipeline that improves T2I alignment even under poor initializations, by explicitly modifying the initial latent representation. Alignment failures observed in multi-subject settings can be attributed to cross-attention overlap and inadequate subject semantics, both of which fundamentally stem from a poor initial noise. To this end, ReSeed performs spatial disentanglement on the initial latent to mitigate subject mixing. Our core insight is that diffusion models, despite sub-optimal seeds, can still reliably synthesize individual subjects and their attributes. Accordingly, we introduce a partial denoising scheme to generate early semantic features for individual subjects and attributes. By injecting representative features into the disentangled latent, ReSeed successfully guides t",
+      "url": "https://arxiv.org/abs/2612.24045",
+      "published": "2026-12-15T09:01:34Z",
+      "topics": [
+        "图像生成"
+      ]
+    }
+  ],
+  "date": "2026-12-21",
+  "kind": "自动生成 · 网页日报"
+}

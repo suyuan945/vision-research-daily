@@ -1,5 +1,116 @@
 [
   {
+    "id": "2612.29445",
+    "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+    "url": "https://arxiv.org/abs/2612.29445",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "digests": [
+      "2026-12-21"
+    ],
+    "tags": [
+      "视频生成"
+    ],
+    "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
+    "published": "2026-12-17T18:59:57Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.28870",
+    "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+    "url": "https://arxiv.org/abs/2612.28870",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "digests": [
+      "2026-12-21"
+    ],
+    "tags": [
+      "世界模型",
+      "视频生成"
+    ],
+    "abstract": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.",
+    "published": "2026-12-17T15:03:22Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.28461",
+    "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2612.28461",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "digests": [
+      "2026-12-21"
+    ],
+    "tags": [
+      "视频生成"
+    ],
+    "abstract": "Joint camera and LiDAR generation supports data augmentation and simulation-based testing for autonomous driving. Existing cascaded methods rely on intermediate outputs. Although single-stage generation avoids this, cross-modal correspondence remains ambiguous due to differences in sensor projection and sampling. Moreover, existing single-modal fidelity metrics do not capture cross-modal geometric consistency. To this end, we propose GMWorld, a geometry-aware framework for multimodal generation. To establish cross-modal geometric correspondence, we introduce a Ray Geometry Prior (RGP) to construct geometric candidates and employ Bidirectional Geometric Interaction (BGI) to select and transfer complementary information. Reliability-aware Geometric Refinement (RGR) further adjusts candidate weights and modulates message strength during training. Besides, we introduce X-Metric, an evaluation suite that quantifies cross-modal geometric consistency in terms of regional distributions, boundary alignment, local range ordering, and pointwise range consistency. On nuScenes, GMWorld achieves an FID/FVD of 2.72/8.83 for video generation, an MMD/JSD of $0.13 \\times 10^{-4}$/0.027 for point-clo",
+    "published": "2026-12-17T11:58:28Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.28172",
+    "title": "CrossViewReasoner: Spatial Reasoning for Active Perception",
+    "url": "https://arxiv.org/abs/2612.28172",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "digests": [
+      "2026-12-21"
+    ],
+    "tags": [
+      "三维几何",
+      "多模态 / 具身视觉"
+    ],
+    "abstract": "Visual localization and 3D reconstruction are fundamental to robotic perception in large-scale outdoor environments. Ground and aerial observations provide complementary information about the same scene, yet existing approaches primarily reason over a fixed set of acquired images and make limited use of the opportunity to actively gather additional evidence. In this work, we investigate whether 3D-grounded spatial reasoning can guide an agent to determine where to observe next. We introduce CrossViewReasoner, a framework that learns cross-view spatial reasoning from a hierarchical question-answering dataset, CrossView3D. The dataset provides supervision at three levels: local visual structures, cross-view physical entity associations, and global spatial relationships. We fine-tune a vision-language model (VLM) on CrossView3D and transfer the resulting capability to active perception through task-specific prompting, without additional viewpoint-planning supervision or task-specific parameter updates. We study two downstream tasks: cross-view active localization, in which the model selects or predicts an additional viewpoint to improve relative pose estimation, and active reconstruct",
+    "published": "2026-12-17T08:28:32Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.24045",
+    "title": "Bad Seeds to Faithful Images - Noise Backstepping for Compositional T2I Alignment",
+    "url": "https://arxiv.org/abs/2612.24045",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "digests": [
+      "2026-12-21"
+    ],
+    "tags": [
+      "图像生成"
+    ],
+    "abstract": "Text-to-image (T2I) synthesis has been revolutionized by diffusion models. However, state-of-the-art (SOTA) like Stable Diffusion still suffers from well-known alignment issues like subject mixing and subject neglect when composing from multi-subject prompts. While recent efforts aim to address these misalignment issues, they remain vulnerable to bad initial noise seeds. We propose ReSeed: a training-free pipeline that improves T2I alignment even under poor initializations, by explicitly modifying the initial latent representation. Alignment failures observed in multi-subject settings can be attributed to cross-attention overlap and inadequate subject semantics, both of which fundamentally stem from a poor initial noise. To this end, ReSeed performs spatial disentanglement on the initial latent to mitigate subject mixing. Our core insight is that diffusion models, despite sub-optimal seeds, can still reliably synthesize individual subjects and their attributes. Accordingly, we introduce a partial denoising scheme to generate early semantic features for individual subjects and attributes. By injecting representative features into the disentangled latent, ReSeed successfully guides t",
+    "published": "2026-12-15T09:01:34Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.22321",
+    "title": "DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.22321",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "digests": [
+      "2026-12-21"
+    ],
+    "tags": [
+      "高斯渲染",
+      "动态重建"
+    ],
+    "abstract": "Dynamic Gaussian splatting captures fine appearance detail with dense Gaussians, but querying a deformation field for each Gaussian per frame makes motion computation scale with appearance density. Organizing motion around scene structure allows many detail primitives to share a compact deformation model. We introduce DAMN-GS, a dynamic scene representation built from Quads, each comprising a deformable rectangular parent and nested Gaussians. We first reconstruct coarse geometry with the parents, then initialize Gaussians in their local frames. Each parent receives one deformation-field query per frame for rigid motion, while four learned corner controls define a spatially varying local warp that the Gaussians follow analytically. The same warp mechanism makes a trained scene editable without retraining. When a part is re-posed, the surrounding Quads follow, and each Quad absorbs residual non-rigid motion by warping its corners, allowing surfaces to stretch and bend, with fewer artifacts on average than prior editable methods. DAMN-GS outperforms state-of-the-art methods in average PSNR on D-NeRF with 13.5x fewer deformation queries than Grid4D, and at a matched number of Gaussian",
+    "published": "2026-12-14T14:14:37Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
     "id": "2612.29449",
     "title": "AMoMo: The Future as a Query for World Motion Models",
     "url": "https://arxiv.org/abs/2612.29449",
