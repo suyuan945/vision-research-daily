@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import re
+import time
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -13,13 +14,20 @@ from urllib.request import Request
 
 if __package__:
     from .generate import request_data
+    from .topics import PROXY_TOPIC
 else:
     from generate import request_data
+    from topics import PROXY_TOPIC
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "site" / "github.json"
 ASIA_SHANGHAI = timezone(timedelta(hours=8))
 ARXIV_ID = re.compile(r"https?://arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?!\d)")
+IMPORTANT_COMMIT = re.compile(
+    r"\b(?:add|release|publish|support|enable|implement|introduce|upload|update|fix|improve|refactor)\b"
+    r".{0,100}\b(?:weights?|checkpoints?|lora|inference|training|pipeline|render(?:ing)?|multi[- ]?view|diffusion|noise|proxy|geometry)\b",
+    re.I,
+)
 WEIGHT_FILE = re.compile(r"\.(?:safetensors|ckpt|pth|pt|onnx|gguf)(?:\.zip)?$", re.I)
 
 
@@ -54,6 +62,7 @@ def repository_record(repo, topics, previous, seen):
         "license_name": license_data.get("name") or "",
         "topics": sorted(set(previous.get("topics", [])) | set(topics)),
         "paper_ids": previous.get("paper_ids", []),
+        **({"priority": "P0"} if PROXY_TOPIC in topics or previous.get("priority") == "P0" else {}),
     }
 
 
@@ -74,6 +83,25 @@ def release_events(repo, releases, since, now, seen):
             "prerelease": bool(release.get("prerelease")),
             "weights": [name for name in assets if WEIGHT_FILE.search(name)][:10],
             "url": repo["url"] + "/releases/tag/" + quote(release["tag_name"], safe=""),
+        }
+
+
+def commit_events(repo, commits, since, now, seen):
+    """Report potentially substantive commits, not every push or README typo."""
+    for item in commits:
+        commit = item.get("commit", {})
+        date = (commit.get("committer") or {}).get("date")
+        sha = item.get("sha", "")
+        title = (commit.get("message") or "").split("\n", 1)[0].strip()
+        if not re.fullmatch(r"[0-9a-f]{40}", sha) or not within_window(date, since, now):
+            continue
+        if not IMPORTANT_COMMIT.search(title):
+            continue
+        yield {
+            "id": f"commit:{repo['id']}:{sha}",
+            "repository_id": repo["id"], "kind": "commit", "date": date,
+            "first_seen": seen, "title": title[:300], "version": sha[:7],
+            "url": repo["url"] + "/commit/" + sha,
         }
 
 
@@ -108,11 +136,21 @@ def collect(config, previous, now, days):
         matches[repo_id].add(topic)
         return True
 
-    for topic, queries in config["topics"].items():
+    # P0 is independent of paper IDs and includes older repositories pushed recently.
+    search_count = 0
+    families = [(topic, queries, True) for topic, queries in config.get("p0_topics", {}).items()]
+    families += [(topic, queries, False) for topic, queries in config["topics"].items()]
+    for topic, queries, p0 in families:
         for query in [queries] if isinstance(queries, str) else queries:
             label = f"{topic} / {query}"
+            if search_count:
+                time.sleep(2.2)  # GitHub authenticated search limit: 30/min; avoid bursts.
+            search_count += 1
+            timestamp_field = "pushed" if p0 else "created"
+            fields = "name,description,readme" if p0 else "name,description"
             search = urlencode({
-                "q": f"{query} in:name,description fork:false archived:false is:public created:>={since.date()}",
+                "q": f"{query} in:{fields} fork:false archived:false is:public {timestamp_field}:>={since.date()}",
+                **({"sort": "updated"} if p0 else {}),
                 "order": "desc",
                 "per_page": 15,
             })
@@ -121,15 +159,15 @@ def collect(config, previous, now, days):
                 continue
             if result.get("incomplete_results"):
                 errors.append(label)
-            items = [repo for repo in result["items"] if within_window(repo["created_at"], since, now)]
+            items = [repo for repo in result["items"] if within_window(repo.get(timestamp_field + "_at"), since, now)]
             accepted = 0
             for repo in items:
-                if not (repo.get("description") or "").strip():
+                if not p0 and not (repo.get("description") or "").strip():
                     continue
                 if accepted == 4:
                     break
-                add(repo, topic)
-                accepted += 1
+                if add(repo, topic):
+                    accepted += 1
 
     watched_ids = set()
     for name, topics in config["watch"].items():
@@ -159,9 +197,17 @@ def collect(config, previous, now, days):
                 "title": record["name"],
                 "url": record["url"],
             }
-        if repo_id in watched_ids or fresh or not old:
+        if repo_id in watched_ids or fresh or not old or record.get("priority") == "P0":
             releases = fetch(f"/repos/{record['name']}/releases?per_page=15", record["name"] + " Releases")
             for event in release_events(record, releases or [], since, now, seen):
+                if event["id"] in events:
+                    event["first_seen"] = events[event["id"]]["first_seen"]
+                events[event["id"]] = event
+
+        if record.get("priority") == "P0":
+            params = urlencode({"since": since.isoformat(), "until": now.isoformat(), "per_page": 30})
+            commits = fetch(f"/repos/{record['name']}/commits?" + params, record["name"] + " Commits")
+            for event in commit_events(record, commits or [], since, now, seen):
                 if event["id"] in events:
                     event["first_seen"] = events[event["id"]]["first_seen"]
                 events[event["id"]] = event
@@ -194,3 +240,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
