@@ -20,7 +20,7 @@ markdown = mistune.create_markdown(plugins=["table", "strikethrough", "url"])
 PAPER_LINK = re.compile(r'\[([^\]\n]{2,200})\]\(https?://arxiv\.org/abs/(\d{4}\.\d{4,5})(?:v\d+)?(?:[?#][^)]*)?\)')
 PAPER_URL = re.compile(r'https?://arxiv\.org/abs/(\d{4}\.\d{4,5})(?:v\d+)?')
 PAPER_ID = re.compile(r'^\d{4}\.\d{4,5}$')
-from topics import TOPICS as PAPER_TOPICS
+from topics import TOPICS as PAPER_TOPICS, PROXY_TOPIC, classify
 
 
 (SITE / "topics.json").write_text(json.dumps(list(PAPER_TOPICS), ensure_ascii=False) + "\n", encoding="utf-8")
@@ -33,7 +33,7 @@ github_archive = json.loads(github_index.read_text(encoding="utf-8"))
 repositories = {repo["id"]: repo for repo in github_archive["repositories"]}
 related_by_paper = {}
 github_by_day = {}
-EVENT_LABELS = {"new": "新仓库", "discovered": "首次收录", "release": "版本发布"}
+EVENT_LABELS = {"new": "新仓库", "discovered": "首次收录", "release": "版本发布", "commit": "重要代码更新"}
 for event in github_archive["events"]:
     repo = repositories[event["repository_id"]]
     if event["kind"] != "discovered":
@@ -121,6 +121,8 @@ def merge_paper(catalog, record):
     old["last_seen"] = max(old["last_seen"], record["last_seen"])
     old["digests"] = sorted(set(old["digests"] + record["digests"]), reverse=True)
     old["tags"] = list(dict.fromkeys(old["tags"] + record["tags"]))
+    if record.get("priority") == "P0":
+        old["priority"] = "P0"
     if record.get("abstract") and not old.get("abstract"):
         old["abstract"] = record["abstract"]
     if record.get("published") and not old.get("published"):
@@ -170,6 +172,8 @@ for file in sorted(CONTENT.glob("*.json")):
         record = paper_record(pid, paper.get("title") or pid, date, topic_tags,
                               "arxiv_metadata", paper.get("summary",""),
                               paper.get("published",""))
+        if paper.get("priority") == "P0":
+            record["priority"] = "P0"
         merge_paper(papers, record)
     for match in PAPER_LINK.finditer(md_text):
         label, pid = match.group(1).strip(), match.group(2)
@@ -189,10 +193,11 @@ if metadata_path.exists():
 
 for pid, paper in papers.items():
     title = paper["title"]
-    heading_topics = [label for label, match in PAPER_TOPICS.items() if re.search(match, title, re.I)]
-    abstract_topics = [label for label, match in PAPER_TOPICS.items()
-                       if re.search(match, paper["abstract"], re.I)]
-    paper["tags"] = list(dict.fromkeys(heading_topics + abstract_topics)) or ["待分类"]
+    paper["tags"] = classify(title + " " + paper["abstract"]) or ["待分类"]
+    if paper.get("priority") == "P0" and PROXY_TOPIC not in paper["tags"]:
+        paper["tags"].append(PROXY_TOPIC)
+    if PROXY_TOPIC in paper["tags"]:
+        paper["priority"] = "P0"
     description = paper["abstract"] or "历史日报中收录的论文；详细资料请访问 arXiv 原文核实。"
     dates = "".join(f'<a href="../issues/{safe(d)}.html">{safe(d)}</a> ' for d in paper["digests"])
     # Details only display verified metadata or explicitly labelled historical index data.
@@ -211,7 +216,7 @@ for pid, paper in papers.items():
         related_html += f"<h2>相关解读</h2><ul>{article_links(linked_articles)}</ul>"
     main = (f'<main class="article-shell paper-detail" data-paper-id="{safe(pid)}">'
             f'<a class="article-back" href="../#papers?date={safe(paper["first_seen"])}">← 返回收录日</a>'
-            f'<div class="article-header"><div class="article-kicker">ARXIV · {safe(pid)}</div>'
+            f'<div class="article-header"><div class="article-kicker">ARXIV · {safe(pid)}{(" · P0" if paper.get("priority") == "P0" else "")}</div>'
             f'<h1>{safe(title)}</h1><p class="article-intro">首次收录：{safe(paper["first_seen"])}'
             f'{(" · arXiv 提交：" + safe(paper["published"][:10]) + " UTC") if paper["published"] else ""}'
             f' · 代码状态：未核实</p><div class="tag-list">{tags_html(paper["tags"])}</div></div>'
@@ -239,3 +244,4 @@ for file in sorted((CONTENT / "checks").glob("*.json"), reverse=True):
 (SITE / "papers.json").write_text(json.dumps(ordered_papers, ensure_ascii=False, indent=2), encoding="utf-8")
 (SITE / "index.json").write_text(json.dumps(sorted(issues,key=lambda d:d["date"],reverse=True),ensure_ascii=False,indent=2),encoding="utf-8")
 print(f"Built {len(issues)} digests and {len(ordered_papers)} unique arXiv paper records")
+
