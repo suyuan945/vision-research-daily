@@ -1,7 +1,22 @@
 """Shared research taxonomy for collection, article matching and paper browsing."""
 import re
 
+PROXY_TOPIC = "几何引导多视角视频"
+# Specific video-related signals, not generic proxy/network/noise terminology.
+PROXY_PATTERN = (
+    r"\b(?:multi[- ]?view|cross[- ]view|synchroni[sz]ed) (?:video (?:generation|diffusion|synthesis|restoration|repair|editing)|video-to-video)"
+    r"|\b(?:geometry|geometric|3d|4d|depth|mesh|point[- ]cloud|gaussian|proxy)[- ](?:guided|conditioned|controlled) video"
+    r"|\b(?:3d|4d|geometry|geometric|dynamic) (?:geometry )?prox(?:y|ies)\b.{0,100}\b(?:video|diffusion)\b"
+    r"|\b(?:video|diffusion)\b.{0,100}\b(?:3d|4d|geometry|geometric|dynamic) (?:geometry )?prox(?:y|ies)\b"
+    r"|\b(?:shared|correlated|synchronized|world[- ]equivariant) (?:3d|4d) (?:gaussian )?noise\b"
+    r"|\b(?:3d|4d) (?:gaussian )?noise (?:field|sharing)\b"
+    r"|\b(?:mesh|point[- ]cloud|gaussian|depth) (?:conditioned|guided) video"
+    r"|\bworld[- ]equivariant diffusion\b|\bgeometry[- ]guided video reshooting\b"
+    r"|多视(?:角|图)视频(?:生成|修复|扩散|合成)|几何(?:引导|约束|条件)视频|共享\s*(?:3D|4D)\s*(?:Noise|噪声)"
+)
+
 TOPICS = {
+    PROXY_TOPIC: PROXY_PATTERN,
     "视频生成": r"video (?:generation|diffusion|synthesis)|text.to.video|image.to.video|视频生成|生成视频|文生视频|图生视频",
     "世界模型": r"world[- ]models?|world generation|世界模型|世界生成|interactive environments?",
     "可控生成": r"controll?able (?:generation|diffusion|video|image)|controlled (?:generation|video)|camera.(?:conditioned|controlled)|motion.control|video editing|image editing|controlnet|可控生成|可控视频|相机控制|相机可控|视频编辑|图像编辑",
@@ -30,6 +45,16 @@ TOPICS = {
 
 # Each family gets its own newest candidates; a high-volume field cannot crowd out the others.
 ARXIV_QUERIES = {
+    PROXY_TOPIC: (
+        'all:"multi-view video generation" OR all:"multiview video generation" '
+        'OR all:"multi-view video restoration" OR all:"multiview video restoration" OR all:"multi-view video repair" OR all:"multi-view video diffusion" '
+        'OR all:"synchronized video generation" OR all:"world-equivariant diffusion" '
+        'OR all:"geometry-guided video" OR all:"geometry-conditioned video" '
+        'OR all:"depth-conditioned video" OR all:"proxy-conditioned video" '
+        'OR all:"shared 4D noise" OR all:"4D noise field" '
+        'OR ((all:"3D proxy" OR all:"4D proxy" OR all:"geometry proxy" OR all:"mesh-conditioned" '
+        'OR all:"point cloud conditioned" OR all:"Gaussian conditioned") AND (all:video OR all:diffusion))'
+    ),
     "视频生成": 'all:"video generation" OR all:"video diffusion" OR all:"text-to-video" OR all:"image-to-video"',
     "世界模型": 'all:"world model" OR all:"world models" OR all:"world generation"',
     "可控与图像生成": 'all:"controllable generation" OR all:"controllable video" OR all:"video editing" OR all:"image editing" OR all:"text-to-image" OR all:"camera-controlled"',
@@ -50,3 +75,4 @@ ARXIV_QUERIES = {
 
 def classify(text):
     return [label for label, pattern in TOPICS.items() if re.search(pattern, text, re.I)]
+
