@@ -1,8 +1,22 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-21T09:58:46+08:00",
+  "checked_at": "2026-12-22T11:51:22+08:00",
   "failed_sources": [],
   "repositories": [
+    {
+      "id": "1505586901",
+      "name": "4DCVS/4dcvs.github.io",
+      "url": "https://github.com/4DCVS/4dcvs.github.io",
+      "description": "4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors",
+      "created_at": "2026-12-21T12:04:45Z",
+      "first_seen": "2026-12-22",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
     {
       "id": "1466589026",
       "name": "AAK121/one-step-text-to-image-dmd2",
@@ -514,12 +528,14 @@
       "description": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)",
       "created_at": "2026-12-18T01:03:04Z",
       "first_seen": "2026-12-19",
-      "license": "",
-      "license_name": "",
+      "license": "NOASSERTION",
+      "license_name": "Other",
       "topics": [
         "4D 重建"
       ],
-      "paper_ids": []
+      "paper_ids": [
+        "2612.30011"
+      ]
     },
     {
       "id": "1483485528",
@@ -1450,6 +1466,20 @@
       ]
     },
     {
+      "id": "1505267168",
+      "name": "hdy117/video_generation",
+      "url": "https://github.com/hdy117/video_generation",
+      "description": "video_generation by flow matching",
+      "created_at": "2026-12-21T07:05:08Z",
+      "first_seen": "2026-12-22",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1463273810",
       "name": "Hearmeman24/Blockflow-Studio",
       "url": "https://github.com/Hearmeman24/Blockflow-Studio",
@@ -1657,6 +1687,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1501545624",
+      "name": "isLinXu/Kinesis",
+      "url": "https://github.com/isLinXu/Kinesis",
+      "description": "Real-Time Full-Duplex World-Model Robot-Using Agent",
+      "created_at": "2026-12-18T04:30:20Z",
+      "first_seen": "2026-12-22",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
       ],
       "paper_ids": []
     },
@@ -2709,8 +2753,8 @@
       "description": "Let AI explore the consequences of different choices in a world model before acting in the real world.",
       "created_at": "2026-12-15T14:49:49Z",
       "first_seen": "2026-12-17",
-      "license": "",
-      "license_name": "",
+      "license": "NOASSERTION",
+      "license_name": "Other",
       "topics": [
         "世界模型"
       ],
@@ -2832,7 +2876,7 @@
       "id": "1502836844",
       "name": "rafaelmanzanillo18-coder/text-to-image-cli",
       "url": "https://github.com/rafaelmanzanillo18-coder/text-to-image-cli",
-      "description": "Command-line text-to-image generator using free Cloudflare Workers AI or the Gemini API.",
+      "description": "Command-line text-to-image generator using free Cloudflare Workers AI.",
       "created_at": "2026-12-19T04:09:52Z",
       "first_seen": "2026-12-20",
       "license": "",
@@ -3563,6 +3607,48 @@
       "description": "Project page for Consecutive Action Chunks Generation for Vision-Language-Action Models",
       "created_at": "2026-11-30T12:10:40Z",
       "first_seen": "2026-12-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1505325349",
+      "name": "tail-3lbs/3dgs-demos",
+      "url": "https://github.com/tail-3lbs/3dgs-demos",
+      "description": "Interactive 3D Gaussian Splatting demos",
+      "created_at": "2026-12-21T08:04:17Z",
+      "first_seen": "2026-12-22",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1498834726",
+      "name": "takzen/mini-jepa-world-model",
+      "url": "https://github.com/takzen/mini-jepa-world-model",
+      "description": "Minimal JEPA world model built from scratch in pure PyTorch",
+      "created_at": "2026-12-16T06:43:04Z",
+      "first_seen": "2026-12-22",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1500708988",
+      "name": "tanishig159/RoboMind-AI",
+      "url": "https://github.com/tanishig159/RoboMind-AI",
+      "description": "Vision-Language-Action Agent with Predictive World Models for Robotic Manipulation.",
+      "created_at": "2026-12-17T13:29:30Z",
+      "first_seen": "2026-12-22",
       "license": "",
       "license_name": "",
       "topics": [
@@ -4327,6 +4413,45 @@
   ],
   "events": [
     {
+      "id": "repo:1505586901",
+      "repository_id": "1505586901",
+      "kind": "new",
+      "date": "2026-12-21T12:04:45Z",
+      "first_seen": "2026-12-22",
+      "title": "4DCVS/4dcvs.github.io",
+      "url": "https://github.com/4DCVS/4dcvs.github.io"
+    },
+    {
+      "id": "release:487245587",
+      "repository_id": "1501395168",
+      "kind": "release",
+      "date": "2026-12-21T11:20:24Z",
+      "first_seen": "2026-12-22",
+      "title": "Flash4DGS Pretrained Checkpoints (ICLR 2027, v1.0)",
+      "version": "v1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/BinCVER/Flash4DGS/releases/tag/v1.0"
+    },
+    {
+      "id": "repo:1505325349",
+      "repository_id": "1505325349",
+      "kind": "new",
+      "date": "2026-12-21T08:04:17Z",
+      "first_seen": "2026-12-22",
+      "title": "tail-3lbs/3dgs-demos",
+      "url": "https://github.com/tail-3lbs/3dgs-demos"
+    },
+    {
+      "id": "repo:1505267168",
+      "repository_id": "1505267168",
+      "kind": "new",
+      "date": "2026-12-21T07:05:08Z",
+      "first_seen": "2026-12-22",
+      "title": "hdy117/video_generation",
+      "url": "https://github.com/hdy117/video_generation"
+    },
+    {
       "id": "repo:1504535894",
       "repository_id": "1504535894",
       "kind": "new",
@@ -4435,6 +4560,15 @@
       "url": "https://github.com/hruthika0514/AgileX-Piper-OpenVLA"
     },
     {
+      "id": "repo:1501545624",
+      "repository_id": "1501545624",
+      "kind": "new",
+      "date": "2026-12-18T04:30:20Z",
+      "first_seen": "2026-12-22",
+      "title": "isLinXu/Kinesis",
+      "url": "https://github.com/isLinXu/Kinesis"
+    },
+    {
       "id": "repo:1501542075",
       "repository_id": "1501542075",
       "kind": "new",
@@ -4471,6 +4605,15 @@
       "url": "https://github.com/Borix-FX-Download/.github"
     },
     {
+      "id": "repo:1500708988",
+      "repository_id": "1500708988",
+      "kind": "new",
+      "date": "2026-12-17T13:29:30Z",
+      "first_seen": "2026-12-22",
+      "title": "tanishig159/RoboMind-AI",
+      "url": "https://github.com/tanishig159/RoboMind-AI"
+    },
+    {
       "id": "repo:1500476007",
       "repository_id": "1500476007",
       "kind": "new",
@@ -4496,6 +4639,15 @@
       "first_seen": "2026-12-18",
       "title": "haoran-jia/Awesome-Interactive-Streaming-Video-Generation",
       "url": "https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation"
+    },
+    {
+      "id": "repo:1498834726",
+      "repository_id": "1498834726",
+      "kind": "new",
+      "date": "2026-12-16T06:43:04Z",
+      "first_seen": "2026-12-22",
+      "title": "takzen/mini-jepa-world-model",
+      "url": "https://github.com/takzen/mini-jepa-world-model"
     },
     {
       "id": "repo:1498464044",
