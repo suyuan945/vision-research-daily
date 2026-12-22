@@ -35,6 +35,19 @@
       "facebookresearch/map-anything": "多视角重建",
       "ByteDance-Seed/Depth-Anything-3": "几何基础模型",
       "Tencent-Hunyuan/HunyuanWorld-1.0": "世界模型"
+    },
+    "p0_topics": {
+      "几何引导多视角视频": [
+        "\"multi-view video generation\"",
+        "\"multiview video generation\"",
+        "\"multi-view video restoration\"",
+        "\"geometry-guided video\"",
+        "\"proxy-conditioned video\"",
+        "\"4D proxy\" video",
+        "\"shared 4D noise\"",
+        "\"world-equivariant diffusion\"",
+        "\"synchronized video generation\""
+      ]
     }
   },
   "wechat": {
