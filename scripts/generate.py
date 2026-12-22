@@ -13,9 +13,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 if __package__:
-    from .topics import ARXIV_QUERIES, classify
+    from .topics import ARXIV_QUERIES, PROXY_TOPIC, classify
 else:
-    from topics import ARXIV_QUERIES, classify
+    from topics import ARXIV_QUERIES, PROXY_TOPIC, classify
 
 CONTENT = Path(__file__).resolve().parents[1] / "content"
 SHANGHAI = timezone(timedelta(hours=8))
@@ -74,14 +74,16 @@ def collect_papers(now):
             if not cutoff <= date <= now:
                 continue
             title = " ".join(entry.findtext("a:title", "", ATOM).split())
-            summary = " ".join(entry.findtext("a:summary", "", ATOM).split())[:1200]
+            summary = " ".join(entry.findtext("a:summary", "", ATOM).split())
             topics = classify(title + " " + summary)
             if not topics:
                 continue
             papers[url] = {
-                "id": url.rsplit("/", 1)[-1], "title": title, "summary": summary,
+                "id": url.rsplit("/", 1)[-1], "title": title, "summary": summary[:1200],
                 "url": url, "published": published, "topics": topics,
             }
+            if PROXY_TOPIC in topics:
+                papers[url]["priority"] = "P0"
             count += 1
         print(f"arXiv {family}: {count} recent matching records")
     return papers
@@ -119,6 +121,10 @@ def parse_digest(response, papers):
     links = list(dict.fromkeys(ARXIV_LINK.findall(digest["markdown"])))
     if not 1 <= len(links) <= 6 or any(url not in papers for url in links):
         raise ValueError("Digest contains missing, excessive, or unknown arXiv links")
+    if any(p.get("priority") == "P0" for p in papers.values()) and not any(
+        papers[url].get("priority") == "P0" for url in links
+    ):
+        raise ValueError("Digest omitted all P0 proxy-video candidates")
     if len(digest["markdown"]) < 350:
         raise ValueError("Digest is shorter than 350 characters")
     return {field: digest[field] for field in JSON_EXAMPLE} | {
@@ -130,7 +136,7 @@ def generate_digest(key, papers):
     prompt = (
         "从给定 arXiv 记录筛选视觉研究重点论文，覆盖视频生成、世界模型、可控生成、图像生成、三维几何、高斯渲染、动态重建、4D 重建、4D 生成、几何基础模型、多模态与具身视觉。"
         "优先选有明确证据的同步稀疏多视角动态重建，以及具备相机条件或跨视角一致性证据、能用于补视角监督或几何优化的生成工作。"
-        "遇到高相关候选时优先保留至少一篇，同时覆盖其他方向。4D 重建要写明单目或多机位、相机标定和同步条件，来源未说明时标注未核实。"
+        "P0 指基于3D/4D Proxy的多视角视频生成、几何引导视频扩散、多视角视频修复、共享4D Noise。输入中存在P0时必须至少收录一篇，优先高相关P0，再覆盖其他方向；区分联合多视角生成、共享代理/噪声的同步生成及独立单视角生成，注明真实多机位输入、几何/时序/跨视角一致性、4C4D与FixAnything潜在价值，未提供证据时不要推断为已支持。遇到高相关候选时优先保留至少一篇，同时覆盖其他方向。4D 重建要写明单目或多机位、相机标定和同步条件，来源未说明时标注未核实。"
         "4D 生成要求输出随时间变化的三维表示、资产或具有跨视角一致性的动态内容。"
         "优先最近24小时，必要时扩展至7天。优先选3至6篇，相关论文不足时按实际数量写。"
         "优先覆盖不同方向，同一方向通常最多2篇；同一论文有多个标签时按主要贡献计入一个方向。候选不足时可放宽，严禁为凑方向编造论文。逐篇概括研究问题、方法、证据支持的差异、适用场景、限制和复现状态。不要把所有论文强行关联到4DGS。"
@@ -141,7 +147,7 @@ def generate_digest(key, papers):
         "严格按以下 JSON 结构输出，示例中的内容不能出现在日报中：\n"
         + json.dumps(JSON_EXAMPLE, ensure_ascii=False)
     )
-    sources = json.dumps(list(papers.values()), ensure_ascii=False)
+    sources = json.dumps(sorted(papers.values(), key=lambda p: p.get("priority") != "P0"), ensure_ascii=False)
     for attempt, max_tokens in enumerate((8192, 12288), start=1):
         limit = "控制正文在 1000 至 2200 字。" if attempt == 1 else "重新生成更简洁的完整正文，每篇最多两段，全文不超过 1300 字。"
         payload = {
@@ -215,3 +221,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
