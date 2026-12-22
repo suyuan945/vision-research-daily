@@ -18,6 +18,17 @@ def response(content, reason="stop"):
 
 
 class GenerateDigestTests(unittest.TestCase):
+    def test_digest_cannot_omit_all_p0_candidates(self):
+        p0_url = "https://arxiv.org/abs/2611.12346"
+        p0 = {"id": "2611.12346", "title": "Proxy video", "url": p0_url, "priority": "P0"}
+        papers = {PAPER_URL: PAPER, p0_url: p0}
+        digest = {"title": "Test", "summary": "Test", "tags": [], "highlights": [],
+                  "markdown": PAPER_URL + "正文" * 200}
+        with self.assertRaisesRegex(ValueError, "omitted all P0"):
+            generate.parse_digest(json.loads(response(json.dumps(digest))), papers)
+        digest["markdown"] += p0_url
+        self.assertEqual(generate.parse_digest(json.loads(response(json.dumps(digest))), papers)["papers"], [PAPER, p0])
+
     def test_daily_status_distinguishes_no_new_from_failure(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
@@ -86,3 +97,4 @@ class GenerateDigestTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "No valid DeepSeek digest"):
                 generate.generate_digest("test-key", {PAPER_URL: PAPER})
         self.assertEqual(send.call_count, 2)
+
