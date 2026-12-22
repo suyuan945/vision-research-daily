@@ -8,7 +8,7 @@ const tagsHTML = (tags = []) => '<div class="tag-list">'
 
 const statuses = { unread: "待读", reading: "精读中", reproduce: "待复现", done: "已完成" };
 const routes = ["today", "papers", "opensource", "articles", "favorites", "archive"];
-const eventLabels = { new: "新仓库", release: "版本发布", discovered: "首次收录" };
+const eventLabels = { new: "新仓库", release: "版本发布", commit: "重要代码更新", discovered: "首次收录" };
 let digests = [];
 let papers = [];
 let byId = new Map();
@@ -35,7 +35,7 @@ function paperCard(paper, saved) {
   ).join("");
 
   return '<article class="paper-card">'
-    + '<div class="paper-top"><span class="paper-id">arXiv ' + escapeHTML(paper.id) + published + '</span>'
+    + '<div class="paper-top"><span class="paper-id">arXiv ' + escapeHTML(paper.id) + published + (paper.priority === 'P0' ? ' · P0' : '') + '</span>'
     + '<button type="button" class="bookmark-btn" data-save="' + escapeHTML(paper.id) + '" aria-label="收藏" aria-pressed="' + state.starred + '">'
     + (state.starred ? "★" : "☆") + '</button></div>'
     + '<h3><a href="' + detail + '">' + escapeHTML(paper.title) + '</a></h3>'
@@ -165,7 +165,7 @@ function archivePaperRow(paper, saved, showReceived) {
   const detail = "papers/" + encodeURIComponent(paper.id) + ".html";
   const published = paper.published ? "arXiv 提交 " + escapeHTML(paper.published.slice(0, 10)) + " UTC" : "提交日期待核实";
   return '<article class="archive-paper">'
-    + '<div class="archive-paper-meta"><span>' + published + '</span>'
+    + '<div class="archive-paper-meta"><span>' + published + (paper.priority === 'P0' ? ' · P0' : '') + '</span>'
     + (showReceived ? '<span>首次收录 ' + escapeHTML(paper.first_seen) + '</span>' : '') + '</div>'
     + '<h3><a href="' + detail + '">' + escapeHTML(paper.title) + '</a></h3>'
     + (paper.abstract ? '<p class="paper-blurb">' + escapeHTML(paper.abstract) + '</p>' : '')
@@ -298,11 +298,11 @@ function gitEventCard(event) {
   const sources = repo.paper_ids.filter(id => byId.has(id)).slice(0, 4).map(id =>
     '<a href="papers/' + encodeURIComponent(id) + '.html">相关论文 ' + escapeHTML(id) + ' ↗</a>'
   );
-  if (event.kind === "release") sources.unshift('<a href="' + escapeHTML(repo.url) + '">项目仓库 ↗</a>');
+  if (event.kind === "release" || event.kind === "commit") sources.unshift('<a href="' + escapeHTML(repo.url) + '">项目仓库 ↗</a>');
   const assets = event.weights?.length
     ? '<p class="feed-meta">疑似权重附件 · ' + escapeHTML(event.weights.join("、")) + '</p>' : "";
   return '<article class="feed-entry">'
-    + '<p class="feed-meta"><strong>' + eventLabels[event.kind] + '</strong> · ' + chinaDate(event.date)
+    + '<p class="feed-meta"><strong>' + eventLabels[event.kind] + '</strong> · ' + (repo.priority === "P0" ? "P0 · " : "") + chinaDate(event.date)
     + (event.prerelease ? " · 预发行" : "") + '</p>'
     + '<h3><a href="' + escapeHTML(event.url) + '">' + escapeHTML(repo.name)
     + (event.version ? ' <span class="version">' + escapeHTML(event.version) + '</span>' : '') + ' ↗</a></h3>'
@@ -582,3 +582,4 @@ const compactCalendar = window.matchMedia("(max-width: 740px)");
 const adaptCalendar = () => { $("#calendar-disclosure").open = !compactCalendar.matches; };
 compactCalendar.addEventListener("change", adaptCalendar);
 adaptCalendar();
+
