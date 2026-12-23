@@ -10,6 +10,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 if __package__:
@@ -30,19 +31,52 @@ JSON_EXAMPLE = {
 }
 
 
+# The query API is shared infrastructure. Avoid rapid retries on 429s.
+ARXIV_RETRY_DELAYS = (30, 60, 120, 240)
+ARXIV_MAX_RETRY_WAIT = 300
+ARXIV_QUERY_INTERVAL = 5.0
+
+
+def retry_after_seconds(value):
+    """Parse Retry-After delta-seconds or an HTTP-date; ignore invalid values."""
+    if not value:
+        return 0
+    try:
+        return max(0, int(value))
+    except ValueError:
+        try:
+            target = parsedate_to_datetime(value)
+            if target.tzinfo is None:
+                target = target.replace(tzinfo=timezone.utc)
+            return max(0, (target - datetime.now(timezone.utc)).total_seconds())
+        except (TypeError, ValueError, OverflowError):
+            return 0
+
+
 def request_data(request, timeout):
-    for attempt in range(1, 4):
+    is_arxiv = request.host == "export.arxiv.org"
+    delays = ARXIV_RETRY_DELAYS if is_arxiv else (2, 4)
+    for attempt in range(len(delays) + 1):
+        retry_after = 0
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 return response.read()
         except urllib.error.HTTPError as error:
-            if error.code not in (429, 500, 502, 503, 504) or attempt == 3:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == len(delays):
                 raise
-        except (urllib.error.URLError, TimeoutError):
-            if attempt == 3:
+            reason = f"HTTP {error.code}"
+            if is_arxiv and error.headers:
+                retry_after = retry_after_seconds(error.headers.get("Retry-After"))
+            if is_arxiv and retry_after > ARXIV_MAX_RETRY_WAIT:
+                print(f"{request.host}: {reason}; server requests {retry_after:.0f}s, deferring to a later run", flush=True)
                 raise
-        print(f"Temporary network error for {request.host}; retry {attempt}/2")
-        time.sleep(attempt * 2)
+        except (urllib.error.URLError, TimeoutError) as error:
+            if attempt == len(delays):
+                raise
+            reason = type(error).__name__
+        wait = max(delays[attempt], retry_after)
+        print(f"{request.host}: {reason}; retry {attempt + 1}/{len(delays)} in {wait:.0f}s", flush=True)
+        time.sleep(wait)
 
 
 def collect_papers(now):
@@ -50,7 +84,7 @@ def collect_papers(now):
     papers = {}
     for index, (family, query) in enumerate(ARXIV_QUERIES.items()):
         if index:
-            time.sleep(3.1)
+            time.sleep(ARXIV_QUERY_INTERVAL)
         params = urllib.parse.urlencode({
             "search_query": "(cat:cs.CV OR cat:cs.AI OR cat:cs.RO OR cat:cs.LG) AND (" + query + ")",
             "start": 0, "max_results": 40,
@@ -173,6 +207,18 @@ def write_json(path, data):
     temp_path = path.with_suffix(".tmp")
     temp_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp_path.replace(path)
+
+
+def retry_due(now):
+    """Retry only missing/failed issues; a valid no-new check needs no retry."""
+    day = now.date().isoformat()
+    if (CONTENT / f"{day}.json").exists():
+        return False
+    try:
+        check = json.loads((CONTENT / "checks" / f"{day}.json").read_text(encoding="utf-8"))
+        return not isinstance(check, dict) or check.get("date") != day or check.get("status") != "no_new"
+    except (OSError, ValueError):
+        return True
 
 
 def generate_issue(now):
