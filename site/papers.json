@@ -1,5 +1,119 @@
 [
   {
+    "id": "2612.36604",
+    "title": "Neuro4D: Neuromorphic Event-Guided Feed-Forward Dense 4D Reconstruction from RGB Videos",
+    "url": "https://arxiv.org/abs/2612.36604",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "digests": [
+      "2026-12-23"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建"
+    ],
+    "abstract": "Reconstructing dynamic 3D scenes over time (4D reconstruction) from a single moving camera is important for robotics and AR/VR. However, existing RGB-only feed-forward methods are vulnerable to motion blur and temporal aliasing under rapid camera or object motion. Event cameras asynchronously capture per-pixel brightness changes at microsecond resolution, providing complementary temporal information between RGB frames. We introduce Neuro4D, the first single-stage feed-forward 4D reconstruction pipeline that fuses events and RGB images. Neuro4D pairs event voxels at fine-grained reconstruction time steps with the most recently captured RGB frame and fuses their features through a learned RGB-staleness conditioning. Using five benchmark datasets, we evaluate Neuro4D under three challenging conditions for RGB-based 4D reconstruction: fast object motion, low illumination, and temporal aliasing. Neuro4D improves threshold accuracy over the state-of-the-art by 10.11% on fastmotion sequences, 23.27% under temporal aliasing with eightfold RGB subsampling, and 1.53-4.66% across low-light sequences.",
+    "published": "2026-12-22T09:14:53Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.36479",
+    "title": "VoxelMem: video generation with 4D voxel control and memory",
+    "url": "https://arxiv.org/abs/2612.36479",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "digests": [
+      "2026-12-23"
+    ],
+    "tags": [
+      "视频生成"
+    ],
+    "abstract": "Long video generation remains limited by weak controllability, spatial drift, and memory loss when objects leave and re-enter the view. We propose \\emph{VoxelMem}, a framework that uses 4D voxels as both controllable primitives and memory carriers. Each voxel stores time-dependent geometry, visibility, segmentation identity, and local appearance, enabling multi-granularity control from object-level layout to part-level motion. To maintain long-term consistency, VoxelMem combines local appearance propagated with voxel motion and global history frames retrieved by future voxel coverage, providing both fine-grained spatial correspondence and holistic scene references. We further extend VoxelMem to streaming generation by distilling the bidirectional model into a causal generator. Finally, we construct 4D video--voxel training data from synthetic rendered scenes and real-world videos to support multi-granularity control and memory learning.",
+    "published": "2026-12-22T07:48:44Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.35856",
+    "title": "PointEdit: Precise and Intuitive Image Editing with Sparse Control Points",
+    "url": "https://arxiv.org/abs/2612.35856",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "digests": [
+      "2026-12-23"
+    ],
+    "tags": [
+      "可控生成"
+    ],
+    "abstract": "Modern generative image editors typically edit an input image based on a text instruction, sometimes with additional controls such as masks. However, precise object manipulation remains challenging as such inputs lack sufficient spatial information on how the edit should be performed. Sparse points offer an intuitive way for users to specify an edit yet carry precise spatial information, making them a natural interface for general-purpose editing. Nevertheless, due to the lack of training data with explicit point correspondences, existing drag-based editing methods learn from point tracks in videos or from renderings of moving object parts and thus cannot handle common edits such as object insertion. In this paper, we present PointEdit, an image editing model controlled by sparse points, where each point is a token placed at its own coordinates by the rotary position embedding of a diffusion transformer. To address the data gap, we train PointEdit on synthetic renderings, where exact correspondences are known for surface points visible in both views. Leveraging a pretrained editor's strong generative prior, we show that synthetic data alone suffice to learn precise point-based edit",
+    "published": "2026-12-21T21:08:17Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.35454",
+    "title": "Martel: A Persistent 3D World Generator",
+    "url": "https://arxiv.org/abs/2612.35454",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "digests": [
+      "2026-12-23"
+    ],
+    "tags": [
+      "世界模型",
+      "三维几何"
+    ],
+    "abstract": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limitation by bringing both 3D assets and RGB-D captures into a common volumetric representation, granting us access to a larger training set than with explicit 3D assets alone. Martel generates worlds hierarchically by first laying out their large-scale structure and then filling in fine-scale detail. From a single image, we demonstrate the generation of scenes spanning 80 m blocks, represented as 3D Gaussians or meshes with physically based rendering (PBR) materials. We also demonstrate layout block tiling allowing us to extend our generations indefinitely. We further demonstrate how these worlds ",
+    "published": "2026-12-21T18:45:22Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.35197",
+    "title": "View4D: Synchronized Multi-View Video Generation in the Open World",
+    "url": "https://arxiv.org/abs/2612.35197",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "digests": [
+      "2026-12-23"
+    ],
+    "tags": [
+      "视频生成",
+      "三维几何",
+      "世界模型"
+    ],
+    "abstract": "We present View4D, a generative method that synthesizes synchronized multi-view videos with moving cameras from a single input video. Video generation models have recently evolved toward the new paradigm of world models, yet they typically generate scenes along a single camera trajectory. While recent methods explore multi-view video generation in the open world, they remain limited to static cameras. To achieve multi-view videos with camera movement, we propose a multi-view attention module that incorporates camera poses as relative positional encodings to ensure cross-view consistency. We further design an optional geometry-injection module to seamlessly leverage the 3D structures extracted from the input video. Finally, a hybrid training strategy is introduced to effectively integrate synthetic multi-view videos with real-world images and videos. Extensive experiments demonstrate that View4D significantly outperforms existing state-of-the-art methods, achieving superior geometric consistency and visual fidelity on complex in-the-wild videos. Overall, our work marks a crucial step in advancing generative world models -- transitioning from single-camera trajectories to synchronize",
+    "published": "2026-12-21T16:52:58Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
+    "id": "2612.34562",
+    "title": "PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport",
+    "url": "https://arxiv.org/abs/2612.34562",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "digests": [
+      "2026-12-23"
+    ],
+    "tags": [
+      "视频生成",
+      "动态重建",
+      "4D 重建"
+    ],
+    "abstract": "Video generation and 4D Gaussian reconstruction provide complementary capabilities for modeling dynamic worlds: the former offers strong temporal priors but lacks explicit geometry and cross-view consistency, while the latter recovers a structured, renderable scene but struggles to infer continuous motion at unobserved times from sparse observations. We present PixWorld4D, a unified framework that combines video generation and 4D reconstruction. Given sparse observations from a monocular video, a shared video backbone jointly predicts RGB frames and optical flow, while a Gaussian head predicts depth and per-pixel 3D Gaussians. To establish consistent correspondences between generated pixels and a time-varying 3D scene representation, we propose Gaussian transport, which combines pixel correspondences from the generated flow with reconstructed depth to propagate Gaussians from observed times to target times. This transport converts generated pixel motion into explicit scene dynamics. The generated RGB frames and optical flow thus provide continuous dynamic observations for the Gaussian scene, while renderings of the transported Gaussians constrain video denoising with geometric stru",
+    "published": "2026-12-21T11:25:53Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未核实"
+  },
+  {
     "id": "2612.32054",
     "title": "SwiftCam: Retaking Dynamic Videos from One Moving View to Another",
     "url": "https://arxiv.org/abs/2612.32054",
