@@ -13,6 +13,7 @@ on:
       - '.github/workflows/daily.yml'
   schedule:
     - cron: '10 23 * * *' # 07:10 Asia/Shanghai; may be delayed
+    - cron: '30 5 * * *' # 13:30 Asia/Shanghai; retry missing/failed paper issue only
 permissions:
   contents: write
   pages: write
@@ -24,6 +25,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
+      should_publish: ${{ steps.retry_gate.outputs.run }}
+      pages_artifact: ${{ steps.retry_gate.outputs.artifact_name }}
       generation: ${{ steps.generate.outcome }}
       github_collection: ${{ steps.collect_github.outcome }}
       wechat_collection: ${{ steps.collect_wechat.outcome }}
@@ -35,8 +38,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Check whether the afternoon recovery is needed
+        id: retry_gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [[ "$EVENT_NAME" == "schedule" && "$EVENT_SCHEDULE" == "30 5 * * *" ]]; then
+            due=$(python -c 'from scripts.generate import retry_due, datetime, SHANGHAI; print("true" if retry_due(datetime.now(SHANGHAI)) else "false")')
+            if [[ "$due" == "true" ]]; then
+              echo "Recovery needed for today's paper issue."
+            else
+              echo "Today's paper issue already checked successfully; skipping recovery."
+              echo "run=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+          echo "artifact_name=github-pages-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - run: pip install -r requirements.txt
+        if: steps.retry_gate.outputs.run == 'true'
       - name: Generate daily issue
+        if: steps.retry_gate.outputs.run == 'true'
         id: generate
         continue-on-error: true
         env:
@@ -44,28 +67,36 @@ jobs:
           DEEPSEEK_MODEL: deepseek-flash
         run: python scripts/generate.py
       - name: Collect GitHub research updates
+        if: steps.retry_gate.outputs.run == 'true'
         id: collect_github
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/collect_github.py --days 7
       - name: Collect public WeChat articles
+        if: steps.retry_gate.outputs.run == 'true'
         id: collect_wechat
         continue-on-error: true
         run: python scripts/collect_wechat.py
       - run: python scripts/build.py
+        if: steps.retry_gate.outputs.run == 'true'
       - name: Commit generated archive
+        if: steps.retry_gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/ site/index.json site/papers.json site/paper-checks.json site/topics.json site/articles.json site/github.json site/issues/ site/papers/
           if ! git diff --cached --quiet; then git commit -m "Update daily research archive" && git push; fi
       - uses: actions/configure-pages@v5
+        if: steps.retry_gate.outputs.run == 'true'
       - uses: actions/upload-pages-artifact@v4
+        if: steps.retry_gate.outputs.run == 'true'
         with:
           path: site
+          name: ${{ steps.retry_gate.outputs.artifact_name }}
   deploy:
     needs: build
+    if: needs.build.outputs.should_publish == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -73,6 +104,8 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.pages_artifact }}
       - name: Report source failures
         if: ${{ always() && (needs.build.outputs.generation == 'failure' || needs.build.outputs.github_collection == 'failure' || needs.build.outputs.wechat_collection == 'failure') }}
         run: |
