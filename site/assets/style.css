@@ -298,3 +298,9 @@ button { cursor: pointer; }
 
 #calendar-disclosure > summary { display: none; cursor: pointer; color: var(--accent-dark); font-size: .8rem; padding: 10px 0 0; }
 @media (max-width: 740px) { #calendar-disclosure > summary { display: list-item; margin-left: 16px; } }
+
+
+/* Full Chinese technical summary and evidence-based resource links. */
+.paper-blurb.paper-summary-zh { display: block; overflow: visible; line-height: 1.6; }
+.paper-resources { grid-column: 1 / -1; margin: 4px 0; color: var(--muted); font-size: .75rem; }
+.paper-resources .paper-links { margin-bottom: 3px; }

@@ -25,11 +25,31 @@ let paperGroupLimit = 8;
 const issueByDate = new Map();
 const checkByDate = new Map();
 
+function paperResources(paper) {
+  const fields = [["project_url", "主页"], ["github_url", "GitHub"], ["huggingface_url", "Hugging Face"], ["demo_url", "Demo"]];
+  const links = fields.map(([key, label]) => {
+    try {
+      const url = new URL(paper[key]);
+      if (url.protocol !== "https:" || url.username || url.password) return "";
+      return '<a href="' + escapeHTML(url.href) + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗</a>';
+    } catch { return ""; }
+  }).join("");
+  const statuses = [paper.code_status, paper.weights_status, paper.demo_status, paper.project_status].filter(Boolean);
+  return '<div class="paper-resources"><div class="paper-links">' + links + '</div>'
+    + '<small>' + escapeHTML(statuses.join(" · ") || "资源待核实")
+    + (paper.resource_checked_at ? " · " + escapeHTML(paper.resource_checked_at.slice(0, 10)) : "") + '</small></div>';
+}
+
+function paperSummary(paper) {
+  return paper.summary_zh
+    ? '<p class="paper-blurb paper-summary-zh"><strong>中文总结：</strong>' + escapeHTML(paper.summary_zh) + '</p>'
+    : '<p class="paper-blurb">中文总结待补 · ' + escapeHTML(paper.abstract || "历史收录，摘要待补") + '</p>';
+}
+
 function paperCard(paper, saved) {
   const state = saved[paper.id] || { starred: false, status: "unread" };
   const detail = "papers/" + encodeURIComponent(paper.id) + ".html";
   const published = paper.published ? " · 发表于 " + escapeHTML(paper.published.slice(0, 10)) : "";
-  const summary = paper.abstract || "历史收录 · 摘要待补";
   const options = Object.entries(statuses).map(([value, label]) =>
     '<option value="' + value + '"' + (value === state.status ? ' selected' : '') + '>' + label + '</option>'
   ).join("");
@@ -39,7 +59,7 @@ function paperCard(paper, saved) {
     + '<button type="button" class="bookmark-btn" data-save="' + escapeHTML(paper.id) + '" aria-label="收藏" aria-pressed="' + state.starred + '">'
     + (state.starred ? "★" : "☆") + '</button></div>'
     + '<h3><a href="' + detail + '">' + escapeHTML(paper.title) + '</a></h3>'
-    + '<p class="paper-blurb">' + escapeHTML(summary) + '</p>'
+    + paperSummary(paper) + paperResources(paper)
     + tagsHTML(paper.tags)
     + '<div class="paper-foot"><span>收录 ' + escapeHTML(paper.first_seen) + '</span><div class="paper-links">'
     + '<button type="button" data-ai="' + escapeHTML(paper.id) + '">复制 AI 解读问题</button></div></div>'
@@ -96,7 +116,7 @@ function renderToday() {
 }
 
 function matchesPaper(paper, query) {
-  return [paper.id, paper.title, paper.abstract, ...(paper.tags || []), ...(paper.aliases || [])]
+  return [paper.id, paper.title, paper.abstract, paper.summary_zh, ...(paper.tags || []), ...(paper.aliases || [])]
     .join(" ").toLowerCase().includes(query);
 }
 
@@ -168,7 +188,7 @@ function archivePaperRow(paper, saved, showReceived) {
     + '<div class="archive-paper-meta"><span>' + published + '</span>'
     + (showReceived ? '<span>首次收录 ' + escapeHTML(paper.first_seen) + '</span>' : '') + '</div>'
     + '<h3><a href="' + detail + '">' + escapeHTML(paper.title) + '</a></h3>'
-    + (paper.abstract ? '<p class="paper-blurb">' + escapeHTML(paper.abstract) + '</p>' : '')
+    + paperSummary(paper) + paperResources(paper)
     + '<div class="archive-paper-foot">' + tagsHTML(paper.tags.slice(0, 3))
     + '<div class="paper-links"><a href="https://arxiv.org/abs/' + encodeURIComponent(paper.id) + '">arXiv ↗</a>'
     + '<button type="button" data-ai="' + escapeHTML(paper.id) + '">复制 AI 解读问题</button></div></div>'
@@ -582,3 +602,4 @@ const compactCalendar = window.matchMedia("(max-width: 740px)");
 const adaptCalendar = () => { $("#calendar-disclosure").open = !compactCalendar.matches; };
 compactCalendar.addEventListener("change", adaptCalendar);
 adaptCalendar();
+
