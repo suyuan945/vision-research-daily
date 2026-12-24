@@ -1,0 +1,226 @@
+{
+  "2612.37715": {
+    "project_url": "https://galfiebelman.github.io/camsistency/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.37715",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.37715",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:30:57+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.38632": {
+    "project_url": "https://facebookresearch.github.io/memor/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/facebookresearch/memor",
+    "huggingface_url": "https://huggingface.co/facebook/memor",
+    "code_status": "代码可见 · 许可证待核实",
+    "weights_status": "权重受限或需申请",
+    "resource_source": "https://arxiv.org/abs/2612.38632",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.38632",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://facebookresearch.github.io/memor/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://facebookresearch.github.io/memor/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/facebookresearch/memor",
+        "status": "代码可见 · 许可证待核实"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://huggingface.co/facebook/memor",
+        "status": "权重受限或需申请"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:30:59+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.38768": {
+    "project_url": "https://vcai.mpi-inf.mpg.de/projects/SNAP4D/",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.38768",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.38768",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:31:00+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.38685": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.38685",
+    "evidence": [],
+    "resource_checked_at": "2026-12-24T07:31:01+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.38305": {
+    "project_url": "https://4dcvs.github.io/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.38305",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.38305",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:31:02+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.37847": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.37847",
+    "evidence": [],
+    "resource_checked_at": "2026-12-24T07:31:03+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.35197": {
+    "project_url": "https://zju3dv.github.io/view4d",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.35197",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.35197",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:31:04+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.36479": {
+    "project_url": "https://bestzzhang.github.io/VAM/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/nerfies/nerfies.github.io",
+    "code_status": "仓库存在 · 代码未确认",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.36479",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.36479",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://bestzzhang.github.io/VAM/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/nerfies/nerfies.github.io",
+        "status": "仓库存在 · 代码未确认"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:31:06+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.34562": {
+    "project_url": "https://jamchaos.github.io/PixWorld4D/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/JamChaos/PixWorld4D",
+    "code_status": "仓库存在 · 代码未确认",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.34562",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.34562",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://jamchaos.github.io/PixWorld4D/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/JamChaos/PixWorld4D",
+        "status": "仓库存在 · 代码未确认"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:31:08+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.36604": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.36604",
+    "evidence": [],
+    "resource_checked_at": "2026-12-24T07:31:09+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.35454": {
+    "project_url": "https://worldlabs.ai/blog/martel",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.35454",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.35454",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:31:10+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.35856": {
+    "project_url": "https://wyhlovecpp.github.io/PointEdit-Project-Page/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.35856",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.35856",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-24T07:31:11+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  }
+}
