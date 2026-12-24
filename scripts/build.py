@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import mistune
 
+from enrich import safe_url, read_cache, valid_summary
 from collect_wechat import article_index, canonical_url
 from collect_github import ASIA_SHANGHAI
 
@@ -187,7 +188,31 @@ if metadata_path.exists():
         paper.update(title=original["title"], abstract=original["abstract"],
                      published=original["published"], source="arxiv_metadata")
 
+enrichment = read_cache(CONTENT / "paper-metadata" / "enrichment.json")
+RESOURCE_FIELDS = {"project_url": "项目主页", "github_url": "GitHub", "huggingface_url": "Hugging Face", "demo_url": "在线 Demo"}
+STATUS_FIELDS = ("code_status", "weights_status", "demo_status", "project_status", "resource_status", "resource_checked_at", "summary_source")
+
+def paper_resources(paper):
+    links = "".join(f'<a class="outline-btn" href="{safe(paper[key])}" target="_blank" rel="noopener noreferrer">{label} ↗</a>'
+                    for key, label in RESOURCE_FIELDS.items() if safe_url(paper.get(key)))
+    status = " · ".join(safe(paper[key]) for key in STATUS_FIELDS[:-2] if paper.get(key))
+    date = safe(paper.get("resource_checked_at", "")[:10])
+    if not links and not date:
+        return '<p class="site-note">资源待核实。</p>'
+    return f'<h2>论文资源</h2><div class="paper-actions">{links}</div><p>{status}{(" · 核查日期 " + date) if date else ""}</p><p class="site-note">作者链接不等同于开源；代码、权重和 Demo 状态仅为公开资料核查，非运行测试。</p>'
+
 for pid, paper in papers.items():
+    enhanced = enrichment.get(pid, {})
+    if isinstance(enhanced, dict):
+        if valid_summary(enhanced.get("summary_zh")):
+            paper["summary_zh"] = enhanced["summary_zh"]
+        for key in RESOURCE_FIELDS:
+            if safe_url(enhanced.get(key)):
+                paper[key] = enhanced[key]
+        for key in STATUS_FIELDS:
+            if isinstance(enhanced.get(key), str):
+                paper[key] = enhanced[key]
+        paper["code_url"] = paper.get("github_url")
     title = paper["title"]
     heading_topics = [label for label, match in PAPER_TOPICS.items() if re.search(match, title, re.I)]
     abstract_topics = [label for label, match in PAPER_TOPICS.items()
@@ -199,6 +224,8 @@ for pid, paper in papers.items():
     abstract = (f'<h2>摘要（arXiv 元数据）</h2><p>{safe(paper["abstract"])}</p>'
                 if paper.get("abstract") else
                 '<p class="site-note">该论文来自历史日报索引；目前没有导入经核实的原文摘要，名称可能为历史简写。</p>')
+    zh_summary = (f'<h2>中文技术总结</h2><p>{safe(paper["summary_zh"])}</p><p class="site-note">AI 根据 {safe(paper.get("summary_source") or "arXiv 摘要")} 生成，具体细节以原文为准。</p>'
+                  if paper.get("summary_zh") else '<p class="site-note">中文技术总结待补；保留原始摘要及原文链接。</p>')
     related = related_by_paper.get(pid, [])
     related_html = ""
     if related:
@@ -214,7 +241,7 @@ for pid, paper in papers.items():
             f'<div class="article-header"><div class="article-kicker">ARXIV · {safe(pid)}</div>'
             f'<h1>{safe(title)}</h1><p class="article-intro">首次收录：{safe(paper["first_seen"])}'
             f'{(" · arXiv 提交：" + safe(paper["published"][:10]) + " UTC") if paper["published"] else ""}'
-            f' · 代码状态：未核实</p><div class="tag-list">{tags_html(paper["tags"])}</div></div>'
+            f' · 代码状态：{safe(paper["code_status"])}</p><div class="tag-list">{tags_html(paper["tags"])}</div></div>'
             f'<div class="paper-actions"><button class="btn save-paper" data-paper-id="{safe(pid)}" type="button">☆ 收藏论文</button>'
             f'<button class="outline-btn ai-paper" data-paper-id="{safe(pid)}" type="button">✦ 复制 ChatGPT 解读问题</button>'
             f'<a class="outline-btn" href="https://arxiv.org/abs/{pid}" target="_blank" rel="noopener noreferrer">arXiv 原文 ↗</a></div>'
@@ -222,7 +249,7 @@ for pid, paper in papers.items():
             f'<select id="paper-status" class="paper-status" data-paper-id="{safe(pid)}">'
             f'<option value="unread">待读</option><option value="reading">精读中</option>'
             f'<option value="reproduce">待复现</option><option value="done">已完成</option></select></div>'
-            f'<article class="prose">{abstract}{related_html}<h2>历史收录</h2><p>{dates}</p>'
+            f'<article class="prose">{zh_summary}{paper_resources(paper)}{abstract}{related_html}<h2>历史收录</h2><p>{dates}</p>'
             f'<h2>下一步研究</h2><p>点击上方“复制 ChatGPT 解读问题”，粘贴至 ChatGPT 对话，'
             f'可以继续分析方法机制、4DGS 适用性、复现条件与实验规划。</p></article>'
             f'</main>')
@@ -239,3 +266,4 @@ for file in sorted((CONTENT / "checks").glob("*.json"), reverse=True):
 (SITE / "papers.json").write_text(json.dumps(ordered_papers, ensure_ascii=False, indent=2), encoding="utf-8")
 (SITE / "index.json").write_text(json.dumps(sorted(issues,key=lambda d:d["date"],reverse=True),ensure_ascii=False,indent=2),encoding="utf-8")
 print(f"Built {len(issues)} digests and {len(ordered_papers)} unique arXiv paper records")
+

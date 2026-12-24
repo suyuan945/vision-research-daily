@@ -115,6 +115,7 @@ def collect_papers(now):
             papers[url] = {
                 "id": url.rsplit("/", 1)[-1], "title": title, "summary": summary,
                 "url": url, "published": published, "topics": topics,
+                "comments": entry.findtext("{http://arxiv.org/schemas/atom}comment", ""),
             }
             count += 1
         print(f"arXiv {family}: {count} recent matching records")
@@ -261,3 +262,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
