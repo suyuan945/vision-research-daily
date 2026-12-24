@@ -1,8 +1,22 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T11:38:49+08:00",
+  "checked_at": "2026-12-24T11:11:38+08:00",
   "failed_sources": [],
   "repositories": [
+    {
+      "id": "1504209862",
+      "name": "47thtechcorner/RayCodes_Cinetic_v3",
+      "url": "https://github.com/47thtechcorner/RayCodes_Cinetic_v3",
+      "description": "Cinetic v3: FREE AI Agent Creates INSANE Cinematic Videos! — Editable AI motion-design prompts and demo outputs.",
+      "created_at": "2026-12-20T09:56:21Z",
+      "first_seen": "2026-12-24",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
     {
       "id": "1505586901",
       "name": "4DCVS/4dcvs.github.io",
@@ -976,6 +990,20 @@
       ]
     },
     {
+      "id": "1508160095",
+      "name": "CypressLi01/SpecGS",
+      "url": "https://github.com/CypressLi01/SpecGS",
+      "description": "SpecGS: Frequency-guided 3D Gaussian Splatting for large-scale scene reconstruction.",
+      "created_at": "2026-12-23T05:23:01Z",
+      "first_seen": "2026-12-24",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1480324122",
       "name": "dae-wzs2004/World-Model-Multimodal-Data-Platform",
       "url": "https://github.com/dae-wzs2004/World-Model-Multimodal-Data-Platform",
@@ -986,6 +1014,20 @@
       "license_name": "",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1509141266",
+      "name": "damanimc/Blitz",
+      "url": "https://github.com/damanimc/Blitz",
+      "description": "Fast self-contained C++/CUDA 4D Gaussian Splatting (4DGS) reconstruction, training, and editing studio",
+      "created_at": "2026-12-23T19:28:25Z",
+      "first_seen": "2026-12-24",
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "topics": [
+        "4D 重建"
       ],
       "paper_ids": []
     },
@@ -1425,6 +1467,22 @@
       "paper_ids": []
     },
     {
+      "id": "1505137644",
+      "name": "guangzhaoli/DragAV",
+      "url": "https://github.com/guangzhaoli/DragAV",
+      "description": "Official PyTorch implementation of the paper \"DragAV: Motion-Controllable Joint Audio-Video Generation\"",
+      "created_at": "2026-12-21T04:32:15Z",
+      "first_seen": "2026-12-24",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "2612.34078"
+      ]
+    },
+    {
       "id": "1453111578",
       "name": "guhytrghfghtr/honestech-video-editor",
       "url": "https://github.com/guhytrghfghtr/honestech-video-editor",
@@ -1739,6 +1797,20 @@
       "paper_ids": [
         "2611.35981"
       ]
+    },
+    {
+      "id": "1501722623",
+      "name": "imagine-art/CreativeWorkshop-for-Agents",
+      "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+      "description": "Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
+      "created_at": "2026-12-18T07:55:31Z",
+      "first_seen": "2026-12-24",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1474601086",
@@ -2113,6 +2185,22 @@
       ]
     },
     {
+      "id": "1504792341",
+      "name": "KlingAIResearch/WorldFlow",
+      "url": "https://github.com/KlingAIResearch/WorldFlow",
+      "description": "[ICLR 2027] States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "created_at": "2026-12-20T20:18:42Z",
+      "first_seen": "2026-12-24",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": [
+        "2612.35523"
+      ]
+    },
+    {
       "id": "1459212988",
       "name": "kokarai/premiere-elements",
       "url": "https://github.com/kokarai/premiere-elements",
@@ -2223,6 +2311,20 @@
       "first_seen": "2026-12-05",
       "license": "MIT",
       "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1508849447",
+      "name": "Li-ailun/Li-ailun",
+      "url": "https://github.com/Li-ailun/Li-ailun",
+      "description": "Robot learning · Vision–language–action models · Whole-body control",
+      "created_at": "2026-12-23T15:24:48Z",
+      "first_seen": "2026-12-24",
+      "license": "",
+      "license_name": "",
       "topics": [
         "多模态 / 具身视觉"
       ],
@@ -4245,6 +4347,20 @@
       "paper_ids": []
     },
     {
+      "id": "1508307725",
+      "name": "wangyenjen/MimicNow",
+      "url": "https://github.com/wangyenjen/MimicNow",
+      "description": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "created_at": "2026-12-23T07:49:36Z",
+      "first_seen": "2026-12-24",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1488042751",
       "name": "Weiyu0726/MiDiVLA",
       "url": "https://github.com/Weiyu0726/MiDiVLA",
@@ -4289,6 +4405,20 @@
       "paper_ids": [
         "2606.15749"
       ]
+    },
+    {
+      "id": "1504016481",
+      "name": "wissal3001/text-to-image-gan",
+      "url": "https://github.com/wissal3001/text-to-image-gan",
+      "description": "Text-to-image generation using Conditional GANs and Cross-Attention, exploring multimodal learning and compositional generalization.",
+      "created_at": "2026-12-20T05:35:33Z",
+      "first_seen": "2026-12-24",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1480128580",
@@ -4621,6 +4751,66 @@
   ],
   "events": [
     {
+      "id": "release:495144253",
+      "repository_id": "1509141266",
+      "kind": "release",
+      "date": "2026-12-23T19:50:47Z",
+      "first_seen": "2026-12-24",
+      "title": "v0.1.0",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/damanimc/Blitz/releases/tag/v0.1.0"
+    },
+    {
+      "id": "repo:1509141266",
+      "repository_id": "1509141266",
+      "kind": "new",
+      "date": "2026-12-23T19:28:25Z",
+      "first_seen": "2026-12-24",
+      "title": "damanimc/Blitz",
+      "url": "https://github.com/damanimc/Blitz"
+    },
+    {
+      "id": "repo:1508849447",
+      "repository_id": "1508849447",
+      "kind": "new",
+      "date": "2026-12-23T15:24:48Z",
+      "first_seen": "2026-12-24",
+      "title": "Li-ailun/Li-ailun",
+      "url": "https://github.com/Li-ailun/Li-ailun"
+    },
+    {
+      "id": "release:494291782",
+      "repository_id": "1501722623",
+      "kind": "release",
+      "date": "2026-12-23T09:05:42Z",
+      "first_seen": "2026-12-24",
+      "title": "CreativeWorkshop 0.1.0",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents/releases/tag/v0.1.0"
+    },
+    {
+      "id": "repo:1508307725",
+      "repository_id": "1508307725",
+      "kind": "new",
+      "date": "2026-12-23T07:49:36Z",
+      "first_seen": "2026-12-24",
+      "title": "wangyenjen/MimicNow",
+      "url": "https://github.com/wangyenjen/MimicNow"
+    },
+    {
+      "id": "repo:1508160095",
+      "repository_id": "1508160095",
+      "kind": "new",
+      "date": "2026-12-23T05:23:01Z",
+      "first_seen": "2026-12-24",
+      "title": "CypressLi01/SpecGS",
+      "url": "https://github.com/CypressLi01/SpecGS"
+    },
+    {
       "id": "repo:1507940906",
       "repository_id": "1507940906",
       "kind": "new",
@@ -4705,6 +4895,15 @@
       "url": "https://github.com/hdy117/video_generation"
     },
     {
+      "id": "repo:1505137644",
+      "repository_id": "1505137644",
+      "kind": "new",
+      "date": "2026-12-21T04:32:15Z",
+      "first_seen": "2026-12-24",
+      "title": "guangzhaoli/DragAV",
+      "url": "https://github.com/guangzhaoli/DragAV"
+    },
+    {
       "id": "release:490479435",
       "repository_id": "1500859582",
       "kind": "release",
@@ -4726,6 +4925,15 @@
         "gcbc_pdoom_s42.pt"
       ],
       "url": "https://github.com/LounesMD/JEPath/releases/tag/v1.0"
+    },
+    {
+      "id": "repo:1504792341",
+      "repository_id": "1504792341",
+      "kind": "new",
+      "date": "2026-12-20T20:18:42Z",
+      "first_seen": "2026-12-24",
+      "title": "KlingAIResearch/WorldFlow",
+      "url": "https://github.com/KlingAIResearch/WorldFlow"
     },
     {
       "id": "repo:1504535894",
@@ -4755,6 +4963,15 @@
       "url": "https://github.com/sonwezali/3dgs-refinement"
     },
     {
+      "id": "repo:1504209862",
+      "repository_id": "1504209862",
+      "kind": "new",
+      "date": "2026-12-20T09:56:21Z",
+      "first_seen": "2026-12-24",
+      "title": "47thtechcorner/RayCodes_Cinetic_v3",
+      "url": "https://github.com/47thtechcorner/RayCodes_Cinetic_v3"
+    },
+    {
       "id": "repo:1504088723",
       "repository_id": "1504088723",
       "kind": "new",
@@ -4762,6 +4979,15 @@
       "first_seen": "2026-12-23",
       "title": "lingyuliu/UACD_code",
       "url": "https://github.com/lingyuliu/UACD_code"
+    },
+    {
+      "id": "repo:1504016481",
+      "repository_id": "1504016481",
+      "kind": "new",
+      "date": "2026-12-20T05:35:33Z",
+      "first_seen": "2026-12-24",
+      "title": "wissal3001/text-to-image-gan",
+      "url": "https://github.com/wissal3001/text-to-image-gan"
     },
     {
       "id": "repo:1503087718",
@@ -4870,6 +5096,15 @@
       "first_seen": "2026-12-20",
       "title": "CyanHaze/AfterImage",
       "url": "https://github.com/CyanHaze/AfterImage"
+    },
+    {
+      "id": "repo:1501722623",
+      "repository_id": "1501722623",
+      "kind": "new",
+      "date": "2026-12-18T07:55:31Z",
+      "first_seen": "2026-12-24",
+      "title": "imagine-art/CreativeWorkshop-for-Agents",
+      "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents"
     },
     {
       "id": "repo:1501653367",
