@@ -2,7 +2,7 @@ import json
 import os
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -147,3 +147,58 @@ class EnrichmentTests(unittest.TestCase):
             ]}))
             self.assertEqual(enrich.catalog(content)[PID]["abstract"], "A method.")
             self.assertEqual(enrich.catalog(content)[PID]["date"], "2026-12-25")
+
+    def test_latest_issue_priority_and_hourly_cooldown(self):
+        old_id = "2612.12346"
+        now = datetime(2026, 12, 25, 12, tzinfo=timezone.utc)
+        records = {
+            old_id: {"id": old_id, "date": "2026-12-24"},
+            PID: {"id": PID, "date": "2026-12-25"},
+        }
+        cache = {PID: {"summary_attempted_at": (now - timedelta(hours=2)).isoformat()}}
+        self.assertEqual([p["id"] for p in enrich.summary_candidates(records, cache, now)], [PID, old_id])
+        self.assertEqual([p["id"] for p in enrich.summary_candidates(records, cache, now, "latest")], [PID])
+        cache[PID]["summary_attempted_at"] = (now - timedelta(minutes=30)).isoformat()
+        self.assertEqual([p["id"] for p in enrich.summary_candidates(records, cache, now)], [old_id])
+        self.assertEqual(enrich.summary_candidates(records, cache, now, "latest"), [])
+        cache[PID]["summary_zh"] = SUMMARY
+        cache[old_id] = {"summary_zh": SUMMARY}
+        self.assertEqual(enrich.summary_candidates(records, cache, now), [])
+
+    def test_latest_only_then_history_and_no_model_when_complete(self):
+        old_id = "2612.12346"
+        with tempfile.TemporaryDirectory() as directory:
+            content = Path(directory)
+            for date, pid in (("2026-12-25", PID), ("2026-12-24", old_id)):
+                (content / (date + ".json")).write_text(json.dumps({"papers": [
+                    {"id": pid, "title": "Paper", "summary": "A method."}
+                ]}))
+            cache_path = content / "paper-metadata" / "enrichment.json"
+            with patch.dict(os.environ, {"DEEPSEEK_API_KEY": "fake"}), \
+                    patch.object(enrich, "summarize", side_effect=[{PID: SUMMARY}, {old_id: SUMMARY}]) as model, \
+                    patch.object(enrich, "verify_resources") as resources:
+                enrich.run(limit=0, content=content, cache_path=cache_path, summary_scope="latest")
+                self.assertEqual(set(enrich.read_cache(cache_path)), {PID})
+                enrich.run(limit=0, content=content, cache_path=cache_path)
+                enrich.run(limit=0, content=content, cache_path=cache_path)
+            self.assertEqual(model.call_count, 2)
+            self.assertFalse(resources.called)
+            self.assertEqual(set(enrich.read_cache(cache_path)), {PID, old_id})
+
+    def test_two_retries_finish_with_single_paper_and_keep_prior_success(self):
+        second = "2612.12346"
+        with tempfile.TemporaryDirectory() as directory:
+            content = Path(directory)
+            (content / "2026-12-25.json").write_text(json.dumps({"papers": [
+                {"id": pid, "title": "Paper", "summary": "A method."} for pid in (PID, second)
+            ]}))
+            cache_path = content / "paper-metadata" / "enrichment.json"
+            with patch.dict(os.environ, {"DEEPSEEK_API_KEY": "fake"}), \
+                    patch.object(enrich, "summarize", side_effect=[{PID: SUMMARY}, {}, {second: SUMMARY}]) as model:
+                enrich.run(limit=0, content=content, cache_path=cache_path)
+            self.assertEqual(model.call_count, 3)
+            for index in (1, 2):
+                self.assertEqual([p["id"] for p in model.call_args_list[index].args[0]], [second])
+                self.assertEqual(model.call_args_list[index].kwargs["attempt"], index)
+            self.assertEqual({pid: row["summary_zh"] for pid, row in enrich.read_cache(cache_path).items()},
+                             {PID: SUMMARY, second: SUMMARY})
