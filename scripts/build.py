@@ -224,8 +224,8 @@ for pid, paper in papers.items():
     abstract = (f'<h2>摘要（arXiv 元数据）</h2><p>{safe(paper["abstract"])}</p>'
                 if paper.get("abstract") else
                 '<p class="site-note">该论文来自历史日报索引；目前没有导入经核实的原文摘要，名称可能为历史简写。</p>')
-    zh_summary = (f'<h2>中文技术总结</h2><p>{safe(paper["summary_zh"])}</p><p class="site-note">AI 根据 {safe(paper.get("summary_source") or "arXiv 摘要")} 生成，具体细节以原文为准。</p>'
-                  if paper.get("summary_zh") else '<p class="site-note">中文技术总结待补；保留原始摘要及原文链接。</p>')
+    zh_summary = (f'<h2>中文速览</h2><p>{safe(paper["summary_zh"])}</p><p class="site-note">AI 根据 {safe(paper.get("summary_source") or "arXiv 摘要")} 生成，具体细节以原文为准。</p>'
+                  if paper.get("summary_zh") else '<p class="site-note">中文速览待补；保留原始摘要及原文链接。</p>')
     related = related_by_paper.get(pid, [])
     related_html = ""
     if related:
@@ -251,7 +251,7 @@ for pid, paper in papers.items():
             f'<option value="reproduce">待复现</option><option value="done">已完成</option></select></div>'
             f'<article class="prose">{zh_summary}{paper_resources(paper)}{abstract}{related_html}<h2>历史收录</h2><p>{dates}</p>'
             f'<h2>下一步研究</h2><p>点击上方“复制 ChatGPT 解读问题”，粘贴至 ChatGPT 对话，'
-            f'可以继续分析方法机制、4DGS 适用性、复现条件与实验规划。</p></article>'
+            f'可以进一步理解核心方法、实验结果、技术适用性及开源与使用门槛。</p></article>'
             f'</main>')
     (SITE / "papers" / f"{pid}.html").write_text(
         shell(title, description, main, extra_script='<script src="../assets/paper-detail.js" defer></script>'),

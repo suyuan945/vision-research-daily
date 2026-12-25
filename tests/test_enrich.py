@@ -86,3 +86,64 @@ class EnrichmentTests(unittest.TestCase):
         payload = {"choices": [{"finish_reason": "stop", "message": {"content": json.dumps({PID: "太短", "2612.99999": SUMMARY})}}]}
         with patch.object(enrich, "fetch", return_value=json.dumps(payload)):
             self.assertEqual(enrich.summarize([{"id": PID, "title": "Paper", "abstract": "Abstract"}], "fake"), {})
+
+    def test_summary_json_shapes(self):
+        papers = [{"id": PID}]
+        for result in (
+            {PID: SUMMARY},
+            {"summaries": {PID: SUMMARY}},
+            {"papers": [{"id": PID, "summary_zh": SUMMARY}]},
+            {"results": {PID: {"summary": SUMMARY}, "2612.99999": SUMMARY}},
+        ):
+            with self.subTest(result=result):
+                self.assertEqual(enrich.parse_summaries(result, papers), {PID: SUMMARY})
+
+    def test_invalid_json_is_retryable(self):
+        payload = {"choices": [{"finish_reason": "stop", "message": {"content": "{invalid"}}]}
+        with patch.object(enrich, "fetch", return_value=json.dumps(payload)):
+            self.assertEqual(enrich.summarize([{"id": PID, "title": "Paper", "abstract": "Abstract"}], "fake"), {})
+
+    def test_backfill_independent_of_resource_budget_and_retries_only_missing(self):
+        second = "2612.12346"
+        with tempfile.TemporaryDirectory() as directory:
+            content = Path(directory)
+            issue = {"papers": [{"id": pid, "title": "Paper", "summary": "A method."}
+                                for pid in (PID, second)]}
+            (content / "2026-12-24.json").write_text(json.dumps(issue))
+            cache_path = content / "paper-metadata" / "enrichment.json"
+            with patch.dict(os.environ, {"DEEPSEEK_API_KEY": "fake"}), \
+                    patch.object(enrich, "verify_resources") as resource, \
+                    patch.object(enrich, "summarize", side_effect=[{PID: SUMMARY}, {second: SUMMARY}]) as model:
+                enrich.run(limit=0, summary_limit=2, content=content, cache_path=cache_path)
+                enrich.run(limit=0, summary_limit=2, content=content, cache_path=cache_path)
+            self.assertFalse(resource.called)
+            self.assertEqual(model.call_count, 2)
+            self.assertEqual([p["id"] for p in model.call_args_list[1].args[0]], [second])
+            self.assertEqual({pid: row["summary_zh"] for pid, row in enrich.read_cache(cache_path).items()},
+                             {PID: SUMMARY, second: SUMMARY})
+
+    def test_failed_retry_retains_valid_first_pass_and_records_failure(self):
+        second = "2612.12346"
+        with tempfile.TemporaryDirectory() as directory:
+            content = Path(directory)
+            (content / "2026-12-24.json").write_text(json.dumps({"papers": [
+                {"id": pid, "title": "Paper", "summary": "A method."} for pid in (PID, second)
+            ]}))
+            cache_path = content / "paper-metadata" / "enrichment.json"
+            with patch.dict(os.environ, {"DEEPSEEK_API_KEY": "fake"}), \
+                    patch.object(enrich, "summarize", side_effect=[{PID: SUMMARY}, TimeoutError]):
+                enrich.run(limit=0, summary_limit=2, content=content, cache_path=cache_path)
+            rows = enrich.read_cache(cache_path)
+            self.assertEqual(rows[PID]["summary_zh"], SUMMARY)
+            self.assertNotIn("summary_zh", rows[second])
+            self.assertIn("待重试", rows[second]["summary_status"])
+
+    def test_catalog_recovers_earlier_metadata_for_repeated_link(self):
+        with tempfile.TemporaryDirectory() as directory:
+            content = Path(directory)
+            (content / "2026-12-25.json").write_text(json.dumps({"markdown": "https://arxiv.org/abs/" + PID}))
+            (content / "2026-12-24.json").write_text(json.dumps({"papers": [
+                {"id": PID, "title": "Paper", "summary": "A method."}
+            ]}))
+            self.assertEqual(enrich.catalog(content)[PID]["abstract"], "A method.")
+            self.assertEqual(enrich.catalog(content)[PID]["date"], "2026-12-25")
