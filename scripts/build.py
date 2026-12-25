@@ -225,7 +225,7 @@ for pid, paper in papers.items():
                 if paper.get("abstract") else
                 '<p class="site-note">该论文来自历史日报索引；目前没有导入经核实的原文摘要，名称可能为历史简写。</p>')
     zh_summary = (f'<h2>中文速览</h2><p>{safe(paper["summary_zh"])}</p><p class="site-note">AI 根据 {safe(paper.get("summary_source") or "arXiv 摘要")} 生成，具体细节以原文为准。</p>'
-                  if paper.get("summary_zh") else '<p class="site-note">中文速览待补；保留原始摘要及原文链接。</p>')
+                  if paper.get("summary_zh") else '')
     related = related_by_paper.get(pid, [])
     related_html = ""
     if related:

@@ -66,6 +66,14 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: deepseek-flash
         run: python scripts/generate.py
+      - name: Generate latest paper overviews (optional)
+        if: steps.retry_gate.outputs.run == 'true'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: deepseek-flash
+        run: python scripts/enrich.py --limit 0 --summary-limit 60 --summary-scope latest
       - name: Collect GitHub research updates
         if: steps.retry_gate.outputs.run == 'true'
         id: collect_github
@@ -78,15 +86,13 @@ jobs:
         id: collect_wechat
         continue-on-error: true
         run: python scripts/collect_wechat.py
-      - name: Enrich paper summaries and resources (optional)
+      - name: Enrich paper resources (optional)
         if: steps.retry_gate.outputs.run == 'true'
         continue-on-error: true
         timeout-minutes: 12
         env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          DEEPSEEK_MODEL: deepseek-flash
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/enrich.py --limit 12 --summary-limit 60
+        run: python scripts/enrich.py --limit 12 --summary-limit 0
       - run: python scripts/build.py
         if: steps.retry_gate.outputs.run == 'true'
       - name: Commit generated archive
