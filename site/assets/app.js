@@ -42,8 +42,8 @@ function paperResources(paper) {
 
 function paperSummary(paper) {
   return paper.summary_zh
-    ? '<p class="paper-blurb paper-summary-zh"><strong>中文总结：</strong>' + escapeHTML(paper.summary_zh) + '</p>'
-    : '<p class="paper-blurb">中文总结待补 · ' + escapeHTML(paper.abstract || "历史收录，摘要待补") + '</p>';
+    ? '<p class="paper-blurb paper-summary-zh"><strong>中文速览：</strong>' + escapeHTML(paper.summary_zh) + '</p>'
+    : '<p class="paper-blurb">中文速览待补 · ' + escapeHTML(paper.abstract || "历史收录，摘要待补") + '</p>';
 }
 
 function paperCard(paper, saved) {

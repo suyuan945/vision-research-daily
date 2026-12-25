@@ -14,7 +14,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:30:57+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对单目动态视频在多个新相机轨迹独立重渲染时未观测区域不一致的问题，Camsistency利用冻结扩散模型注意力中的隐式几何对应。定位未观测标记后，仅将相关区域的注意力路由至已生成视角，同时保持可观测区域忠于原始视频，无需额外训练或深度估计。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "e69c0361a3f2577c66f553874873654afa9e5e5da9594e8660389b51eb13c3ce",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.38632": {
     "project_url": "https://facebookresearch.github.io/memor/",
@@ -53,7 +59,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:30:59+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对空间智能任务各自训练模型的问题，Memor通过位姿与几何预训练构建共享场景记忆，以点、相机射线、语言等任务查询读取记忆。统一权重支持离线多视角和在线增量输入，冻结主干仅训练解码器即可适配跟踪、语言定位、导航及新视角合成。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "faea12856719432f7ec16dfd0389d614576a80234cacb34b64fd58b7779bcf3f",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.38768": {
     "project_url": "https://vcai.mpi-inf.mpg.de/projects/SNAP4D/",
@@ -70,7 +82,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:31:00+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对手持深度相机在线非刚性重建难以同时恢复精细几何与高质量外观的问题，以高斯族表示结合稳定的表面锚定高斯和灵活的外观残差高斯。依次估计运动、融合几何、固定表面后优化外观，并构建含参考几何和新视角的真实基准。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "7eb8ad01da0201e481e0b508ba3656b9c040172e9bba297b2b20a77e24c05bb6",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.38685": {
     "code_status": "未发现作者代码链接",
@@ -79,7 +97,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-24T07:31:01+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对自动驾驶前馈四维高斯重建中表面覆盖不连贯、纹理模糊的问题，GeoHead利用深度先验将高斯属性约束到局部表面，ObsRec则在查询时复用真实观测并进行门控残差融合。该设计在保持几何结构的同时改善新视角细节与渲染质量。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "33ad3bd826d27c6c1159bc9372ca45cb8151cd75e03019631dbf253004a873db",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.38305": {
     "project_url": "https://4dcvs.github.io/",
@@ -96,7 +120,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:31:02+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对高速动态场景中普通相机运动模糊和帧间位移大的问题，融合互补视觉传感器同步采集的空间差分、时间差分与彩色视频。先恢复曝光端点特征，再插值密集时间特征，联合估计位姿、深度、运动和动态高斯，并利用伪标签及渲染约束提升真实场景泛化。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "66b88ecc3caf21a494df05ffc26aff97f2c362cde05a551a7b48f48f475cdc8c",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.37847": {
     "code_status": "未发现作者代码链接",
@@ -105,7 +135,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-24T07:31:03+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对长轨迹文本引导世界生成中内容难控制、扩展区域外观不一致的问题，PAVE将图像修复与冻结的视频世界模型结合。先在覆盖率引导的目标视角生成文本指定内容，再将新增区域提升为带位姿的深度虚拟锚点，沿目标轨迹重投影引导视频生成。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "9fc2c08af66b9e4f7a548fdd2138dc09efa6b0c4f8fec522bda643ef2cc1e1fa",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.35197": {
     "project_url": "https://zju3dv.github.io/view4d",
@@ -122,7 +158,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:31:04+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对现有开放场景多视角视频生成主要局限于固定相机的问题，View4D输入单段视频，生成多个运动相机的同步视频。通过包含相机位姿相对编码的多视角注意力维持一致性，结合可选的输入几何注入模块及真实、合成混合训练提高几何和视觉保真度。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "367658c505066d7d5d06cf775823d7986c0194a4549dbc01514e0d3b1b3d638a",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.36479": {
     "project_url": "https://bestzzhang.github.io/VAM/",
@@ -150,7 +192,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:31:06+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对长视频生成的空间漂移、控制不足和物体重现时记忆丢失问题，VoxelMem以四维体素同时承载几何、可见性、身份及局部外观。利用体素运动传播细节，并按未来覆盖范围检索全局历史帧，支持多粒度运动控制和通过因果蒸馏实现流式生成。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "968f644d9c0a30cde2e38e0fe68e76e4cc1d593d2c9b3ce60f4b99e1bf89093f",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.34562": {
     "project_url": "https://jamchaos.github.io/PixWorld4D/",
@@ -178,7 +226,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:31:08+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对视频生成缺少显式几何、四维高斯重建难以补足稀疏时间观测的问题，PixWorld4D共享视频主干预测彩色帧与光流，并由高斯分支预测深度和逐像素高斯。结合光流对应和深度将高斯传输至目标时间，再以渲染结果约束视频去噪。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "aa2aa546221f17034335ce97db95aeb4d0a6295b617ab4c8a61beee694535795",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.36604": {
     "code_status": "未发现作者代码链接",
@@ -187,7 +241,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-24T07:31:09+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对快速运动、低照度或低帧率下彩色视频前馈四维重建不稳定的问题，Neuro4D将细时间粒度的事件体素与最近彩色帧配对，通过学习式帧陈旧程度条件融合特征。实验表明该机制可改善快速运动、时间混叠以及低照度场景下的重建精度。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "b695a84014f855a65bc9934e300703397223e8f2684e4a49fb4cbb9dafde1640",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.35454": {
     "project_url": "https://worldlabs.ai/blog/martel",
@@ -204,7 +264,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:31:10+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对单图生成三维世界在不可见区域存在多种可能解的问题，Martel在Atlas自回归扩散框架上直接建模几何与外观。将三维资产和深度相机数据统一为体积表示，先生成大尺度布局再补充细节，输出可持久渲染的三维高斯或带材质网格。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "c3332de6c8d76369ad3df1ce8ee247551052b0005b98b79b6254530a2ad5373a",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.35856": {
     "project_url": "https://wyhlovecpp.github.io/PointEdit-Project-Page/",
@@ -221,7 +287,13 @@
     ],
     "resource_checked_at": "2026-12-24T07:31:11+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+    "summary_attempted_at": "2026-12-24T07:30:57+00:00",
+    "summary_zh": "针对文本和掩码驱动的图像编辑难以精确指定物体位置的问题，PointEdit将稀疏控制点作为扩散变换器中的位置标记，在其二维坐标处注入旋转位置编码。利用具有精确表面点对应的合成渲染数据训练，结合预训练编辑器的生成先验学习点控编辑。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "21d7fbcf43dce7f5b6c5b704f090e848f72f181a173ba93eb409234248b66a93",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.40687": {
     "code_status": "未发现作者代码链接",
@@ -230,7 +302,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-25T03:09:51+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对长序列前馈式四维高斯重建中表示冗余和跨块不一致的问题，提出免位姿、同步固定相机输入的自回归分块框架。通过键值缓存保留参考与前一时间块信息，并根据重建误差复用已有高斯、增量分配新高斯，从而减少冗余并改善时空一致性。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "a793321ca71e209bd7861ac8bf1349bb4a78f7ecc32c24b412f44c99177474c7",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.39578": {
     "project_url": "https://world-verse.github.io",
@@ -247,7 +325,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:09:52+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对世界模型难以兼顾离散视角、连续轨迹和重访一致性的问题，WorldVerse以逐帧潜变量及双向注意力灵活组织多视角，并采用位姿排序位置编码代替帧索引。结合点云或三维高斯渲染引导及相机射线条件，实现统一的相机可控视角生成。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "f4fa14b7fcd46c84271835b175672872c902ab89063546bd82dcf47c6d431722",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.35659": {
     "project_url": "https://yangyangxu0.github.io/MemoryRoPE",
@@ -264,7 +348,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:09:53+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对相机可控视频生成在场景重访时外观漂移的问题，提出基于相机射线编码的历史重注意力机制。将初始锚帧与近期帧组成有限因果记忆，供含噪帧查询历史清晰特征，在去噪过程中显式复用历史外观证据，避免依赖显式像素对应。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "78d85e2facb74b2b7e3fafe9af1990a90ca19d2c356e84dd7b58373c15fc84c8",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.40637": {
     "code_status": "未发现作者代码链接",
@@ -273,7 +363,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-25T03:09:54+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对动态物体深度估计在相邻帧间波动的问题，将运动区域分解为近似刚性的小块，融合预测深度与二维点轨迹估计多帧间刚性运动，再通过运动平均与跨帧深度聚合改善一致性。该方法无需训练，可应用于现有深度及几何基础模型。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "bfb39748da7025cfe5d016cdd91d5dcf21e3fda83029e00c0da72a61202e3873",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.40471": {
     "project_url": "https://hoiworld4d.github.io/",
@@ -290,7 +386,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:09:56+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对手物交互未来预测中遮挡严重、几何标注不足的问题，在预训练视频扩散模型中加入点云潜变量分支，联合去噪视频与四维几何。点云同时记录当前和初始位置及手物身份，建立时序对应，并恢复物体刚体运动与人体手部模型参数。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "9a2f08bfd49100a5c24e9715b68f7beb2aff24e106447f25713883f9d2283fb5",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.37306": {
     "project_url": "https://ego4wrist.github.io/",
@@ -307,7 +409,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:09:57+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对机器人操作学习中腕部相机视频稀缺的问题，利用头戴式第一视角视频合成对应腕部视角。以原视频、目标视角的场景几何渲染及手物交互线索联合约束视频扩散，并使用几何感知四维旋转位置编码建立跨视角对应，保留精细交互细节。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "42def6e70dab5d36a44d2c657243afc8f88c794495a654aca0eaffaf38d82cb3",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.31825": {
     "code_status": "未发现作者代码链接",
@@ -316,7 +424,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-25T03:09:58+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对长时间多视角动物行为重建中密集跟踪容易漂移的问题，4DSplatTracker由多视角图像条件网络估计控制节点运动，驱动规范空间高斯云变形。联合优化规范表示和运动网络，并维持跨时间高斯身份对应，以支持长序列动物形状重建与密集跟踪。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "9d0bd9a611081cd0ec640195e8f4083d33dc0e27f88dc7b0d641e4ce387d3685",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.32054": {
     "project_url": "https://hanbin92381.github.io/SwiftCam/",
@@ -333,7 +447,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:09:59+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对源相机和目标相机独立运动时动态视频新视角合成难保持同步的问题，SwiftCam用相对同步源相机的位姿描述目标相机，逐帧注意力交换跨视角信息，并以分块投影位置编码引入局部几何，借助冻结的视频扩散主干维持时间建模能力。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "535ee7b552d81fad324f79cb09a36acabe0215b7bc51768795815ec971d5b381",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.29558": {
     "project_url": "https://actionmeshv2.rsabathier.com",
@@ -350,7 +470,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:10:00+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对视频驱动三维资产动画逐帧重生成导致形状退化的问题，ActionMeshV2分解预训练三维生成器潜变量，将形状身份固定、姿态表示为少量显式变形节点。视频条件运动扩散仅生成姿态序列，再与固定身份组合恢复动画，可同时驱动网格和三维高斯。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "27094d2f646fac83224eda7687e5674c01ef824cf63925e72a6c8d95f28378a8",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.29812": {
     "project_url": "https://c4rt-project.github.io",
@@ -367,7 +493,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:10:02+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对现有深度与点跟踪仅恢复可见表面、三维生成又缺少像素对齐的问题，C4RT逐帧生成一致的相机空间三维潜变量，由射线解码器预测像素射线穿越的多层表面，再由运动解码器跟踪可见或遮挡点，实现完整几何与跨帧运动联合重建。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "a75159474fc744a211c268411dc14d10b55088344c2f08d2968769d4571d368b",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.30758": {
     "project_url": "https://wang-pengfei.github.io/WorldMirror3_page/",
@@ -395,7 +527,13 @@
     ],
     "resource_checked_at": "2026-12-25T03:10:04+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对全局注意力限制前馈三维重建处理大量视角的问题，WorldMirror 3按网络层分配注意力：早期用轻量寄存标记传递信息，中层建立全局对应，深层依据预测位姿和深度在共享三维空间执行局部稀疏注意力，降低显存和计算需求并扩展至大场景。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "4fff03978ab44f1c9ae07c7792a553e1a504c502fecab522bb07dc4db008e585",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   },
   "2612.31894": {
     "code_status": "未发现作者代码链接",
@@ -404,6 +542,12 @@
     "evidence": [],
     "resource_checked_at": "2026-12-25T03:10:05+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00",
+    "summary_zh": "针对生成式视频编辑容易意外改变应保留人物的问题，提出保留感知的语言模型智能体。先解析操作、待保留区域及目标场景，对背景编辑保留真实人物并通过视频抠像合成，执行后再检测保留区域变化并恢复，可减少生成编辑造成的身份和外观偏移。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断；ChatGPT 补齐）",
+    "summary_hash": "7f6f9f88a95a4184e6c340feeab86c648628775963c1b9ac80f6568ee4d2c836",
+    "summary_generated_at": "2026-12-25T10:26:51+00:00",
+    "schema": 1
   }
 }

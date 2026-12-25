@@ -57,14 +57,14 @@ python -m http.server 8000
 - 公众号受订阅源可用性限制，知识星球仍需要授权可读的内容；私密内容不会写入公开站点。
 
 
-## 论文中文总结与资源核查
+## 论文中文速览与资源核查
 
-每日采集后单独运行 `python scripts/enrich.py --limit 12`（无新增 Python 依赖）。
-复用已有 `DEEPSEEK_API_KEY` / `DEEPSEEK_MODEL`，一次批量请求最多12篇中文总结；已合格总结按 arXiv ID 缓存，不重复生成。缺失 Key、模型输出异常、超长/过短总结和网络失败均保留原论文，后续重试；不影响原日报及部署。中文总结依据 arXiv 摘要（归档摘要可能截断），不是全文精读。
+每日采集后单独运行 `python scripts/enrich.py --limit 12 --summary-limit 60`（无新增 Python 依赖）。
+复用已有 `DEEPSEEK_API_KEY` / `DEEPSEEK_MODEL`，每批最多6篇，中文速览80–150个非空白字符，说明问题、方法与收益；已合格速览按 arXiv ID 缓存，不重复生成。未通过校验的条目减小批量重试一次，日志记录有效、缺失、无效数量和历史覆盖率，不输出模型正文或密钥。缺失 Key、模型输出异常和网络失败保留原论文，后续重试；不影响原日报及部署。速览依据 arXiv 摘要（归档摘要可能截断），不是全文精读。
 
 - 资源链接仅提取作者在 arXiv 摘要/备注中明确提供的链接，以及作者链接的 GitHub Pages 项目主页上明确标注的资源按钮。其他域名主页仅显示作者链接，暂不主动访问。不会用模型猜测 URL。未发现链接不代表未开源。
 - GitHub 公开非 fork 仓库检查文件树中是否有代码及许可证标识；Hugging Face 检查模型文件名及 gated/private 状态；Space 检查存在性。代码可见不保证可运行，许可证标识不等同于法律许可审查，权重未下载，Demo 未实测。
-- 按 arXiv ID 写入 `content/paper-metadata/enrichment.json`（与原有日报分离）。每次优先处理新收录及尚未补齐的历史条目，资源成功检查约7天后重查，失败约24小时后重试。历史摘要不足时优先请求 arXiv 元数据。最多12篇/次，逐日补齐历史，不批量改写历史日报。
-- 页面列表、收藏、详情页均展示中文总结、存在的资源链接和核查状态；原英文摘要保留在详情页，中文总结加入搜索索引。没有缓存的条目仍显示原摘要。
-- 可本地执行 `python -m unittest discover -s tests -v`、`node --test tests/test_ai_prompt.cjs` 与 `python scripts/build.py`；测试使用模拟响应，不耗费 API 额度。默认 Actions 增强步骤为可失败的独立步骤，超时12分钟。
+- 按 arXiv ID 写入 `content/paper-metadata/enrichment.json`（与原有日报分离）。资源核查每次最多12篇，缺失速览独立回填最多60篇，优先未尝试的新收录，再按失败时间重试历史。资源成功检查约7天后重查，失败约24小时后重试。历史摘要不足时请求 arXiv 元数据。需要进一步回填时可手动运行同一工作流，不批量改写历史日报。
+- 页面列表、收藏、详情页统一展示中文速览、存在的资源链接和核查状态；原英文摘要保留在详情页，速览加入搜索索引。没有缓存的条目仍显示原摘要及待补状态。
+- 可本地执行 `python -m unittest discover -s tests -v`、`node --test tests/*.cjs` 与 `python scripts/build.py`；测试使用模拟响应，不耗费 API 额度。默认 Actions 增强步骤为可失败的独立步骤，超时12分钟。
 

@@ -86,7 +86,7 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: deepseek-flash
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/enrich.py --limit 12
+        run: python scripts/enrich.py --limit 12 --summary-limit 60
       - run: python scripts/build.py
         if: steps.retry_gate.outputs.run == 'true'
       - name: Commit generated archive
