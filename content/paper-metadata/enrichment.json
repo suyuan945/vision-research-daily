@@ -549,5 +549,582 @@
     "summary_hash": "7f6f9f88a95a4184e6c340feeab86c648628775963c1b9ac80f6568ee4d2c836",
     "summary_generated_at": "2026-12-25T10:26:51+00:00",
     "schema": 1
+  },
+  "2612.29445": {
+    "project_url": "https://octophys.github.io/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.29445",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.29445",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:38+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.22321": {
+    "project_url": "https://mahtaabdn.github.io/damn-gs-page/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.22321",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.22321",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:40+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "DAMN-GS用可变形矩形父元嵌套高斯表示动态场景：父元每帧仅查询一次变形场做刚体运动，四个可学习角点定义局部空间变化扭曲，使细节高斯共享紧凑运动模型。该方法在D-NeRF上均值PSNR优于现有方法，变形查询数较Grid4D减少13.5倍，并可编辑姿态无需重训。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "80404b1d3bf1a74363984347d0b0b9bda5086188c6c28823d576814635fd00b5",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.28870": {
+    "project_url": "https://phystate.github.io/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/yuqunw/PhyState",
+    "code_status": "代码可见 · 许可证待核实",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.28870",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.28870",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://phystate.github.io/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/yuqunw/PhyState",
+        "status": "代码可见 · 许可证待核实"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:41+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "PhyState构建基于预训练视觉编码器的紧凑四维潜空间世界模型，从单帧RGB预测未来空间位置、速度与碰撞，而非逐像素预测。实验发现感知能力好不代表预测好，四维监督比RGB重建更能获得优质潜表示；在三维点预测上接近以点云为输入的PointWorld-L，并在真实绳索操控任务中优于视频生成基线。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "7bcd82f75b2ccd712a0a7bb7b4844a4b47137621257fd8e53e17fcf161f1bfc1",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.28461": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.28461",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T12:59:42+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "GMWorld面向自动驾驶联合生成相机视频与激光雷达点云，针对单阶段跨模态对应模糊问题提出射线几何先验构建候选、双向几何交互传递互补信息，并用可靠性感知几何精化调节消息强度；同时给出X-Metric跨模态几何一致性评测。在nuScenes上生成质量领先且下游感知任务获得提升。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "b89511c47917699040f5063a513a062486c30e2bbc93eae1deae8906e5ecdc95",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.28172": {
+    "github_url": "https://github.com/ZhongyaoTuo/CrossViewReasoner",
+    "code_status": "已公开代码 · MIT",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.28172",
+    "evidence": [
+      {
+        "field": "github_url",
+        "source": "https://arxiv.org/abs/2612.28172",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/ZhongyaoTuo/CrossViewReasoner",
+        "status": "已公开代码 · MIT"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:44+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对地面与空中观测互补但现有方法仅推理固定图像集的问题，CrossViewReasoner构建分层问答数据集CrossView3D，在局部视觉结构、跨视角实体关联和全局空间关系三层监督下微调视觉语言模型，并通过任务提示将空间推理迁移至主动感知，指导跨视角主动定位与主动重建中的视角选择和观测采集。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "cce5bc8c552632a2932a06493d780a5db84d8a8c292e46c31eb8c8e882a8a132",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.24045": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.24045",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T12:59:45+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "ReSeed面向扩散模型的文本到图像多主体对齐问题，指出主体混合与遗漏源于初始噪声质量差导致的交叉注意力重叠和语义不足。该方法为免训练流程：对初始潜变量做空间解耦，并用部分加噪方案为各主体及属性获得早期语义特征再注入，从而在差种子下也能引导生成更忠实图像，实验优于现有方法。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "502e602a01d024c13858cb4f7fd4bb3fb9922ddba6538302fa686e84d8390368",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.29449": {
+    "project_url": "https://yubel426.github.io/AMoMo",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.29449",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.29449",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:46+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.29191": {
+    "project_url": "https://jaibardhan.com/dualwm/",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.29191",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.29191",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:47+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.29130": {
+    "project_url": "https://www.ibendavid.com/stereograft/",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.29130",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.29130",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:48+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.28722": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.28722",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T12:59:49+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对网格模型依赖预定义模板、神经4D表示难保拓扑一致的问题，ShapeFlow以隐式规范形状与显式尽可能刚变形模型联合表示动态物体，通过可微网格提取连接二者，并用稀疏网格加速高分辨率处理。输出具有持续拓扑与稠密时序对应的高保真变形网格，便于纹理迁移和动画，实验在对应任务上优于现有方法。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "e61c95ce557694a64b699176be650596aa1896c841dff27624b2f5c5befb20a4",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.28724": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.28724",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T12:59:50+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对单图重建可见表面与生成遮挡区域之间坐标不匹配的问题，PAGE以图像块为共享参考预测3D锚点，将重建特征定位到生成器坐标帧，再经基于锚点体素距离的空间注意力偏置条件化合成。可微空间耦合让生成目标监督重建骨干，增强整体结构先验，在3D-FRONT等上提升几何与外观，并支持实例分割、编辑与仿真。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "5cb06a29d0e0b6af9dd320545c248cb3fa5acb29fc11d787afaecba16e5be40b",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.29238": {
+    "project_url": "https://openenvision.org/WorldAtlas",
+    "github_url": "https://github.com/OpenEnvision/WorldAtlas",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "已公开代码 · MIT",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.29238",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.29238",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://arxiv.org/abs/2612.29238",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/OpenEnvision/WorldAtlas",
+        "status": "已公开代码 · MIT"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T12:59:52+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.27869": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.29441": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.29123": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "内窥镜导航需要从视频重建可变形组织状态与相机轨迹，但现有无位姿变形方法会覆盖早期组织状态，并把瞬态运动与光照变化混入共享形变和静态颜色。EndoChrono采用时间锚定：每个高斯保留创建时间作为固定锚点，由锚定时刻度量共享变形场与可见性，从而保留较早组织状态并支持无位姿顺序重建。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "7f0cb43aeccfca5d570be6f7d6591e81ac9b0c504b84f4d75e73b2f889fa3a69",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.28176": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "立体视频合成要求跨视角一致性，现有方法易因简单warp产生结构失真，或需昂贵微调。GeoSVS是免训练框架，结合显式几何约束与预训练视频扩散模型隐式先验。跨帧几何引导采样聚合多帧可靠像素以重建遮挡区域；步内潜在细化通过双路径潜在对齐将几何锚与扩散潜空间协调，生成视角准确、纹理稳定的立体视频。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "72793c19523d921456637ee312fc0d4e4c8e77b2186086c2cbc31fe80d8d2d8d",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.27727": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.26568": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.27264": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对视频生成式世界模型在空间一致性、几何保真与推理开销上的局限，MoWorld-1.5提出重建原生框架，将观测扩展与显式三维重建统一，生成可持续导航、可渲染的空间表示而非瞬态视频帧。流水线包含世界先验初始化、语义理解与导航规划、几何记忆增强的跨视角生成，以及高斯基元重建。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "aa9b4bd4cb6300742b8f93d032d942778b987dff33f830679497c3c92ee1ab22",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.26485": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "面向可泛化人体新视角合成，针对深度驱动高斯方法在边界与遮挡处几何不可靠、进而产生漂浮物与重影的问题，RASplat建立从几何估计到高斯属性预测的显式可靠性传播路径，融合多候选响应与跨视角一致性构建三维可靠性特征，提升渲染质量并减少伪影。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "99f537364b6a03a3ae485719b87cabd31ed6cb4b8ee5bfbae2bcecf4a08b0ded",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.25425": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "单目四维重建高度欠约束，低秩运动基模型虽能正则化却易在少量基后过拟合训练视角。MoMo提出渐进式运动基优化：先以单个显著运动初始化，仅在轨迹残差大处增补基，逐场景自适应基数量，在保持新视角质量的同时减少运动基与参数数量，并使基对应真实运动部件。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "aa1f877cc960663453c4ef216d9d43aec3a8cf9ff78f6ebb09536cf18048f78f",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.24861": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "动态场景重建需同时融合各对象观测并跟踪其身份与位姿，两者分解求解易导致身份碎片化与错误对象图。JODY将输入三维轨迹视为潜在动态对象的假设而非固定监督，联合重建动态高斯场景并优化对象图，通过渲染验证关联、优化时间耦合轨迹并恢复缺失生命周期状态。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "8b6626e66ba98f6c8d6c8f1ca21f31216ffeab68598b22f8d99d192fac025b2f",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.25140": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "从少量互联网照片渲染长时漫游视频面临视角稀疏与光照天气变化等挑战。WorldTour微调预训练视频世界模型，以参考照片、辅助照片和自生成帧为条件，结合点云投影与空间记忆，在无需逐场景优化下生成相机可控、外观一致的长视频，可支持全360度环绕漫游。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "aad24eb40af604fbbffa47c40a99ca57be17ee2880cd58e163e73acba85c672f",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.23533": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "现有几何基础模型在结肠场景迁移性差，而真实结肠镜视频缺乏精确标签。SemiColon构建合成数据流水线：沿CT结肠造影模拟内镜轨迹获得精确深度与相机标签，用生成模型补全外观并拟合材质重渲染，从而得到精确几何与材质监督，微调多视角几何模型后提升深度估计与相机轨迹精度。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "e6fd29a1c730298ebb3277eea62915e1502928c3ec8dcb9bea2126673f2c4924",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.24488": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.23210": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.25882": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.22925": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对多视角前馈三维重建多依赖自蒸馏图像编码器的问题，GenMap证明视频扩散模型是更可扩展的基础。它把预训练视频扩散Transformer与直接几何解码结合，从前馈单次推理中由稀疏无位姿图像联合预测几何、相机位姿、内参和度量尺度，随模型扩容精度提升更陡。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "b1c512caf7e35abd2d7fd07dd2402e874ab05ce729869b1d2e65b697ad9b5ad1",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.22924": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "Surround面向少量无序透视图像生成相机可控360°视频。它仅对预训练视频扩散模型做少量修改，以点云渲染而非Plücker射线实现相机控制，并用输入图像补足稀疏渲染的外观细节；后续蒸馏为少步自回归生成器，可流式输出较长全景视频。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2e63cfd36e39fd88e78809146e03941ba16ef2a56b2fe55582eed7591fd01f38",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.19475": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "Bri4Dge让视频世界模型以度量三维点轨迹即4D点呈现预测未来，形成可编辑几何计划，并仅从点潜变量解码机器人动作。视觉语言智能体检查轨迹、识别预计失败并编辑相关点，模型据此重新生成视频与轨迹及动作。仿真中该方法显著提升装配与复合任务成功率。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "f6f3940d2e2605e291d58ab22355e1da08e91beb4cb6103009a26f947326b027",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.22443": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "现有4D重建虽运动与几何更连贯，但完整性仍受可见表面限制，物体缺少完整几何与场景尺度。COG4D以物体级完整重建：将场景分解为环境与持久物体实体，每条轨迹对应一个先验补全的规范几何、相对场景尺度和时变位姿，并用匹配辅助的物体定位把尺度歧义物体锚定到场景中，适用于具身系统。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "79c5d792ea87e2970909486fe6e03e8af8f67e4c1617e4888984e78339b7b6ae",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.21437": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "4D高斯泼溅可实时渲染动态新视角，但大规模时空优化使重建缓慢，现有方法多依赖Adam等迭代一阶优化器。Fast4DGS利用动态高斯局部Hessian的块结构，把参数划分为紧凑块并跨高斯并行求解局部牛顿系统，避免构造全局Hessian，同时以时空稳定的随机局部更新提升效率与重建质量。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "a97b049ee624cb119a76852a550824b909e0eb59f442d3d6234984f6223fa656",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.18685": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "从视频生成4D网格需让每帧图像证据与几何精确对应，而现有方法在统一规范盒中生成整段序列，大位移与形变下损失分辨率。Mosaic4D为每帧在锚定于相机射线的紧致盒中生成几何并联合求解各盒位置，使几何精确投影到像素，并通过盒token恢复相对尺度与深度，统一支持单图、多视角和动态生成。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "399574dd8a59e1c2df88ed2af2395aa7005fbc21beacaf0d2327fb69cac6db7b",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.18421": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "考古文物数字修复需在多类退化下同时恢复纹理与完整几何并保留完好表面，2D修复易跨视角不一致，3D生成模型又少在文本引导下联合修复几何与纹理。ArchaeoRestore以文本引导的视频修复结合证据锚定提升，仅在不完整处补全，并构建损坏-完好配对数据集，评测显示其能保留完好表面并减少臆造面。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "75d473e89147f3921dac8711a756ff700beca42d0da0b6a06bf1512a1fd08327",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.18458": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.17336": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "该工作研究改变动作与事件而非外观的文本驱动视频运动编辑。方法先用编码智能体借助视觉工具度量源视频的点轨迹，再将源轨迹转写为符合提示的目标轨迹；随后由轨迹条件化的视频到视频模型按轨迹生成编辑结果，未变动轨迹保持场景其余部分。实验显示其对动作、交互与物理事件的编辑准确性和保持性均提升。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "8106be3e186fa331b846789e7b3052e10ae713f88ef4823a90161347ae91a665",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.18375": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对3D基础模型相机位姿精度不及经典SfM的问题，提出基于边缘对齐的位姿优化方法，无需关键点匹配与轨迹。方法联合优化相机与冻结模型的深度，按由粗到精策略以亚像素残差对齐图像边缘，并处理歧义、离散化与条件数问题。实验表明其离线与在线重建及重定位均具竞争力，且通用性强、推理更快。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "7eac86fee6acd6b85e6793f90dfc500a63ddb39fffa2e67619a44a8d4bffb918",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.15909": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对从无标签视频学到的潜在动作虽局部一致却缺乏全局一致性的问题，提出潜变换注意力机制，将潜在动作表示为正交矩阵，并在注意力中作为视角间相对变换使用。由此，重建本身依赖潜在动作的组合，促使组合性与顺序依赖自然涌现，无需显式正则。仅用重建损失学习后，迁移至预训练视频扩散模型实现相机可控的世界模型。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "6a7834e9e63a0d74fb2869a06b3f13e7bac925770747967a552c552ca7d4da52",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.15486": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.15779": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.17335": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.16851": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.16913": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "SculptGS针对现有2D先验引导编辑难以将外观细节转化为显式几何的问题，先编辑高斯场景并重建粗网格，再利用MegaSculpt把局部外观转入顶点位移得到精修网格，并借GEC按多视角可靠性自适应调节参数更新，使编辑结果与几何一致。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "59e4dc6c7431a4bf0abe2be5bc495e5676d71800fdba82644372b8d62d336776",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.17126": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "JoLI是首个联合生成RGB视频与LiDAR距离图的开源驾驶世界模型。它采用双流架构和基于射线的跨模态注意力，利用LiDAR监督提升视频生成且推理时无需LiDAR观测，并结合轨迹对齐的AdaLN与射线局部坐标系实现运动引导和几何对齐。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "dbbd1dcfc2a2131dd113ad223b54c962c7b99abb81adf4394f26c9aea9f25faf",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.16406": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "WorldWithin面向视频扩散模型仅生成视图空间潜变量、需后处理才能得到3D资产的问题，在共享文本、图像和相机条件下维护可学习场景寄存器与视频 token，经锚点局部解码输出统一的3D高斯场景，并用新视角可微渲染与视频扩散评分蒸馏减少采样步数。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "406510407bbd9e39e9bee8f270b4bc4b81a988f367bd3cbc1f77816f1b2d76c8",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.15965": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "Latent Attention Models提出面向几何与运动表征的自监督方法，用时空潜在token阵列编码跨帧注意力图以捕捉稠密对应；通过逆向与正向动力学的不对称潜在空间及无外观KQ注意力抑制外观泄漏，在光流、相机位姿等任务上优于领先自监督方法。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "bdb0df65df404596e17a8c70032fd505fa705b65f2f9540f6f30f4f6b4a56746",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.16209": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "Splat2View在已重建的3D高斯场景中学习连续视角效用场，融合渲染可靠性与对象代表性。它由TraceNet从高斯属性预测观测轨迹、IconNet蒸馏视觉语言模型的视角偏好，且前馈推断无需训练图像和相机位姿，可高效查询视角选择与相机规划。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "85d9f514222df7e862affe9d18e8c05a1c24c5fde1d2d8e8c455f2652280804c",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.16392": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "TrackBack针对单目视频恢复的人形动作在闭环执行中易漂移失稳的问题，提出轻量精修模块，将闭环跟踪动力学经可微世界模型反传，锁定根轨迹并仅优化关节指令，以极小姿态代价和毫秒级延迟提升物理可执行性与路径跟踪精度。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "1defa5af6348291a0a3f58865c8759a6e120d3f0307a1a14ae4feb2f836c6af6",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.17342": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "针对相对几何估计难以恢复准确度量尺度、且真实场景监督稀缺的问题，本文利用图像中尺寸已知的偶发标尺物体。通过智能体流程自动识别标尺、检索其物理尺寸分布并将其作为尺度参照，将相对几何转换为度量深度，构建了来自大规模视频的数据集并训练单目度量深度模型，提升了对任意非受限真实输入的泛化能力。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "189285d634c0016d16b02b0a136620e494f114c72883cce42cf823112ef47cc0",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.16999": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.17162": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "多玩家世界模型需在保持各玩家动作后果的同时合成一致的多视角。DONK将实体状态建模为共享状态行中的token，与视频在同一扩散网络中联合去噪，使物理动态与视觉合成耦合；共享状态蒸馏结合流图学习与在线分布匹配实现单步生成并对齐各视角。在四玩家Rocket League上达到SOTA，单步模型可实时运行。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2403bc5cd08c1ccf67ce83022df8d6d362ab142e7925ea2c21d2076aedcd173a",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.16863": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.16990": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "长时程视频世界模型在重访已建场景时难以保持空间一致性，现有记忆机制随生成延长而退化。PersistentMem通过几何对齐维护持续累积的RGB-D记忆，并据此构建3D几何以供后续视频生成，同时引入训练策略将记忆有效融入长时视频生成。实验表明，该方法在长时滚动生成中比现有方法保持更稳定的空间一致性。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "480a04f2357f4a359a2fc4ba8c6c2a9d509461d7dd5a8927f1747418c5637d61",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.16838": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.08678": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.15409": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_zh": "现有几何基础模型只能在输入帧时刻重建场景，帧间与帧后的运动未被建模。Aion将带时间戳的RGB帧编码为全局连续时间4D场景表示，联合建模相机与物体运动；在帧间可借助LiDAR等异步测量直接学习，在帧后能预测以米为尺度的3D轨迹，预测性能较最强基线提升约30%。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "28377afc7b6bab1c4a50d05512d3c0b4fc8264505fca7f1b05e14f8bdf4dd042",
+    "summary_generated_at": "2026-12-25T12:59:38+00:00",
+    "schema": 1
+  },
+  "2612.14568": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.14777": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.14551": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.15208": {
+    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
   }
 }

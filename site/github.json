@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-25T11:09:26+08:00",
+  "checked_at": "2026-12-25T20:59:11+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -132,6 +132,20 @@
       "license_name": "",
       "topics": [
         "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1507534732",
+      "name": "Akhilappu1527/cinematic-poster-video-editing",
+      "url": "https://github.com/Akhilappu1527/cinematic-poster-video-editing",
+      "description": "Cinematic poster video editing skill — quality gates, beat maps, SFX event sheets and worked examples.",
+      "created_at": "2026-12-22T17:57:22Z",
+      "first_seen": "2026-12-25",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "视频编辑"
       ],
       "paper_ids": []
     },
@@ -1247,6 +1261,20 @@
       "paper_ids": [
         "2612.17162"
       ]
+    },
+    {
+      "id": "1504548191",
+      "name": "epfl-lara/lean-world-model",
+      "url": "https://github.com/epfl-lara/lean-world-model",
+      "description": "Lean 4 world-model provers that predict proof states and errors alongside tactics and repair failed proofs.",
+      "created_at": "2026-12-20T15:54:07Z",
+      "first_seen": "2026-12-25",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1474604675",
@@ -5056,6 +5084,18 @@
       "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.3.1"
     },
     {
+      "id": "release:493824014",
+      "repository_id": "1507534732",
+      "kind": "release",
+      "date": "2026-12-23T00:57:38Z",
+      "first_seen": "2026-12-25",
+      "title": "v0.1.0 — Cinematic Poster Video Editing",
+      "version": "v0.1.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/Akhilappu1527/cinematic-poster-video-editing/releases/tag/v0.1.0"
+    },
+    {
       "id": "release:493761191",
       "repository_id": "1504220028",
       "kind": "release",
@@ -5078,6 +5118,15 @@
       "prerelease": true,
       "weights": [],
       "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.2.0"
+    },
+    {
+      "id": "repo:1507534732",
+      "repository_id": "1507534732",
+      "kind": "new",
+      "date": "2026-12-22T17:57:22Z",
+      "first_seen": "2026-12-25",
+      "title": "Akhilappu1527/cinematic-poster-video-editing",
+      "url": "https://github.com/Akhilappu1527/cinematic-poster-video-editing"
     },
     {
       "id": "release:493215135",
@@ -5239,6 +5288,15 @@
       "first_seen": "2026-12-24",
       "title": "KlingAIResearch/WorldFlow",
       "url": "https://github.com/KlingAIResearch/WorldFlow"
+    },
+    {
+      "id": "repo:1504548191",
+      "repository_id": "1504548191",
+      "kind": "new",
+      "date": "2026-12-20T15:54:07Z",
+      "first_seen": "2026-12-25",
+      "title": "epfl-lara/lean-world-model",
+      "url": "https://github.com/epfl-lara/lean-world-model"
     },
     {
       "id": "repo:1504535894",
