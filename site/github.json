@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-24T15:30:31+08:00",
+  "checked_at": "2026-12-25T11:09:26+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -1277,6 +1277,20 @@
       "paper_ids": []
     },
     {
+      "id": "1505177674",
+      "name": "everworld-games/EverWorld-Omni",
+      "url": "https://github.com/everworld-games/EverWorld-Omni",
+      "description": "EverWorld-Omni 1.0 — one 33B model for four audio-video generation modes (T2VA · I2VA · FL2VA · REF2VA)",
+      "created_at": "2026-12-21T05:24:49Z",
+      "first_seen": "2026-12-25",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1050515012",
       "name": "facebookresearch/map-anything",
       "url": "https://github.com/facebookresearch/map-anything",
@@ -2048,6 +2062,22 @@
         "世界模型"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1509891167",
+      "name": "justianbuilds/OpenPersonGS",
+      "url": "https://github.com/justianbuilds/OpenPersonGS",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
+      "created_at": "2026-12-24T09:21:01Z",
+      "first_seen": "2026-12-25",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": [
+        "2311.17977"
+      ]
     },
     {
       "id": "1501428450",
@@ -3690,6 +3720,22 @@
       "paper_ids": []
     },
     {
+      "id": "1509692542",
+      "name": "SihuiJi/StateFlow",
+      "url": "https://github.com/SihuiJi/StateFlow",
+      "description": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+      "created_at": "2026-12-24T06:08:39Z",
+      "first_seen": "2026-12-25",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": [
+        "2612.31529"
+      ]
+    },
+    {
       "id": "1458717140",
       "name": "silent-foam-03/heygen-desktop",
       "url": "https://github.com/silent-foam-03/heygen-desktop",
@@ -3846,6 +3892,20 @@
       "paper_ids": [
         "2611.38151"
       ]
+    },
+    {
+      "id": "1503405993",
+      "name": "Stevebankz/vla-robotics-governance-assurance",
+      "url": "https://github.com/Stevebankz/vla-robotics-governance-assurance",
+      "description": "Replication package: governance gaps in vision-language-action robot safety",
+      "created_at": "2026-12-19T15:35:51Z",
+      "first_seen": "2026-12-25",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1480153593",
@@ -4795,6 +4855,60 @@
   ],
   "events": [
     {
+      "id": "release:496096679",
+      "repository_id": "1504220028",
+      "kind": "release",
+      "date": "2026-12-24T12:39:04Z",
+      "first_seen": "2026-12-25",
+      "title": "Tomada 0.6.0 Nightly",
+      "version": "v0.6.0",
+      "prerelease": true,
+      "weights": [],
+      "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.6.0"
+    },
+    {
+      "id": "release:495902364",
+      "repository_id": "1509891167",
+      "kind": "release",
+      "date": "2026-12-24T09:39:27Z",
+      "first_seen": "2026-12-25",
+      "title": "OpenPersonGS v0.2.0 — 1.63M SH2 Single-Photo 3DGS Workflow",
+      "version": "v0.2.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/justianbuilds/OpenPersonGS/releases/tag/v0.2.0"
+    },
+    {
+      "id": "repo:1509891167",
+      "repository_id": "1509891167",
+      "kind": "new",
+      "date": "2026-12-24T09:21:01Z",
+      "first_seen": "2026-12-25",
+      "title": "justianbuilds/OpenPersonGS",
+      "url": "https://github.com/justianbuilds/OpenPersonGS"
+    },
+    {
+      "id": "repo:1509692542",
+      "repository_id": "1509692542",
+      "kind": "new",
+      "date": "2026-12-24T06:08:39Z",
+      "first_seen": "2026-12-25",
+      "title": "SihuiJi/StateFlow",
+      "url": "https://github.com/SihuiJi/StateFlow"
+    },
+    {
+      "id": "release:495661901",
+      "repository_id": "1505177674",
+      "kind": "release",
+      "date": "2026-12-24T05:22:05Z",
+      "first_seen": "2026-12-25",
+      "title": "EverWorld-Omni-1.0 (Base + 6-Step Turbo + ComfyUI)",
+      "version": "v1.0.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/everworld-games/EverWorld-Omni/releases/tag/v1.0.0"
+    },
+    {
       "id": "repo:1509602952",
       "repository_id": "1509602952",
       "kind": "new",
@@ -5077,6 +5191,15 @@
       "url": "https://github.com/hdy117/video_generation"
     },
     {
+      "id": "repo:1505177674",
+      "repository_id": "1505177674",
+      "kind": "new",
+      "date": "2026-12-21T05:24:49Z",
+      "first_seen": "2026-12-25",
+      "title": "everworld-games/EverWorld-Omni",
+      "url": "https://github.com/everworld-games/EverWorld-Omni"
+    },
+    {
       "id": "repo:1505137644",
       "repository_id": "1505137644",
       "kind": "new",
@@ -5179,6 +5302,15 @@
       "first_seen": "2026-12-24",
       "title": "wissal3001/text-to-image-gan",
       "url": "https://github.com/wissal3001/text-to-image-gan"
+    },
+    {
+      "id": "repo:1503405993",
+      "repository_id": "1503405993",
+      "kind": "new",
+      "date": "2026-12-19T15:35:51Z",
+      "first_seen": "2026-12-25",
+      "title": "Stevebankz/vla-robotics-governance-assurance",
+      "url": "https://github.com/Stevebankz/vla-robotics-governance-assurance"
     },
     {
       "id": "repo:1503087718",

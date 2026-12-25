@@ -222,5 +222,188 @@
     "resource_checked_at": "2026-12-24T07:31:11+00:00",
     "resource_status": "已检查作者摘要/备注",
     "summary_attempted_at": "2026-12-24T07:30:57+00:00"
+  },
+  "2612.40687": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.40687",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T03:09:51+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.39578": {
+    "project_url": "https://world-verse.github.io",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.39578",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.39578",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:09:52+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.35659": {
+    "project_url": "https://yangyangxu0.github.io/MemoryRoPE",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.35659",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.35659",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:09:53+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.40637": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.40637",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T03:09:54+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.40471": {
+    "project_url": "https://hoiworld4d.github.io/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.40471",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.40471",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:09:56+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.37306": {
+    "project_url": "https://ego4wrist.github.io/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.37306",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.37306",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:09:57+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.31825": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.31825",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T03:09:58+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.32054": {
+    "project_url": "https://hanbin92381.github.io/SwiftCam/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.32054",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.32054",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:09:59+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.29558": {
+    "project_url": "https://actionmeshv2.rsabathier.com",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.29558",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.29558",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:10:00+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.29812": {
+    "project_url": "https://c4rt-project.github.io",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.29812",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.29812",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:10:02+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.30758": {
+    "project_url": "https://wang-pengfei.github.io/WorldMirror3_page/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/Wang-pengfei/WorldMirror-3",
+    "code_status": "仓库存在 · 代码未确认",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.30758",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.30758",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://wang-pengfei.github.io/WorldMirror3_page/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/Wang-pengfei/WorldMirror-3",
+        "status": "仓库存在 · 代码未确认"
+      }
+    ],
+    "resource_checked_at": "2026-12-25T03:10:04+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
+  },
+  "2612.31894": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.31894",
+    "evidence": [],
+    "resource_checked_at": "2026-12-25T03:10:05+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-25T03:09:51+00:00"
   }
 }

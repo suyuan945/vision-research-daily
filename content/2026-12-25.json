@@ -1,0 +1,100 @@
+{
+  "title": "视觉研究日报：同步多视角4D重建与相机条件生成",
+  "summary": "本期优先选取具备明确同步多视角或相机条件证据的工作：Compact and Unified Feed-Forward 4D Gaussian Splatting 在静态同步多相机视频上做无位姿前馈4D重建；WorldVerse 与 MemoryRoPE 分别以相机位姿、射线位置编码和跨视角历史检索增强生成一致性；Inner PieceS 与 HOI-World 覆盖动态深度和手物交互4D生成；Ego4Wrist 利用重建几何与新视角渲染补足腕部视角监督。",
+  "tags": [
+    "同步多视角4D重建",
+    "相机条件生成",
+    "跨视角一致性",
+    "动态重建",
+    "4D生成",
+    "世界模型",
+    "具身视觉"
+  ],
+  "highlights": [
+    "Compact and Unified Feed-Forward 4D Gaussian Splatting 明确使用静态、同步多相机视频，直接输出紧凑4D高斯表示，是本日同步稀疏多视角动态重建的首要候选。",
+    "WorldVerse 统一相机控制与任意视角组织，并以点云或3DGS先验增强跨视角合成，可作为补视角监督相关生成工作。",
+    "MemoryRoPE 通过相机射线位置编码检索历史特征，针对相机轨迹遵从但重访区域外观漂移的问题提供跨视角一致性证据。",
+    "Inner PieceS 在不训练模型的前提下提高动态区域深度的时间一致性，可用于4D重建的几何优化；HOI-World 联合生成视频与4D点云，属于明确的4D生成。"
+  ],
+  "markdown": "## Compact and Unified Feed-Forward 4D Gaussian Splatting\n[arXiv](https://arxiv.org/abs/2612.40687)\n**方向：同步稀疏多视角动态重建 / 4D重建。** 该工作从未标定视频重建紧凑4D高斯表示，明确提出输入来自静态、同步相机；因此多机位与同步条件有来源支持，但具体相机数量、标定解析过程及稀疏程度未在摘要中核实。方法采用分块自回归、键值缓存中的参考与前一chunk记忆，以及按重建误差复用和新增高斯，以减少时空冗余并提升一致性。摘要称在PSNR上优于NoPo4D，但完整指标与代码状态未核实。适用于多视角动态采集、长序列前馈重建与实时渲染；限制是仍需探索极稀疏视角、非同步或移动相机输入。复现状态未核实。\n\n## WorldVerse: Any Views To Compose, One World To Traverse\n[arXiv](https://arxiv.org/abs/2612.39578)\n**方向：世界模型 / 相机条件生成。** 该工作统一离散、连续和混合视角布局，利用逐帧VAE潜变量与双向联合注意力解耦视角顺序，并用姿态等级位置编码支持轨迹平滑和重访记忆。统一3D渲染引导同时注入点云或3DGS先验、Plücker射线及纯相机训练信号，明确面向稀疏视角、连续轨迹与未见区域的跨视角一致性。它还给出4步自回归变体；但相机轨迹精度、跨视角定量结果及与真实稀疏多视角同步采集的对应关系需核验原文。适用于可相机控制的场景漫游与补视角合成；限制是生成一致性不等同于精确几何重建。代码状态未核实。\n\n## MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation\n[arXiv](https://arxiv.org/abs/2612.35659)\n**方向：可控生成 / 跨视角一致性。** 论文针对“遵循指定相机轨迹但重访区域外观改变”的问题，提出射线感知历史重注意机制，用固定深度相机射线旋转编码从干净历史特征检索外观证据，并以初始锚帧和近期帧组成有界因果集合。该机制直接服务跨视角外观一致性，可支持生成式补视角或作为几何优化的外观参考；摘要中的ViewBench结果细节未给出，定量幅度与消融需查原文。适用于相机轨迹可控的视频生成和场景重访；限制是依赖历史帧与深度/射线假设，且未报告多机位同步采集条件。代码状态未核实。\n\n## Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging\n[arXiv](https://arxiv.org/abs/2612.40637)\n**方向：动态重建 / 4D重建。** 该工作处理动态区域深度随时间抖动的问题，不训练新模型，而将运动内容分解为近似刚性的小块，结合预测深度与2D轨迹估计多帧对间刚体运动，再通过运动平均稳健聚合邻帧深度。作者报告在MPI Sintel等动态区域上使VGGT-Ω、MegaSaM和Depth Anything 3的一致性误差降低21–35%。输入为单目视频中的动态区域，未提供多机位同步或相机标定条件，相关设置未核实。适用于对现有前馈深度模型做后处理、为4D重建稳定动态几何；限制是依赖2D轨迹质量与分段刚性假设，非刚体形变仍可能受限。代码状态未核实。\n\n## HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction\n[arXiv](https://arxiv.org/abs/2612.40471)\n**方向：4D生成 / 三维几何。** 该方法扩展预训练潜视频扩散模型，加入点云潜分支，在同一潜空间联合去噪视频与几何。几何采用规范化4D点云，每点携带当前位置、首帧位置及手/物身份标记，从而同时输出随时间变化的RGB内容与具时间对应关系的三维状态；后处理可恢复刚体物体运动与MANO手参数。摘要称接触一致性和穿插指标有所改善。输入与相机条件未说明，是否支持任意跨视角一致生成未核实。适用于手物交互预测、动画资产与几何感知视频生成；限制是点云生成精度、遮挡区域与跨视角一致性需结合原文验证。代码状态未核实。\n\n## Ego4Wrist: What the Wrist Sees from Egocentric Videos\n[arXiv](https://arxiv.org/abs/2612.37306)\n**方向：具身视觉 / 新视角生成。** 该工作从头部第一视角视频合成腕部视角视频，以补足机器人操作学习数据；生成条件包括输入自我中心视频、从目标腕部位姿渲染的重建场景几何，以及手物交互线索，并引入几何感知4D旋转位置嵌入融合两视角对应关系。其重建几何渲染提供明确的视角条件，但相机标定、内参来源、是否多机位同步及遮挡区域补全精度均未在摘要中核实。适用于机器人策略训练的数据增强与跨视角监督；限制是生成视频仍可能出现细粒度交互伪影。代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.40687",
+      "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting",
+      "summary": "4D Gaussian Splatting (4DGS) enables high-fidelity reconstruction and real-time rendering of dynamic scenes. Despite advances in feed-forward methods that avoid costly per-scene optimization, producing compact, spatiotemporally consistent representations of long multi-view sequences remains challenging. We present a pose-free, feed-forward framework that reconstructs a unified, compact 4D Gaussian representation from unposed videos captured by static, synchronized cameras. First, we introduce an autoregressive reconstruction scheme that combines efficient chunk-wise processing with reference and previous-chunk memories maintained in a key--value (KV) cache. These memories promote spatial and temporal consistency without the computational overhead of global attention across the entire sequence. Second, inspired by the predict-and-correct principle of video compression, we reuse previously reconstructed Gaussians and allocate new ones only where reconstruction errors indicate they are needed, reducing redundancy within and across chunks. Applying this strategy during autoregressive training encourages Gaussians to persist across chunks. Our method achieves higher PSNR than NoPo4D wit",
+      "url": "https://arxiv.org/abs/2612.40687",
+      "published": "2026-12-24T09:47:39Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "高斯渲染",
+        "三维几何"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for s",
+      "url": "https://arxiv.org/abs/2612.39578",
+      "published": "2026-12-23T17:32:44Z",
+      "topics": [
+        "世界模型",
+        "高斯渲染",
+        "三维几何"
+      ],
+      "comments": "Project Page: https://world-verse.github.io"
+    },
+    {
+      "id": "2612.35659",
+      "title": "MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation",
+      "summary": "Recent advances in camera-controlled video generation enable synthesis along prescribed camera trajectories. However, adherence to camera motion does not ensure scene consistency: previously observed regions may change in appearance when revisited. We hypothesize that implicit history reuse contributes to this limitation, since geometric encoding establishes cross-view compatibility without explicitly determining how historical appearance should inform current-frame denoising. To address this gap, we propose ray-aware history re-attention, which retrieves clean historical features for noisy-frame queries using fixed-depth camera-ray rotary encoding. A bounded causal set combines an initial anchor with recent frames, providing long-range appearance references and short-range temporal context. This independently normalized history read makes appearance evidence directly available to the denoising process without requiring explicit pixel correspondences. We instantiate the mechanism as \\method{} within causal video flow-matching models, introducing noisy-branch residual updates during teacher-forced training while preserving the backbone self-attention pathway. On ViewBench, \\method{}",
+      "url": "https://arxiv.org/abs/2612.35659",
+      "published": "2026-12-21T19:01:10Z",
+      "topics": [
+        "视频生成",
+        "可控生成"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.40637",
+      "title": "Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging",
+      "summary": "Applications such as 4D reconstruction and robotics require temporally consistent depth, especially on moving objects. Learning such depth, however, demands real-world 4D ground truth, which is hard to collect. As a result, existing methods remain inconsistent on moving content: feed-forward models produce fluctuating depth, while optimization-based methods stabilize mainly static backgrounds, leaving dynamic regions largely unconstrained. We present Inner PieceS (IPS), a training-free, model-agnostic method that decomposes moving content into small pieces that move approximately rigidly. For each piece, IPS combines predicted depth with 2D tracks to estimate rigid motions between many frame pairs, makes these motions consistent via motion averaging, and uses them to robustly aggregate the depth that neighboring frames predict for each point. To measure temporal consistency, we compare predicted and ground-truth 3D displacements along point tracks, normalized by depth so that the error is unitless, which captures errors that per-frame depth metrics overlook. Applied to VGGT-$Ω$, MegaSaM, and Depth Anything 3, IPS reduces consistency error in dynamic regions by 21--35\\% on MPI Sinte",
+      "url": "https://arxiv.org/abs/2612.40637",
+      "published": "2026-12-24T09:11:18Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "几何基础模型"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.40471",
+      "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+      "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration ov",
+      "url": "https://arxiv.org/abs/2612.40471",
+      "published": "2026-12-24T07:21:20Z",
+      "topics": [
+        "视频生成",
+        "三维几何"
+      ],
+      "comments": "16 pages, 11 figures, including supplementary material. Project page: https://hoiworld4d.github.io/"
+    },
+    {
+      "id": "2612.37306",
+      "title": "Ego4Wrist: What the Wrist Sees from Egocentric Videos",
+      "summary": "Wrist-mounted observations provide detailed visual information about hand-object interactions and are widely used in robot manipulation policies. However, despite the growing availability of human egocentric videos for manipulation learning, most are captured from head-mounted cameras, leaving wrist-view videos comparatively scarce. To address this gap, we propose Ego4Wrist, a framework that leverages head-mounted egocentric recordings for human wrist-view video synthesis, enabling existing datasets to serve as an additional source of wrist-view training data for robot learning. Ego4Wrist adapts a pretrained video diffusion model by jointly conditioning generation on the input egocentric video, reconstructed scene geometry rendered from the target wrist viewpoint, and hand-object interaction cues. To handle the substantial viewpoint change, we introduce a geometry-aware 4D rotary position embedding that incorporates spatial correspondences between the egocentric and wrist views. Experiments demonstrate that Ego4Wrist generates high-fidelity wrist-view videos that preserve fine-grained hand-object interactions. Furthermore, we find that augmenting robot policy training with the gene",
+      "url": "https://arxiv.org/abs/2612.37306",
+      "published": "2026-12-22T15:33:30Z",
+      "topics": [
+        "视频生成",
+        "三维几何"
+      ],
+      "comments": "Project page: https://ego4wrist.github.io/"
+    }
+  ],
+  "date": "2026-12-25",
+  "kind": "自动生成 · 网页日报"
+}

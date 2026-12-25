@@ -1,5 +1,149 @@
 [
   {
+    "id": "2612.40687",
+    "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.40687",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "digests": [
+      "2026-12-25"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "高斯渲染",
+      "三维几何"
+    ],
+    "abstract": "4D Gaussian Splatting (4DGS) enables high-fidelity reconstruction and real-time rendering of dynamic scenes. Despite advances in feed-forward methods that avoid costly per-scene optimization, producing compact, spatiotemporally consistent representations of long multi-view sequences remains challenging. We present a pose-free, feed-forward framework that reconstructs a unified, compact 4D Gaussian representation from unposed videos captured by static, synchronized cameras. First, we introduce an autoregressive reconstruction scheme that combines efficient chunk-wise processing with reference and previous-chunk memories maintained in a key--value (KV) cache. These memories promote spatial and temporal consistency without the computational overhead of global attention across the entire sequence. Second, inspired by the predict-and-correct principle of video compression, we reuse previously reconstructed Gaussians and allocate new ones only where reconstruction errors indicate they are needed, reducing redundancy within and across chunks. Applying this strategy during autoregressive training encourages Gaussians to persist across chunks. Our method achieves higher PSNR than NoPo4D wit",
+    "published": "2026-12-24T09:47:39Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:51+00:00"
+  },
+  {
+    "id": "2612.40637",
+    "title": "Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging",
+    "url": "https://arxiv.org/abs/2612.40637",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "digests": [
+      "2026-12-25"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "几何基础模型"
+    ],
+    "abstract": "Applications such as 4D reconstruction and robotics require temporally consistent depth, especially on moving objects. Learning such depth, however, demands real-world 4D ground truth, which is hard to collect. As a result, existing methods remain inconsistent on moving content: feed-forward models produce fluctuating depth, while optimization-based methods stabilize mainly static backgrounds, leaving dynamic regions largely unconstrained. We present Inner PieceS (IPS), a training-free, model-agnostic method that decomposes moving content into small pieces that move approximately rigidly. For each piece, IPS combines predicted depth with 2D tracks to estimate rigid motions between many frame pairs, makes these motions consistent via motion averaging, and uses them to robustly aggregate the depth that neighboring frames predict for each point. To measure temporal consistency, we compare predicted and ground-truth 3D displacements along point tracks, normalized by depth so that the error is unitless, which captures errors that per-frame depth metrics overlook. Applied to VGGT-$Ω$, MegaSaM, and Depth Anything 3, IPS reduces consistency error in dynamic regions by 21--35\\% on MPI Sinte",
+    "published": "2026-12-24T09:11:18Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:54+00:00"
+  },
+  {
+    "id": "2612.40471",
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "url": "https://arxiv.org/abs/2612.40471",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "digests": [
+      "2026-12-25"
+    ],
+    "tags": [
+      "视频生成",
+      "三维几何"
+    ],
+    "abstract": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration ov",
+    "published": "2026-12-24T07:21:20Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://hoiworld4d.github.io/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:56+00:00"
+  },
+  {
+    "id": "2612.39578",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "url": "https://arxiv.org/abs/2612.39578",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "digests": [
+      "2026-12-25"
+    ],
+    "tags": [
+      "世界模型",
+      "高斯渲染",
+      "三维几何"
+    ],
+    "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for s",
+    "published": "2026-12-23T17:32:44Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://world-verse.github.io",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:52+00:00"
+  },
+  {
+    "id": "2612.37306",
+    "title": "Ego4Wrist: What the Wrist Sees from Egocentric Videos",
+    "url": "https://arxiv.org/abs/2612.37306",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "digests": [
+      "2026-12-25"
+    ],
+    "tags": [
+      "视频生成",
+      "三维几何"
+    ],
+    "abstract": "Wrist-mounted observations provide detailed visual information about hand-object interactions and are widely used in robot manipulation policies. However, despite the growing availability of human egocentric videos for manipulation learning, most are captured from head-mounted cameras, leaving wrist-view videos comparatively scarce. To address this gap, we propose Ego4Wrist, a framework that leverages head-mounted egocentric recordings for human wrist-view video synthesis, enabling existing datasets to serve as an additional source of wrist-view training data for robot learning. Ego4Wrist adapts a pretrained video diffusion model by jointly conditioning generation on the input egocentric video, reconstructed scene geometry rendered from the target wrist viewpoint, and hand-object interaction cues. To handle the substantial viewpoint change, we introduce a geometry-aware 4D rotary position embedding that incorporates spatial correspondences between the egocentric and wrist views. Experiments demonstrate that Ego4Wrist generates high-fidelity wrist-view videos that preserve fine-grained hand-object interactions. Furthermore, we find that augmenting robot policy training with the gene",
+    "published": "2026-12-22T15:33:30Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://ego4wrist.github.io/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:57+00:00"
+  },
+  {
+    "id": "2612.35659",
+    "title": "MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation",
+    "url": "https://arxiv.org/abs/2612.35659",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "digests": [
+      "2026-12-25"
+    ],
+    "tags": [
+      "视频生成",
+      "可控生成"
+    ],
+    "abstract": "Recent advances in camera-controlled video generation enable synthesis along prescribed camera trajectories. However, adherence to camera motion does not ensure scene consistency: previously observed regions may change in appearance when revisited. We hypothesize that implicit history reuse contributes to this limitation, since geometric encoding establishes cross-view compatibility without explicitly determining how historical appearance should inform current-frame denoising. To address this gap, we propose ray-aware history re-attention, which retrieves clean historical features for noisy-frame queries using fixed-depth camera-ray rotary encoding. A bounded causal set combines an initial anchor with recent frames, providing long-range appearance references and short-range temporal context. This independently normalized history read makes appearance evidence directly available to the denoising process without requiring explicit pixel correspondences. We instantiate the mechanism as \\method{} within causal video flow-matching models, introducing noisy-branch residual updates during teacher-forced training while preserving the backbone self-attention pathway. On ViewBench, \\method{}",
+    "published": "2026-12-21T19:01:10Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://yangyangxu0.github.io/MemoryRoPE",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "链接待核实",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:53+00:00"
+  },
+  {
     "id": "2612.38768",
     "title": "SNAP4D: Dual Surface and Appearance Representation for Online 4D Non-rigid Reconstruction from an RGB-D Camera",
     "url": "https://arxiv.org/abs/2612.38768",
@@ -308,7 +452,12 @@
     "published": "2026-12-19T08:39:58Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://hanbin92381.github.io/SwiftCam/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:59+00:00"
   },
   {
     "id": "2612.31894",
@@ -326,7 +475,10 @@
     "published": "2026-12-19T03:32:52Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:10:05+00:00"
   },
   {
     "id": "2612.31825",
@@ -347,7 +499,10 @@
     "published": "2026-12-19T01:32:46Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:09:58+00:00"
   },
   {
     "id": "2612.30758",
@@ -365,8 +520,14 @@
     "abstract": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth predictions, patch tokens are lifted into a shared 3D space and attend to local 3D neighbors across views, making patch-to-patch attention linear in the number of views. This design substantially cuts memory and compute without losing accuracy, enabling training with higher-resolution images and more views per scene under the same budget. We further leverage unlabeled internet videos via asymmetri",
     "published": "2026-12-18T13:37:53Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实"
+    "code_url": "https://github.com/Wang-pengfei/WorldMirror-3",
+    "code_status": "仓库存在 · 代码未确认",
+    "project_url": "https://wang-pengfei.github.io/WorldMirror3_page/",
+    "github_url": "https://github.com/Wang-pengfei/WorldMirror-3",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:10:04+00:00"
   },
   {
     "id": "2612.29812",
@@ -386,7 +547,12 @@
     "published": "2026-12-18T00:20:35Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://c4rt-project.github.io",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:10:02+00:00"
   },
   {
     "id": "2612.29558",
@@ -405,7 +571,12 @@
     "published": "2026-12-17T19:07:55Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://actionmeshv2.rsabathier.com",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-25T03:10:00+00:00"
   },
   {
     "id": "2612.29445",
