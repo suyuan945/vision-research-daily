@@ -10,7 +10,7 @@
 - 论文库：以 arXiv ID 去重的静态论文索引，支持标题、摘要、ID 和研究方向过滤
 - 我的收藏：一键收藏、取消收藏，研究状态（待读、精读中、待复现、已完成）
 - JSON 导入/导出：收藏默认只保存在当前浏览器 localStorage，不自动云同步；导入将按论文 ID 覆盖同 ID 状态
-- AI 解读：复制带论文链接、研究偏好和复现实验清单的 ChatGPT 研究问题；再由使用者自行打开 ChatGPT 粘贴提问
+- AI 解读：复制带论文链接和技术标签的五部分 ChatGPT 技术解读问题，重点分析核心方法与创新，并核实实验、适用性和开源状态；再由使用者自行打开 ChatGPT 粘贴提问
 - 历史日报：原有12期摘要和未来自动生成日报，保留旧链接 `issues/YYYY-MM-DD.html`
 
 ## 技术结构
@@ -66,5 +66,5 @@ python -m http.server 8000
 - GitHub 公开非 fork 仓库检查文件树中是否有代码及许可证标识；Hugging Face 检查模型文件名及 gated/private 状态；Space 检查存在性。代码可见不保证可运行，许可证标识不等同于法律许可审查，权重未下载，Demo 未实测。
 - 按 arXiv ID 写入 `content/paper-metadata/enrichment.json`（与原有日报分离）。每次优先处理新收录及尚未补齐的历史条目，资源成功检查约7天后重查，失败约24小时后重试。历史摘要不足时优先请求 arXiv 元数据。最多12篇/次，逐日补齐历史，不批量改写历史日报。
 - 页面列表、收藏、详情页均展示中文总结、存在的资源链接和核查状态；原英文摘要保留在详情页，中文总结加入搜索索引。没有缓存的条目仍显示原摘要。
-- 可本地执行 `python -m unittest discover -s tests -v` 与 `python scripts/build.py`；测试使用模拟响应，不耗费 API 额度。默认 Actions 增强步骤为可失败的独立步骤，超时12分钟。
+- 可本地执行 `python -m unittest discover -s tests -v`、`node --test tests/test_ai_prompt.cjs` 与 `python scripts/build.py`；测试使用模拟响应，不耗费 API 额度。默认 Actions 增强步骤为可失败的独立步骤，超时12分钟。
 

@@ -21,14 +21,15 @@
  function exportData(){const file=new Blob([JSON.stringify({...read(),exported_at:new Date().toISOString()},null,2)],{type:"application/json"});const url=URL.createObjectURL(file);const a=document.createElement("a");a.href=url;a.download="vision-research-favorites.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
  async function importData(file){if(!file||file.size>1024*1024)throw Error("备份文件不可超过1MB");const raw=JSON.parse(await file.text());if(raw.version!==2||!raw.papers||typeof raw.papers!=="object")throw Error("不是有效的V2收藏备份");const source=sanitize(raw);const target=read();target.papers={...target.papers,...source.papers};save(target);return Object.keys(source.papers).length}
  function aiPrompt(paper){
-  return "请深入解读以下研究论文（不要仅凭标题猜测内容，如有必要先阅读论文原文）：\n"
-  +"标题："+paper.title+"\narXiv："+paper.url+"\n"
-  +"目前归档日期："+(paper.first_seen||"未知")+"\n技术标签："+(paper.tags||[]).join("、")+"\n\n"
-  +"请按以下顺序分析：\n1. 任务定义、输入输出与方法整体架构；\n2. 核心创新和与相关工作的本质区别；\n3. 实验数据集、可证实的定量指标、失败案例；\n"
-  +"4. 根据论文方向分析适用性：视频生成关注时序一致性与长度，世界模型关注交互与状态持续，可控生成关注控制精度，三维视觉关注几何一致性与多机位支持；\n"
-  +"5. 代码、权重、数据开源状态，复现步骤、算力与显存评估；\n"
-  +"6. 基于8张NVIDIA H20制定最小验证实验，明确预期风险。\n"
-  +"请标明原文依据和技术推断，未知信息明确写未知，不要编造任何数字、仓库或结论。";
+  return "请深入解读以下研究论文：\n标题："+paper.title+"\narXiv："+paper.url+"\n技术标签："+(paper.tags||[]).join("、")+"\n\n"
+  +"请优先阅读论文原文、方法框架图及关键实验，不要仅依据标题或摘要推测内容；若无法获得原文，请明确说明核实范围。\n\n"
+  +"按照以下结构进行中文技术解读：\n"
+  +"1. 论文概述：核心问题、研究动机、任务定义、输入输出及基本假设。\n"
+  +"2. 核心方法与创新（重点）：梳理整体 Pipeline、关键模块及数据流；解释技术原理、训练与推理机制及设计动机；对比相关代表性工作，分析本质区别与创新价值。必要时结合公式、框架图或伪代码。\n"
+  +"3. 实验结果与局限：总结主要数据集、关键定量指标、Baseline 对比与重要消融结论，说明实际收益、失败场景和局限性。\n"
+  +"4. 技术价值与适用性：根据论文方向选择相关维度，分析关键能力、适用条件、技术瓶颈、工程价值及可迁移的设计。例如：三维重建关注几何一致性、稀疏视角与位姿依赖；动态重建关注时序一致性、多机位与长序列；视频生成关注时序一致性、长度与真实信息保留；多视角生成关注跨视角一致性与相机控制；世界模型关注交互、状态持续与空间记忆；可控生成关注控制精度与几何约束。\n"
+  +"5. 开源与使用情况：核实项目主页、代码、模型权重、数据及在线 Demo 的开放状态，提供有效链接；说明是否支持自有数据推理及已知的运行门槛。\n\n"
+  +"要求：重点展开核心方法，其他部分简明扼要；根据论文复杂度调整篇幅，不强行覆盖无关内容。区分论文明确结论与技术推断，关键结论注明原文章节、图表或公式依据。无法核实的信息明确标注未知，不编造数字、链接或结论。";
  }
  async function copyPrompt(paper){
   const value=aiPrompt(paper);
