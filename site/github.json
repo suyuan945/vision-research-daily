@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-25T20:59:11+08:00",
+  "checked_at": "2026-12-26T10:55:21+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -1315,6 +1315,20 @@
       "license_name": "Apache License 2.0",
       "topics": [
         "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1505140673",
+      "name": "EvoPhys-AI/PhyStory",
+      "url": "https://github.com/EvoPhys-AI/PhyStory",
+      "description": "PhyStory: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+      "created_at": "2026-12-21T04:36:25Z",
+      "first_seen": "2026-12-26",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "世界模型"
       ],
       "paper_ids": []
     },
@@ -2638,6 +2652,34 @@
       "paper_ids": []
     },
     {
+      "id": "1511953097",
+      "name": "mamuncseru/Embodied-Vision-Language-Action-Agent",
+      "url": "https://github.com/mamuncseru/Embodied-Vision-Language-Action-Agent",
+      "description": "A perceive–plan–act robot agent (vision model, LLM planner, low-level motor actions) that traces every failed episode back to either perception or planning.",
+      "created_at": "2026-12-26T00:34:05Z",
+      "first_seen": "2026-12-26",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1511399632",
+      "name": "ManoRanjith-04/Text-to-Image-Genration",
+      "url": "https://github.com/ManoRanjith-04/Text-to-Image-Genration",
+      "description": "This project presents an integrated text-to-image generation system combining a pretrained Stable Diffusion v1.5 model adapted with a custom Flower LoRA, conditional Generative Adversarial Networks (cGANs) for simple geometric shapes, transformer-based text preprocessing and embedding generation, attention mechanisms.",
+      "created_at": "2026-12-25T13:19:53Z",
+      "first_seen": "2026-12-26",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1496086515",
       "name": "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide",
       "url": "https://github.com/MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide",
@@ -2795,6 +2837,24 @@
         "视频生成"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1508525603",
+      "name": "nagara214/video-editing-as-coding",
+      "url": "https://github.com/nagara214/video-editing-as-coding",
+      "description": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs (arXiv:2612.39604)",
+      "created_at": "2026-12-23T10:58:12Z",
+      "first_seen": "2026-12-26",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": [
+        "2610.28630",
+        "2611.22464",
+        "2612.39604"
+      ]
     },
     {
       "id": "1469678505",
@@ -4685,6 +4745,20 @@
       "paper_ids": []
     },
     {
+      "id": "1511212525",
+      "name": "Zanue/Dropout-Forcing",
+      "url": "https://github.com/Zanue/Dropout-Forcing",
+      "description": "[ICLR2027] Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "created_at": "2026-12-25T09:51:04Z",
+      "first_seen": "2026-12-26",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1456959703",
       "name": "zerokhong1/gs4d_viewer",
       "url": "https://github.com/zerokhong1/gs4d_viewer",
@@ -4883,6 +4957,57 @@
   ],
   "events": [
     {
+      "id": "repo:1511953097",
+      "repository_id": "1511953097",
+      "kind": "new",
+      "date": "2026-12-26T00:34:05Z",
+      "first_seen": "2026-12-26",
+      "title": "mamuncseru/Embodied-Vision-Language-Action-Agent",
+      "url": "https://github.com/mamuncseru/Embodied-Vision-Language-Action-Agent"
+    },
+    {
+      "id": "release:497715670",
+      "repository_id": "1504220028",
+      "kind": "release",
+      "date": "2026-12-25T20:53:56Z",
+      "first_seen": "2026-12-26",
+      "title": "Tomada 0.7.1 Nightly",
+      "version": "v0.7.1",
+      "prerelease": true,
+      "weights": [],
+      "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.7.1"
+    },
+    {
+      "id": "release:497527934",
+      "repository_id": "1504220028",
+      "kind": "release",
+      "date": "2026-12-25T16:56:25Z",
+      "first_seen": "2026-12-26",
+      "title": "Tomada 0.7.0 Nightly",
+      "version": "v0.7.0",
+      "prerelease": true,
+      "weights": [],
+      "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.7.0"
+    },
+    {
+      "id": "repo:1511399632",
+      "repository_id": "1511399632",
+      "kind": "new",
+      "date": "2026-12-25T13:19:53Z",
+      "first_seen": "2026-12-26",
+      "title": "ManoRanjith-04/Text-to-Image-Genration",
+      "url": "https://github.com/ManoRanjith-04/Text-to-Image-Genration"
+    },
+    {
+      "id": "repo:1511212525",
+      "repository_id": "1511212525",
+      "kind": "new",
+      "date": "2026-12-25T09:51:04Z",
+      "first_seen": "2026-12-26",
+      "title": "Zanue/Dropout-Forcing",
+      "url": "https://github.com/Zanue/Dropout-Forcing"
+    },
+    {
       "id": "release:496096679",
       "repository_id": "1504220028",
       "kind": "release",
@@ -5019,6 +5144,15 @@
       "first_seen": "2026-12-24",
       "title": "Li-ailun/Li-ailun",
       "url": "https://github.com/Li-ailun/Li-ailun"
+    },
+    {
+      "id": "repo:1508525603",
+      "repository_id": "1508525603",
+      "kind": "new",
+      "date": "2026-12-23T10:58:12Z",
+      "first_seen": "2026-12-26",
+      "title": "nagara214/video-editing-as-coding",
+      "url": "https://github.com/nagara214/video-editing-as-coding"
     },
     {
       "id": "release:494291782",
@@ -5247,6 +5381,15 @@
       "first_seen": "2026-12-25",
       "title": "everworld-games/EverWorld-Omni",
       "url": "https://github.com/everworld-games/EverWorld-Omni"
+    },
+    {
+      "id": "repo:1505140673",
+      "repository_id": "1505140673",
+      "kind": "new",
+      "date": "2026-12-21T04:36:25Z",
+      "first_seen": "2026-12-26",
+      "title": "EvoPhys-AI/PhyStory",
+      "url": "https://github.com/EvoPhys-AI/PhyStory"
     },
     {
       "id": "repo:1505137644",

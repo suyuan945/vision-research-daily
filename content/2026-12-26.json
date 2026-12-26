@@ -1,0 +1,87 @@
+{
+  "title": "视觉研究日报：4D动态重建与跨视角生成证据优先",
+  "summary": "本期聚焦视觉研究，优先保留具有明确同步多视角或跨视角几何证据的工作，覆盖4D重建、动态高斯、可控视频生成、三维几何基础模型与具身视觉。近期记录中未发现明确描述同步稀疏多视角动态重建的高相关论文，因此未强行选入；4D重建部分按现有证据筛选并标注相机与同步条件。",
+  "tags": [
+    "4D重建",
+    "动态重建",
+    "高斯渲染",
+    "视频生成",
+    "可控生成",
+    "三维几何",
+    "几何基础模型",
+    "多模态与具身视觉"
+  ],
+  "highlights": [
+    "SIFT-4D以真实视频伪标签选择性迁移实现前馈4D重建与跟踪，属真实视频适配而非同步多视角采集系统。",
+    "MoDo用雷达多普勒补齐单目动态高斯中沿视线方向缺失的速度证据，因果预测误差显著下降。",
+    "Swivel从三维基础模型自动提取6-DoF运动监督，支持视频生成中的旋转感知可控运动。",
+    "GeoPlan将几何基础模型直接改造为轨迹规划器，利用跨帧位姿预测与自蒸馏。",
+    "CodecSplat利用视频编码运动矢量实现在线多视角动态高斯更新，但来源未核实同步与标定细节。"
+  ],
+  "markdown": "## SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos\n[arXiv](https://arxiv.org/abs/2612.40950)\n**研究问题**：前馈4D重建模型多在合成数据上扩展，迁移到真实视频时，视觉基础模型提供的伪标签存在噪声、冗余与几何/运动监督不均衡。**方法**：SIFT-4D用运动感知过滤与监督，并以轻量策略结合验证奖励，动态调节真实数据贡献，形成数据利用与模型性能闭环。**证据与差异**：来源报告世界坐标跟踪端点误差降低47（原文未给单位与完整对比表，数值需查全文核实），相比固定混合或全量迁移更适合噪声伪标签场景。**适用场景**：真实视频的前馈4D重建与点跟踪数据增强。**限制与复现**：属单目真实视频知识迁移，未给出多机位同步采集流程；代码状态未核实。\n\n## Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes\n[arXiv](https://arxiv.org/abs/2612.40339)\n**研究问题**：动态高斯在驾驶场景可重渲染高PSNR，但车辆运动速度可能严重低估；单目沿视线方向运动不可观，帧间插值又掩盖位置误差。**方法**：MoDo用激光雷达轨迹与雷达多普勒融合初始化车辆实例速度，并以实例门控多普勒损失约束训练；采用3秒历史外推1.9秒的因果评估。**证据与差异**：来源称在20个测试场景上，相对无雷达同实例训练，1–2秒预测误差减半；这直接暴露并修正了渲染保真与实际运动不一致的问题。**适用场景**：驾驶场景动态高斯重建、运动评估与仿真。**限制与复现**：依赖LiDAR与车载雷达，非纯视觉；来源未说明多机位同步细节，代码状态未核实。\n\n## Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos\n[arXiv](https://arxiv.org/abs/2612.36404)\n**研究问题**：视频运动控制需显式平移与6-DoF旋转，但真实视频缺少逐帧位姿监督，依赖仿真会带来域偏移。**方法**：利用三维基础模型输出自动提出刚性部件并测量6-DoF轨迹，构造真实视频监督语料；以屏幕空间旋转立方体为条件训练视频扩散，支持图生视频与修复式编辑。**证据与差异**：来源报告其6-DoF跟随优于先前运动控制，并在720p生成质量上领先；相较仅平移或2D控制，提供更明确的旋转条件。**适用场景**：可控视频生成与视频编辑中的物体运动操控。**限制与复现**：依赖三维基础模型的部件分解质量；未提供多视角一致性定量证据，代码状态未核实。\n\n## GeoPlan: Geometric Foundation Model as a Planner\n[arXiv](https://arxiv.org/abs/2612.41410)\n**研究问题**：能否复用几何基础模型的跨帧处理与相机位姿预测能力直接规划轨迹，而非增加独立规划头。**方法**：在VGGT-Ω中引入可学习提示作为未来帧占位符，预测对应相机位姿并恢复尺度与坐标变换；利用对重建结果的特权自蒸馏，并支持无位姿野外驾驶视频预训练。**证据与差异**：来源报告在开环与闭环基准上具有竞争力、标签效率高且随视频预训练数据扩展；核心差异是把几何基础模型直接改写为规划器。**适用场景**：驾驶轨迹规划与利用无标定视频的预训练。**限制与复现**：依赖基础模型位姿预测，提示位姿到轨迹的尺度恢复仍需验证；代码状态未核实。\n\n## CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting\n[arXiv](https://arxiv.org/abs/2612.35100)\n**研究问题**：在线动态高斯重建需逐帧决定更新哪些高斯、如何运动及如何致密化，而多视角视频通常以压缩码流传输。**方法**：将编解码器记录的预测误差、编码模式、运动矢量与参考关系转成三维高斯更新；采用编解码证据驱动分配、多视角验证运动初始化与参考感知致密化。**证据与差异**：相较随机或启发式更新，直接利用码流中已有运动线索，并显式拒绝几何不一致视角；来源给出在线性能但摘要未含完整同步条件。**适用场景**：多视角视频流上的在线动态场景重建。**限制与复现**：多视角采集的相机标定、同步方式与帧率未在来源说明，标注为**未核实**；代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.40950",
+      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+      "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model's evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47",
+      "url": "https://arxiv.org/abs/2612.40950",
+      "published": "2026-12-24T13:08:55Z",
+      "topics": [
+        "动态重建",
+        "4D 重建"
+      ],
+      "comments": "14 pages, 8 figures"
+    },
+    {
+      "id": "2612.40339",
+      "title": "Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes",
+      "summary": "Dynamic Gaussian splatting reconstructs driving scenes that re-render convincingly, yet the reconstructed vehicles do not necessarily move correctly. On OmniHD-Scenes, three recent self-supervised methods achieve up to 29.9 dB PSNR on held-out frames while moving vehicles at only 1-17% of the ground-truth speed. The error remains hidden because a monocular camera can barely observe motion along its line of sight and held-out frames lie between training frames, which bound the position error. We evaluate motion causally: a reconstruction built from 3 s of history must extrapolate the next 1.9 s, so velocity errors become position errors that images cannot hide. This exposes a second problem: even for rigid vehicle instances started from a LiDAR-track velocity, photometric training makes this velocity unreliable at the last training frame. Automotive radar measures the missing line-of-sight component through Doppler. MoDo (Motion from Doppler) initializes each instance from a velocity fused from the LiDAR track and Doppler and keeps it in training with an instance-gated Doppler loss. On 20 test scenes, MoDo halves the 1-2 s forecast error of the same instances trained without radar. ",
+      "url": "https://arxiv.org/abs/2612.40339",
+      "published": "2026-12-24T05:22:03Z",
+      "topics": [
+        "动态重建",
+        "高斯渲染"
+      ],
+      "comments": "36 pages, including supplementary material"
+    },
+    {
+      "id": "2612.36404",
+      "title": "Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos",
+      "summary": "Motion control for video generation prescribes the translation and the rotation of the content of a clip. Training a model to follow an explicit rotation requires per-frame six-degree-of-freedom supervision that real footage does not provide. Prior work therefore relies on simulation or robotics data, but this introduces a domain shift for general motion editing. We present Swivel, a framework that learns 6-DoF video motion control from real-world video alone. It builds on an observation about 3D foundation models: from their outputs alone, the rigid parts of a clip can be proposed automatically and the 6-DoF motion of each part can be measured without any human marking, which turns ordinary footage into a large corpus of clips paired with 6-DoF trajectories. We then train a video diffusion model on this corpus for sparse but precise 6-DoF control, with rotating cubes in screen space as the condition signal, and the model supports both image-to-video generation and inpainting-based video editing. Results show that Swivel follows the 6-DoF motion signals more closely than prior motion controls and generates higher-quality videos at 720p than the baselines, and human evaluation shows",
+      "url": "https://arxiv.org/abs/2612.36404",
+      "published": "2026-12-22T06:49:43Z",
+      "topics": [
+        "视频生成",
+        "可控生成"
+      ],
+      "comments": "ICLR 2027. Project page: https://eyeline-labs.github.io/Swivel"
+    },
+    {
+      "id": "2612.41410",
+      "title": "GeoPlan: Geometric Foundation Model as a Planner",
+      "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables privileged self-distillation from its reconstructions of future frames, improving planning and enabling pre-training on unposed in-the-wild driving videos. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.",
+      "url": "https://arxiv.org/abs/2612.41410",
+      "published": "2026-12-24T18:44:36Z",
+      "topics": [
+        "三维几何",
+        "几何基础模型"
+      ],
+      "comments": "Project page: https://tzmhuang.github.io/geoplan/"
+    },
+    {
+      "id": "2612.35100",
+      "title": "CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting",
+      "summary": "Online dynamic scene reconstruction updates a 3D Gaussian scene frame by frame from multi-view videos under a tight per-frame time budget. At each frame, it must decide which Gaussians to update, how existing Gaussians move, and how new Gaussians are initialized. We observe that video codecs already answer these questions in 2D: when compressing a frame, a codec records which blocks cannot be predicted from earlier frames, where each block moved from, and which earlier content it refers to. Since multi-view videos are usually transmitted in compressed form, this information is available at decoding time with almost no extra computation. We present CodecSplat, which turns these codec records into 3D Gaussian updates through three contributions: (1) codec-evidence-driven update allocation, which uses prediction errors and coding modes to select Gaussians in regions that earlier frames cannot explain; (2) multi-view verified motion initialization, which combines per-view codec motion vectors into reliable 3D Gaussian displacements and rejects geometrically inconsistent views; and (3) codec reference-aware densification, which follows codec references to earlier Gaussians and initializ",
+      "url": "https://arxiv.org/abs/2612.35100",
+      "published": "2026-12-21T16:08:04Z",
+      "topics": [
+        "动态重建",
+        "高斯渲染",
+        "三维几何"
+      ],
+      "comments": ""
+    }
+  ],
+  "date": "2026-12-26",
+  "kind": "自动生成 · 网页日报"
+}
