@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-26T10:55:21+08:00",
+  "checked_at": "2026-12-27T10:29:22+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -2842,7 +2842,7 @@
       "id": "1508525603",
       "name": "nagara214/video-editing-as-coding",
       "url": "https://github.com/nagara214/video-editing-as-coding",
-      "description": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs (arXiv:2612.39604)",
+      "description": "Edit real videos by writing Blender 3D scene code with any Coding Agent (Claude Code, Codex, Antigravity, DSH, Gemini, Cursor) — Skill, MCP & CLI (arXiv:2612.39604)",
       "created_at": "2026-12-23T10:58:12Z",
       "first_seen": "2026-12-26",
       "license": "NOASSERTION",
@@ -3506,6 +3506,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1510126621",
+      "name": "ros47/Mini-3DGS",
+      "url": "https://github.com/ros47/Mini-3DGS",
+      "description": "A compact, differentiable 3D Gaussian Splatting renderer",
+      "created_at": "2026-12-24T13:01:30Z",
+      "first_seen": "2026-12-27",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
       ],
       "paper_ids": []
     },
@@ -4835,6 +4849,20 @@
       ]
     },
     {
+      "id": "1510080775",
+      "name": "ZhengXunzhi/SIFT-4D",
+      "url": "https://github.com/ZhengXunzhi/SIFT-4D",
+      "description": "Official implementation of SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos.",
+      "created_at": "2026-12-24T12:19:35Z",
+      "first_seen": "2026-12-27",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1465247728",
       "name": "zhifeiji20/plush-contact-reconstruction",
       "url": "https://github.com/zhifeiji20/plush-contact-reconstruction",
@@ -4957,6 +4985,54 @@
   ],
   "events": [
     {
+      "id": "release:498965621",
+      "repository_id": "1504220028",
+      "kind": "release",
+      "date": "2026-12-26T23:24:09Z",
+      "first_seen": "2026-12-27",
+      "title": "Tomada 0.9.1 Nightly",
+      "version": "v0.9.1",
+      "prerelease": true,
+      "weights": [],
+      "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.9.1"
+    },
+    {
+      "id": "release:498825390",
+      "repository_id": "1504220028",
+      "kind": "release",
+      "date": "2026-12-26T20:29:36Z",
+      "first_seen": "2026-12-27",
+      "title": "Tomada 0.9.0 Nightly",
+      "version": "v0.9.0",
+      "prerelease": true,
+      "weights": [],
+      "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.9.0"
+    },
+    {
+      "id": "release:498575557",
+      "repository_id": "1504220028",
+      "kind": "release",
+      "date": "2026-12-26T15:50:41Z",
+      "first_seen": "2026-12-27",
+      "title": "Tomada 0.8.1 Nightly",
+      "version": "v0.8.1",
+      "prerelease": true,
+      "weights": [],
+      "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.8.1"
+    },
+    {
+      "id": "release:498359229",
+      "repository_id": "1504220028",
+      "kind": "release",
+      "date": "2026-12-26T11:54:00Z",
+      "first_seen": "2026-12-27",
+      "title": "Tomada 0.8.0 Nightly",
+      "version": "v0.8.0",
+      "prerelease": true,
+      "weights": [],
+      "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.8.0"
+    },
+    {
       "id": "repo:1511953097",
       "repository_id": "1511953097",
       "kind": "new",
@@ -5008,6 +5084,15 @@
       "url": "https://github.com/Zanue/Dropout-Forcing"
     },
     {
+      "id": "repo:1510126621",
+      "repository_id": "1510126621",
+      "kind": "new",
+      "date": "2026-12-24T13:01:30Z",
+      "first_seen": "2026-12-27",
+      "title": "ros47/Mini-3DGS",
+      "url": "https://github.com/ros47/Mini-3DGS"
+    },
+    {
       "id": "release:496096679",
       "repository_id": "1504220028",
       "kind": "release",
@@ -5018,6 +5103,15 @@
       "prerelease": true,
       "weights": [],
       "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.6.0"
+    },
+    {
+      "id": "repo:1510080775",
+      "repository_id": "1510080775",
+      "kind": "new",
+      "date": "2026-12-24T12:19:35Z",
+      "first_seen": "2026-12-27",
+      "title": "ZhengXunzhi/SIFT-4D",
+      "url": "https://github.com/ZhengXunzhi/SIFT-4D"
     },
     {
       "id": "release:495902364",

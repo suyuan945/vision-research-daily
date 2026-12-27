@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期从 2026-12-22 至 2026-12-24 的记录中选出 5 篇视觉研究重点论文，覆盖具身世界模型、4D 语义占据、动态重建、4D 高斯渲染与可控编辑。同步稀疏多视角动态重建与相机条件/跨视角一致性生成未检索到满足严格条件的 arXiv 记录，故不列出。"><title>视觉研究日报：具身世界模型、4D 重建与动态高斯渲染 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-27 / 自动生成 · 网页日报</div><h1>视觉研究日报：具身世界模型、4D 重建与动态高斯渲染</h1><p class="article-intro">本期从 2026-12-22 至 2026-12-24 的记录中选出 5 篇视觉研究重点论文，覆盖具身世界模型、4D 语义占据、动态重建、4D 高斯渲染与可控编辑。同步稀疏多视角动态重建与相机条件/跨视角一致性生成未检索到满足严格条件的 arXiv 记录，故不列出。</p><div class="tag-list"><span class="tag">世界模型</span><span class="tag">4D 重建</span><span class="tag">动态重建</span><span class="tag">4D GS</span><span class="tag">可控生成</span><span class="tag">具身视觉</span></div></div><article class="prose"><h2>具身世界模型与 4D 占据：VoxWAM</h2>
+<p><a href="https://arxiv.org/abs/2612.40194">arXiv</a></p>
+<p><strong>研究问题</strong>：机器人在多视角 RGB 下做动作规划时，现有世界动作模型多以视点索引的视频/深度预测为主，难以在固定工作空间坐标中表达被遮挡结构与让出的自由空间。</p>
+<p><strong>方法</strong>：VoxWAM 以 2 cm 度量 3D 语义占据场为工作空间表示，输入为<strong>已标定多视角 RGB</strong>、语言与本体感知，不使用硬件深度传感器；采用欧拉式状态转移与拉格朗日 3D 位移双监督，构建动作条件 4D 世界模型与共享 2D/3D 原型感知。</p>
+<p><strong>证据与差异</strong>：相比视点绑定的密度表达，该工作以视点不变的占据场统一感知与仿真；来源摘要仅给出机制描述，具体对比数字未在给定记录中完整列出，故不引用。</p>
+<p><strong>条件</strong>：多视角 RGB 与相机标定由输入明确给出；是否要求多机位时间同步、标定精度阈值在摘要中<strong>未核实</strong>。</p>
+<p><strong>适用场景</strong>：多视角机器人操作、无深度传感器的工作空间预测。<strong>限制</strong>：2 cm 体素网格对细粒度几何的分辨率有限；同步与标定条件未核实。</p>
+<hr />
+<p><strong>复现状态</strong>：项目页 <a href="https://yanty123.github.io/voxwam/">https://yanty123.github.io/voxwam/</a> ，代码未核实。</p>
+<h2>自我中心单目 4D 手物交互重建：HO4RT</h2>
+<p><a href="https://arxiv.org/abs/2612.32264">arXiv</a></p>
+<p><strong>研究问题</strong>：从自我中心视频恢复手-物交互表面的时间一致 3D 轨迹，存在单目深度歧义、手物相互遮挡、接触处运动分离等困难；通用 4D 点跟踪器独立解码查询点，未区分实体。</p>
+<p><strong>方法</strong>：HO4RT 为每个 3D 查询加入可学习的手/物体/背景嵌入，使同一解码器能对相邻但属于不同实体的点预测不同运动；再以两阶段细化——先采样目标帧图像证据，再用同实体邻接点的局部 SE(3) 运动基拟合校正，学习门控控制运动基修正强度。</p>
+<p><strong>证据与差异</strong>：相对逐点独立解码的通用跟踪器，该设计显式利用实体语义与邻域运动，针对遮挡下的点位置推断。具体指标数值在给定摘要中未完整给出，故不引用。</p>
+<p><strong>条件与限制</strong>：输入为<strong>单目</strong>自我中心视频；是否需相机标定、多视角同步，来源<strong>未说明（未核实）</strong>。摘要未给出数据规模与刷新率。</p>
+<p><strong>适用场景</strong>：自我中心手物操作分析、动作理解与下游重建。</p>
+<hr />
+<p><strong>复现状态</strong>：代码与许可状态未核实。</p>
+<h2>视频前馈按需 4D 高斯泼溅：On-Demand Feed-Forward 4DGS</h2>
+<p><a href="https://arxiv.org/abs/2612.32778">arXiv</a></p>
+<p><strong>研究问题</strong>：前馈式 4DGS 多产生逐像素、瞬态、线性运动的高斯，缺乏跨视频的持续非线性轨迹；持久化设计则引入时空冗余或缺乏场景自适应。</p>
+<p><strong>方法</strong>：从视频中以按需时空查询解码高斯轨迹，依据场景复杂度自适应查询。</p>
+<p><strong>证据与差异</strong>：来源称在八个标准基准上，先前模型平均 PSNR 为 18.7–24.5，本方法提升至 30.5。这是本批记录中唯一给出明确数值对比的 4D 生成/前馈类工作。</p>
+<p><strong>条件与限制</strong>：输入为视频，参数中是否含相机位姿与标定在记录中<strong>未说明</strong>；视频是否为同步多视角<strong>未核实</strong>，不满足“同步稀疏多视角”的严格证据要求。标准基准名称未逐一列出，泛化性需进一步核实。</p>
+<p><strong>适用场景</strong>：动态新视角合成的前馈推断、按场景复杂度分配高斯预算。</p>
+<hr />
+<p><strong>复现状态</strong>：代码未核实。</p>
+<h2>动态场景渐进式 4D 重建：Prog4DGS</h2>
+<p><a href="https://arxiv.org/abs/2612.33815">arXiv</a></p>
+<p><strong>研究问题</strong>：现有 4DGS 重建为固定速率表示，按需传输需为不同码率分别生成多个模型。</p>
+<p><strong>方法</strong>：后处理方法把预训练 4DGS 转为单一渐进表示，将高斯分解为紧凑基础层与连续增强层，以时空重要度引导分层，并用随机层级蒸馏对齐完整模型质量、便于渐进传输。</p>
+<p><strong>证据与差异</strong>：相对固定速率 4DGS，该工作提供多码率质量的灵活控制；机制差异明确，但相对重建质量的数值在给定摘要中未给出，故不引用。标注为 AAAI 2027 接收。</p>
+<p><strong>条件与限制</strong>：基于预训练 4DGS 的后处理框架，适用性依赖上游重建质量；其训练数据的多机位、同步与标定条件在记录中<strong>未说明（未核实）</strong>。</p>
+<p><strong>适用场景</strong>：动态场景重建的按需传输与码率—质量权衡。</p>
+<hr />
+<p><strong>复现状态</strong>：代码未核实。</p>
+<h2>交互世界模型的测试时编辑：WorldShop</h2>
+<p><a href="https://arxiv.org/abs/2612.41455">arXiv</a></p>
+<p><strong>研究问题</strong>：自回归世界模型允许按参考图像探索，但已生成内容的修订困难，现有方法需专门训练或打断交互式生成。</p>
+<p><strong>方法</strong>：免训练框架，把模型上下文记忆作为编辑接口：将重叠记忆观测投影为统一全景，施加文本或参考图像引导的编辑，并同步到已存潜在历史，使修改在相机运动与重访中保持。</p>
+<p><strong>证据与差异</strong>：支持物体替换、插入、删除与重样式化，且无需额外训练或架构改动；相对离线编辑管线，保持交互生成连续。定量指标在给定摘要中未给出。</p>
+<p><strong>条件与限制</strong>：依赖自回归世界模型已有记忆机制；投影到全景隐含相机几何，但相机标定与多视角同步要求<strong>未说明（未核实）</strong>；编辑持久性与几何一致性需独立评测。</p>
+<p><strong>适用场景</strong>：交互式场景编辑、世界模型重访一致性修正。</p>
+<hr />
+<p><strong>复现状态</strong>：代码未核实。证据边界说明：本批记录中未见同时给出同步、相机标定与同步稀疏多视角动态重建验证的 arXiv 工作，故严格四类方向不作补充推荐。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>版本发布 · <a href="https://github.com/Timmyy3000/tomada/releases/tag/v0.9.1">Timmyy3000/tomada · v0.9.1</a></li><li>版本发布 · <a href="https://github.com/Timmyy3000/tomada/releases/tag/v0.9.0">Timmyy3000/tomada · v0.9.0</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

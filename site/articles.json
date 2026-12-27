@@ -5,11 +5,11 @@
     },
     "量子位": {
       "state": "ok",
-      "newest": "2026-12-25"
+      "newest": "2026-12-26"
     },
     "我爱计算机视觉": {
       "state": "ok",
-      "newest": "2026-12-25"
+      "newest": "2026-12-26"
     },
     "3D视觉工坊": {
       "state": "manual"
@@ -19,6 +19,16 @@
     }
   },
   "articles": [
+    {
+      "account": "我爱计算机视觉",
+      "title": "AAAI 2027｜R²-PolGS：基于粗糙度引导光照与残差渐进增密的偏振高斯泼溅",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ%3D%3D&mid=2247668745&idx=1&sn=35f41a76153bee3c9f2efaf308183645",
+      "date": "2026-12-26",
+      "tags": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "我爱计算机视觉",
       "title": "ICLR 2027｜转身再看，世界就变了？浙大等发布 SceneMemBench，评测交互式视频世界模型的场景记忆能力",

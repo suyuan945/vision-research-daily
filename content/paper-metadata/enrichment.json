@@ -914,7 +914,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "99f537364b6a03a3ae485719b87cabd31ed6cb4b8ee5bfbae2bcecf4a08b0ded",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.26485",
+    "evidence": [],
+    "resource_checked_at": "2026-12-27T02:29:58+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.25425": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -923,7 +929,32 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "aa1f877cc960663453c4ef216d9d43aec3a8cf9ff78f6ebb09536cf18048f78f",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://momo-4d.github.io",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/lulu-yunze/MoMo",
+    "code_status": "已公开代码 · MIT",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.25425",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.25425",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://momo-4d.github.io",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/lulu-yunze/MoMo",
+        "status": "已公开代码 · MIT"
+      }
+    ],
+    "resource_checked_at": "2026-12-27T02:30:00+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.24861": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -932,7 +963,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "8b6626e66ba98f6c8d6c8f1ca21f31216ffeab68598b22f8d99d192fac025b2f",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.24861",
+    "evidence": [],
+    "resource_checked_at": "2026-12-27T02:30:01+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.25140": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -941,7 +978,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "aad24eb40af604fbbffa47c40a99ca57be17ee2880cd58e163e73acba85c672f",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://tour-the-world.net/",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.25140",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.25140",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-27T02:30:02+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.23533": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -950,15 +1001,49 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "e6fd29a1c730298ebb3277eea62915e1502928c3ec8dcb9bea2126673f2c4924",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.23533",
+    "evidence": [],
+    "resource_checked_at": "2026-12-27T02:30:03+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.24488": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_status": "输出未通过校验 · 待重试",
+    "project_url": "https://filmworldmodel.github.io",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.24488",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.24488",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-27T02:30:05+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.23210": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_status": "输出未通过校验 · 待重试",
+    "project_url": "https://cnlintum.github.io/RoboWorld4D/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.23210",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.23210",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-27T02:30:06+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.25882": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1640,6 +1725,419 @@
   },
   "2611.33796": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.40194": {
+    "project_url": "https://yanty123.github.io/voxwam/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.40194",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.40194",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-27T02:29:52+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.32264": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.32264",
+    "evidence": [],
+    "resource_checked_at": "2026-12-27T02:29:54+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.32778": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.32778",
+    "evidence": [],
+    "resource_checked_at": "2026-12-27T02:29:55+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.33815": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.33815",
+    "evidence": [],
+    "resource_checked_at": "2026-12-27T02:29:56+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "针对现有4DGS方法只能固定码率表示、难以按需传输的问题，Prog4DGS提出事后框架，将预训练4DGS转换为单一渐进式表示。它把高斯分解为紧凑基础层与连续增强层，并用时空重要性引导分层、随机层级蒸馏和渐进高斯层压缩，在保持多级重建质量的同时支持灵活码率控制，显著降低存储成本。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "68c9bfca2e17ad7a706c3fe4bae3c0a97998a2670c108bfad463132175fa0bfb",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2612.41455": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.41455",
+    "evidence": [],
+    "resource_checked_at": "2026-12-27T02:29:57+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "现有自回归世界模型允许用户探索场景，却难以在生成过程中修改已生成内容。WorldShop提出免训练的rollout内编辑框架，把模型上下文记忆作为编辑接口：将重叠记忆观测投影为统一全景图并应用编辑，再同步至潜在历史，借检索机制使修改在相机运动与重访中持续生效，支持替换、插入、删除和重风格化。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "8342ef04226736387410c203c5575d37dd10351a1f6b9a2ba4d082bd6b267e0b",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.34941": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.34730": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.34223": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "现有动态高斯泼溅多假设针孔相机，广角与鱼眼视频先去畸变会损失视场或细节。AnyCam4D直接在原始画面训练原生4D高斯，用基于光线的光栅化渲染，并对4D协方差开方做数值稳定条件化，以可靠恢复每个高斯的方向和尺寸。模型保留视场与分辨率，可渲染卷帘快门、景深和色差等效果，且无需为不同相机单独推导。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "deb8f017896b37133642f07ac6491924c498351f7ebb763c5f1ff50df9d8dc3b",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.34907": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.34288": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.32443": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "研究长时程全景视频漫游中场景一致性难保持的问题，提出3D记忆引导框架PVWander：将生成观测累积为在线点云记忆并重投影以指导后续生成；用面向路径的规范化对齐运动与朝向，并用时间步感知门控调制自适应调整记忆引导强度。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "718118888e85bb69148e292379043c6755739718e047c4e680976a551abbb30c",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.34944": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "研究相机控制视频生成中绕物体改变视角困难的问题，提出以场景锚点物体表示相机：重建其3D并沿目标轨迹渲染，得到尺度明确、视角完整的相机信号，再由视频扩散模型迁移源视频内容与动态，并蒸馏为流式少步生成器。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "b36b797ba22c62df6f60b6239c2838a8f3bd9e954ba50c0e06aaf51609047a7b",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.34435": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "本文研究如何用强视频先验构建动作条件世界模型，使生成过程忠实反映机器人具体动作的物理后果。Dianjing在MiniMax H3上冻结预训练骨干，仅训练0.34%参数，采用统一物理动作条件、集中于高噪声层的训练及原生历史条件，仅用约65小时机器人视频即完成适配。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "60bc9bbeb46ada7775e932953e66037fc0fe7407087bd49d31f7244ca2b888af",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.34939": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "MEMO面向多视角同步相机采集的完整动态场景，逐帧重建几何并提取网格。它以类高斯过程为每个高斯建模位置与旋转随时间的轨迹，使高斯始终为有效表面元，从而由高斯场在任意时刻导出网格；同时用轨迹初始化适应大幅快速运动，并发布新基准。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "1a7c0862c155771b9c5348470f43bdc955b037f4cafed54203b8ea3a7d372a19",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.34608": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "DuCo针对视觉几何基础模型中密集全局注意力二次复杂度高的问题，提出免训练稀疏注意力框架。其分析发现跨层注意力分布相似与值表示冗余两类跨层一致性，进而复用历史注意力估计当前层概率，并用值聚类及跨层局部更新利用冗余，以加速长序列几何推理。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "3efd020a72a78ae01bf30923f05d280b8c902f39a1158d097dcfaa630769cf95",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.33467": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "SplatWAM直接在紧凑3D高斯基元上学习动作条件动力学，而非在像素或隐空间预测未来。分词器将可变数量未定姿态视图编码为固定预算高斯token，动力学模型用对数欧氏协方差坐标和可微渲染监督单次前向预测未来高斯态，支持任意视点渲染并由SplatWAM-P轻量策略头联合训练。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "5c3e56a34f04f359f49960c9631eb41619fd42c9e3c0d1192ba90ef246303983",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.34914": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "Cairn针对视觉语言动作模型易受训练布局限制、移动物体或障碍物易致错位与碰撞的问题，保持VLA冻结。其小型先验根据场景点云、被持物体及抓取姿态和指令采样SE(3)轨迹，绕障并调整朝向使其穿过间隙，再以双向反馈形成层级规划，引导VLA去噪而无需改动权重。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2d6c9d48e7f64ee0472c933d8bf289f0be92b99d92801bb6a1c43f60af35847f",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.33141": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "iWAM研究如何在不生成完整未来帧的前提下从世界模型高效预测动作。其利用流匹配模型可逆动力学将训练轨迹反演为潜噪声，并学习双向流映射摊销未来生成计算，使单次模型评估即可提供区分不同未来的条件特征，从而降低实时控制中的想象开销，同时保持动作预测质量。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "d0b6448f5e613a21b21e4e974f3b6d91b0571dce9ee9753b9922dea3bdf1502e",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.32473": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.31944": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.32198": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.32335": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "GOLD-SLAM面向全景相机与LiDAR视场不匹配导致的位姿估计与建图难题，在球域内执行跟踪与建图，并利用无LiDAR覆盖区域中已跟踪的视觉特征补充位姿估计；提出深度感知地图扩展与剪枝（DAEP）以缓解新表面覆盖不足和漂浮伪影，同时基于无人机采集的WHOLE数据集在几何准确性上优于透视系统。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "84c477b8beb1f06d1a14c390b8998adc7c45d3f9a226c6ebaa705c44d8af7f70",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.31689": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "GeoMVGen面向机器人操作中的多视角视频生成，联合建模RGB外观与pointmap几何，在视频扩散Transformer上设置模态专用适配模块与跨模态残差连接，以捕捉外观和几何的不同特性并促进信息交换，从而在不同动作与相机配置下生成跨视角一致且时序连贯的预测。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "8cd177ab4daa12f89005f444878ef7fd8a397594edd638b85c03e3198fb003bd",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.30898": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.30372": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "针对结肠镜导航与自主操控系统缺少可控世界模型的问题，ColonoWorld利用体内视频训练，以相机轨迹和粗略三维肠管为条件，生成从回盲部到直肠的完整操作视频，并能将息肉、器械和冲洗置于指定位置与时刻，降低轨迹误差32%、FVD 29%。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "a701dd41a457861666756b386753e256df836271a382c2a13c194476e416689e",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.28520": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "针对视频生成模型做三维重建时缺少相机或需多步迭代去噪而较慢的问题，VG3R将预训练视频生成模型改造成前馈重建模型，提出片段级位移预测以校正逆深度偏移，并用多层相机头跨transformer块预测逐帧相机参数，无需迭代去噪即可重建场景并估计相机。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "883d8f4b81e1742bcb9032c8f67b22694c42ca518bedf7e3adce4ed14696ccf0",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.27446": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "GenPA反思机器人策略中对未来视觉预测的依赖，认为图像生成预训练获得的指令遵循与空间理解可直接支持控制。该方法以轻量19M参数动作回归适配器微调图像生成主干，并复用其原生生成目标做感知协同训练，推理时只需一次主干前向和动作回归。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "6e4b98afc8dfcb0b6cdfbd2074c22a8230ce9d1c353738e80b3ac6667fed5fbc",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.30573": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "PersistWorld面向驾驶场景4D占据预测，指出相机式世界模型的短板在于难以保持已见空间而非预测变化。它把相机帧流式写入锚定场景的持久三维世界状态，每帧只写一次，并由演变器沿自车轨迹预测任意查询时刻的状态，在Occ3D-nuScenes上提升IoU并加速两倍以上。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "922612a153263bffe2d6c9dc3a0c35ef3316bae48af255ad3c5b0683abe5c3c8",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.30869": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "XFreq针对稀疏二维超声切片重建三维体时未观测区域大的问题，利用已知切片位姿与有限视野在三维位置查询二维特征，与泼溅强度互补；低频解码器预测平滑三维场，高频解码器融合查询特征预测残差细节，门控模块依几何与跨切片变化调节残差贡献。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "6121fc25e81a906e3e0cf9ef34d05ea8cb0d3ebe49eed0a9c9002744731dbe0d",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.27344": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "MoReWorld针对动作条件视频世界模型只优化全局重建、忽略交互区域而出现接触幻觉的问题，提出运动区域引导框架，用共享的运动区域同时指导局部运动预测、区域感知监督和运动门控的未来特征条件化，推理时仅由视觉历史与动作预测运动概率图，无需未来观测。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "06dae744d6f72ac61bcf1d55e33c7337903c0325ec5113cb58c46c5de7e935ab",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.27459": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.26603": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "针对单目深度估计中时序一致性与边界锐利度难以兼得的问题，提出Depth Pro 2。方法训练单一可扩展网络同时处理图像与视频，在原生分辨率下预测稠密度量深度，使结果同时具备度量精度、锐利边界与时序一致性。作者发布一系列模型，在度量精度、锐利度、时序一致性与运行时间上形成新的帕累托前沿。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "059618e1af05ae5725f94eddcb2b555b0e0610fcc26150096ef2ec8db907840b",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.26981": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.27266": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.27719": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "针对低光新视角合成中暗化不均匀且易被三维表示吸收的问题，提出VeilGS。每个高斯携带反照率与着色潜变量以分离表面色与光照；各视角经空间变化增益与全局色调曲线加暗，去掉遮罩即得恢复场景。网络从观测预测增益基，系数逐视角求解而非学习，从而不存储逐视角参数，也无需正常光配对监督。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "4fe443cbc10a88542c4f408f791e2f416eb79fa773492e93179281ee09662f49",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.25626": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "检验视频世界模型是否真正学到物理规律。作者设计非线性受迫响应实验，以激励晃动悬挂物支撑，引入视觉—数值双条件并仅用流匹配损失适配六个图生视频骨干。Wan预测准确并可泛化到未见激励、物体、姿态与场景；三级基于泰勒展开的测试显示多数模型复现线性响应与高阶非线性软化，但也暴露状态估计或传播错误下的失效。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "bebd4174a68e652ab58a99b8662688d59dfbab2e5134127537d683d978e9b341",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.26366": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "该研究关注视频世界模型跨环境迁移时的视觉校准问题：仅凭外观难以判断当前物理规则，而不同条件的数据量不均会导致长尾分布，使模型偏向常见规则。作者提出TailWorld基准，通过两条参考未来轨迹衡量预测偏向；并提出RIFT方法，学习不同规则对物体运动的影响以推断当前规则，实现演示规则向新初始状态的迁移。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "6ffd46f387f9e1d5a7b4f7edf6c8a5a8cf1409ed9f69290faa89c447e961d6aa",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.26164": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.26595": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "该工作针对Code2Video中代理建模与提示构造缺乏系统研究的问题，通过受控实验与盲测人评考察代理粒度、物理仿真和提示策略的收益与代价，进而提出任务自适应框架Coda-DaVinci，可在代理引导与直接生成间选择，并协调多智能体修复，提升指令遵循、场景一致性与物理合理性。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "9fc68b36fc97a0f53e34746a488e30ec55d55323a6016134670481bcd4c10293",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.26045": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "PaveSplat面向逐像素前馈高斯泼溅中表面覆盖不牢的问题：由深度解析计算的面元协方差在深度框架病态处无法修正朝向，导致更高分辨率重渲染时出现孔洞。该方法保留解析协方差作为初始化，并加入恒等初始化的单位四元数残差，仅在有助于渲染时重定向面元使其重新贴合表面，从而在跨渲染分辨率下保持稳健的视觉质量。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "ac69a8aeaa6da6ca04bb00aeccb59c3f824bbea25d59cebc43e269c9cf84722f",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.26516": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.26389": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.26347": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.26493": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.26128": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.26540": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "该工作针对音频驱动说话人视频扩散模型需数十步去噪并依赖多秒音频前瞻、难用于实时流式场景的问题，提出AURA。它以滚动KV缓存逐块生成视频，仅需当前块音频即可开始，提供1.3B与5B两种规模；两阶段蒸馏先用分块滑动窗口因果注意力对齐学生与教师轨迹，再用分布匹配蒸馏配合反向模拟缩小差距。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "4123cf8a3c0f460c6bd6494720157275fc33c64d18b32116d892e31dd324b3a6",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.25838": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.25632": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_zh": "该研究指出视频生成器作为世界模型评测中的悖论：减少去噪步数可提高物理指标，却让视频模糊或提前停止；原因是Physics-IQ仅与单一真实记录比较，可能奖励生成结果方差缩小。方法提出Kernel Physics-IQ，仅需每条件两个独立样本即可在期望上消除该偏差，并在受控系统验证其偏好真实分布。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "7f7ce10cb90f1359446467e5d2a86183a7e4a388815688bc4ac5d3fbd273ea40",
+    "summary_generated_at": "2026-12-27T02:29:52+00:00",
+    "schema": 1
+  },
+  "2611.26040": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.25648": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.25338": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.23697": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.24940": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.24869": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.24731": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.24925": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.24723": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.23417": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.23226": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2611.22925": {
+    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   }
 }

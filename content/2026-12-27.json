@@ -1,0 +1,84 @@
+{
+  "title": "视觉研究日报：具身世界模型、4D 重建与动态高斯渲染",
+  "summary": "本期从 2026-12-22 至 2026-12-24 的记录中选出 5 篇视觉研究重点论文，覆盖具身世界模型、4D 语义占据、动态重建、4D 高斯渲染与可控编辑。同步稀疏多视角动态重建与相机条件/跨视角一致性生成未检索到满足严格条件的 arXiv 记录，故不列出。",
+  "tags": [
+    "世界模型",
+    "4D 重建",
+    "动态重建",
+    "4D GS",
+    "可控生成",
+    "具身视觉"
+  ],
+  "highlights": [
+    "VoxWAM 用校准多视角 RGB 构建 4D 语义占据世界动作模型，明确给出相机标定前提",
+    "HO4RT 面向自我中心单目手物交互的实体感知 4D 重建，手/物体/背景可分离建模",
+    "On-Demand Feed-Forward 4DGS 以按需时空查询预测持续性高斯轨迹，突破线性运动假设"
+  ],
+  "markdown": "## 具身世界模型与 4D 占据：VoxWAM\n[arXiv](https://arxiv.org/abs/2612.40194)\n\n**研究问题**：机器人在多视角 RGB 下做动作规划时，现有世界动作模型多以视点索引的视频/深度预测为主，难以在固定工作空间坐标中表达被遮挡结构与让出的自由空间。\n\n**方法**：VoxWAM 以 2 cm 度量 3D 语义占据场为工作空间表示，输入为**已标定多视角 RGB**、语言与本体感知，不使用硬件深度传感器；采用欧拉式状态转移与拉格朗日 3D 位移双监督，构建动作条件 4D 世界模型与共享 2D/3D 原型感知。\n\n**证据与差异**：相比视点绑定的密度表达，该工作以视点不变的占据场统一感知与仿真；来源摘要仅给出机制描述，具体对比数字未在给定记录中完整列出，故不引用。\n\n**条件**：多视角 RGB 与相机标定由输入明确给出；是否要求多机位时间同步、标定精度阈值在摘要中**未核实**。\n\n**适用场景**：多视角机器人操作、无深度传感器的工作空间预测。**限制**：2 cm 体素网格对细粒度几何的分辨率有限；同步与标定条件未核实。\n\n---\n\n**复现状态**：项目页 https://yanty123.github.io/voxwam/ ，代码未核实。\n\n## 自我中心单目 4D 手物交互重建：HO4RT\n[arXiv](https://arxiv.org/abs/2612.32264)\n\n**研究问题**：从自我中心视频恢复手-物交互表面的时间一致 3D 轨迹，存在单目深度歧义、手物相互遮挡、接触处运动分离等困难；通用 4D 点跟踪器独立解码查询点，未区分实体。\n\n**方法**：HO4RT 为每个 3D 查询加入可学习的手/物体/背景嵌入，使同一解码器能对相邻但属于不同实体的点预测不同运动；再以两阶段细化——先采样目标帧图像证据，再用同实体邻接点的局部 SE(3) 运动基拟合校正，学习门控控制运动基修正强度。\n\n**证据与差异**：相对逐点独立解码的通用跟踪器，该设计显式利用实体语义与邻域运动，针对遮挡下的点位置推断。具体指标数值在给定摘要中未完整给出，故不引用。\n\n**条件与限制**：输入为**单目**自我中心视频；是否需相机标定、多视角同步，来源**未说明（未核实）**。摘要未给出数据规模与刷新率。\n\n**适用场景**：自我中心手物操作分析、动作理解与下游重建。\n\n---\n\n**复现状态**：代码与许可状态未核实。\n\n## 视频前馈按需 4D 高斯泼溅：On-Demand Feed-Forward 4DGS\n[arXiv](https://arxiv.org/abs/2612.32778)\n\n**研究问题**：前馈式 4DGS 多产生逐像素、瞬态、线性运动的高斯，缺乏跨视频的持续非线性轨迹；持久化设计则引入时空冗余或缺乏场景自适应。\n\n**方法**：从视频中以按需时空查询解码高斯轨迹，依据场景复杂度自适应查询。\n\n**证据与差异**：来源称在八个标准基准上，先前模型平均 PSNR 为 18.7–24.5，本方法提升至 30.5。这是本批记录中唯一给出明确数值对比的 4D 生成/前馈类工作。\n\n**条件与限制**：输入为视频，参数中是否含相机位姿与标定在记录中**未说明**；视频是否为同步多视角**未核实**，不满足“同步稀疏多视角”的严格证据要求。标准基准名称未逐一列出，泛化性需进一步核实。\n\n**适用场景**：动态新视角合成的前馈推断、按场景复杂度分配高斯预算。\n\n---\n\n**复现状态**：代码未核实。\n\n## 动态场景渐进式 4D 重建：Prog4DGS\n[arXiv](https://arxiv.org/abs/2612.33815)\n\n**研究问题**：现有 4DGS 重建为固定速率表示，按需传输需为不同码率分别生成多个模型。\n\n**方法**：后处理方法把预训练 4DGS 转为单一渐进表示，将高斯分解为紧凑基础层与连续增强层，以时空重要度引导分层，并用随机层级蒸馏对齐完整模型质量、便于渐进传输。\n\n**证据与差异**：相对固定速率 4DGS，该工作提供多码率质量的灵活控制；机制差异明确，但相对重建质量的数值在给定摘要中未给出，故不引用。标注为 AAAI 2027 接收。\n\n**条件与限制**：基于预训练 4DGS 的后处理框架，适用性依赖上游重建质量；其训练数据的多机位、同步与标定条件在记录中**未说明（未核实）**。\n\n**适用场景**：动态场景重建的按需传输与码率—质量权衡。\n\n---\n\n**复现状态**：代码未核实。\n\n## 交互世界模型的测试时编辑：WorldShop\n[arXiv](https://arxiv.org/abs/2612.41455)\n\n**研究问题**：自回归世界模型允许按参考图像探索，但已生成内容的修订困难，现有方法需专门训练或打断交互式生成。\n\n**方法**：免训练框架，把模型上下文记忆作为编辑接口：将重叠记忆观测投影为统一全景，施加文本或参考图像引导的编辑，并同步到已存潜在历史，使修改在相机运动与重访中保持。\n\n**证据与差异**：支持物体替换、插入、删除与重样式化，且无需额外训练或架构改动；相对离线编辑管线，保持交互生成连续。定量指标在给定摘要中未给出。\n\n**条件与限制**：依赖自回归世界模型已有记忆机制；投影到全景隐含相机几何，但相机标定与多视角同步要求**未说明（未核实）**；编辑持久性与几何一致性需独立评测。\n\n**适用场景**：交互式场景编辑、世界模型重访一致性修正。\n\n---\n\n**复现状态**：代码未核实。证据边界说明：本批记录中未见同时给出同步、相机标定与同步稀疏多视角动态重建验证的 arXiv 工作，故严格四类方向不作补充推荐。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.40194",
+      "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB",
+      "summary": "World-Action Models (WAMs) ground robotic manipulation in anticipating how candidate motions reshape physical workspace states. However, view-indexed video and depth predictors expend multi-billion-parameter backbones on photometric appearance or tie geometric density to camera frustums, whereas Lagrangian 3D surface-point trajectories define no state variable at fixed workspace coordinates, leaving vacated free-space clearance and newly exposed occluded structures unsupervised. We present VoxWAM, a 3D-native world-action framework operating purely from calibrated multi-view RGB, language, and proprioception without hardware depth sensors. VoxWAM represents the workspace on a view-invariant 2 cm metric 3D semantic occupancy field under dual Eulerian state-transition and Lagrangian 3D-displacement supervision, unifying three components: (i) calibrated RGB-to-field perception combining depth-guided volumetric lifting, multi-scale volumetric enhancement, and shared 2D/3D prototype supervision; (ii) an action-conditioned 4D world model (VoxWAM-WM) built on a time-preserving causal 3D Occupancy VAE, conditioning a 4D spatiotemporal DiT uniformly on swept 3D robot volumes to simulate con",
+      "url": "https://arxiv.org/abs/2612.40194",
+      "published": "2026-12-24T02:23:56Z",
+      "topics": [
+        "世界模型",
+        "三维几何"
+      ],
+      "comments": "Project page: https://yanty123.github.io/voxwam/"
+    },
+    {
+      "id": "2612.32264",
+      "title": "HO4RT: Entity-Aware 4D Reconstruction of Egocentric Hand-Object Interactions",
+      "summary": "Egocentric videos of hand-object interaction show how people manipulate objects, but recovering temporally consistent 3D trajectories of surface points from them is difficult: monocular depth is ambiguous, hands and objects repeatedly occlude each other, and a hand and the object it holds can move differently even where they touch. General-purpose 4D point trackers decode each query point independently from shared video features. They do not know whether a point lies on the hand or on the object, and they do not use the motion of nearby points when the point itself is hidden. We present HO4RT, a 4D reconstruction framework for egocentric hand-object interaction that addresses both limitations. First, an entity-aware decoder adds a learned hand/object/background embedding to each 3D query, so that a single decoder can predict different motions for adjacent points on different entities. Second, a two-step refinement corrects each predicted position, first with image evidence sampled at the target frame, and then with local SE(3) motion bases fitted to the trajectories of neighboring support points on the same entity. A learned gate controls how much of the motion-based correction is ",
+      "url": "https://arxiv.org/abs/2612.32264",
+      "published": "2026-12-19T15:13:29Z",
+      "topics": [
+        "动态重建",
+        "4D 重建"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.32778",
+      "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
+      "summary": "Feed-forward 4D Gaussian splatting models have been introduced to directly predict 4D Gaussian primitives from a video for dynamic novel view synthesis. However, current methods predominantly produce per-pixel, transient Gaussians with linear motion, without establishing persistent, nonlinear trajectories across the video. Even among persistent designs, pixel-aligned approaches introduce severe redundancy across spacetime, while token-aligned methods lack per-scene adaptivity. To address all these limitations, we propose feed-forward 4D Gaussian splatting from on-demand spatiotemporal queries, decoding Gaussian trajectories from a video by querying Gaussians adaptively across spacetime according to the scene complexity. Across eight standardized benchmarks, while prior models achieve an average PSNR of 18.7-24.5, our method improves it to 30.5.",
+      "url": "https://arxiv.org/abs/2612.32778",
+      "published": "2026-12-20T03:10:34Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "高斯渲染",
+        "三维几何"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.33815",
+      "title": "Progressive 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "summary": "4D Gaussian Splatting (4DGS) has achieved high photorealistic representation and impressive rendering speed for dynamic scene reconstruction. However, existing 4DGS-based methods are designed for fixed-rate representations, which prevents transmission for on-demand applications unless multiple rate-specific models are generated. In this paper, we propose Prog4DGS, a post-hoc framework that converts pretrained 4DGS representations into a single progressive representation, enabling flexible rate-quality control across multiple operating points. Prog4DGS achieves this by decomposing Gaussians into a compact base layer and successive enhancement layers, enabling progressive transmission of the representation. To construct effective progressive layers, we first introduce spatio-temporal importance-guided layering, which jointly considers spatial and temporal Gaussian contributions to organize primitives into ordered layers. Based on these ordered layers, we propose a stochastic level distillation strategy to refine the reconstructed quality of early levels by aligning them with the complete Gaussian model. Additionally, to facilitate progressive transmission, the refined layers are furt",
+      "url": "https://arxiv.org/abs/2612.33815",
+      "published": "2026-12-21T01:31:32Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "高斯渲染"
+      ],
+      "comments": "Accepted by AAAI 2027"
+    },
+    {
+      "id": "2612.41455",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or referen",
+      "url": "https://arxiv.org/abs/2612.41455",
+      "published": "2026-12-24T18:59:54Z",
+      "topics": [
+        "世界模型"
+      ],
+      "comments": ""
+    }
+  ],
+  "date": "2026-12-27",
+  "kind": "自动生成 · 网页日报"
+}

@@ -1,5 +1,123 @@
 [
   {
+    "id": "2612.41455",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "url": "https://arxiv.org/abs/2612.41455",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "digests": [
+      "2026-12-27"
+    ],
+    "tags": [
+      "世界模型"
+    ],
+    "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or referen",
+    "published": "2026-12-24T18:59:54Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "summary_zh": "现有自回归世界模型允许用户探索场景，却难以在生成过程中修改已生成内容。WorldShop提出免训练的rollout内编辑框架，把模型上下文记忆作为编辑接口：将重叠记忆观测投影为统一全景图并应用编辑，再同步至潜在历史，借检索机制使修改在相机运动与重访中持续生效，支持替换、插入、删除和重风格化。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:29:57+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
+    "id": "2612.40194",
+    "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB",
+    "url": "https://arxiv.org/abs/2612.40194",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "digests": [
+      "2026-12-27"
+    ],
+    "tags": [
+      "三维几何",
+      "世界模型"
+    ],
+    "abstract": "World-Action Models (WAMs) ground robotic manipulation in anticipating how candidate motions reshape physical workspace states. However, view-indexed video and depth predictors expend multi-billion-parameter backbones on photometric appearance or tie geometric density to camera frustums, whereas Lagrangian 3D surface-point trajectories define no state variable at fixed workspace coordinates, leaving vacated free-space clearance and newly exposed occluded structures unsupervised. We present VoxWAM, a 3D-native world-action framework operating purely from calibrated multi-view RGB, language, and proprioception without hardware depth sensors. VoxWAM represents the workspace on a view-invariant 2 cm metric 3D semantic occupancy field under dual Eulerian state-transition and Lagrangian 3D-displacement supervision, unifying three components: (i) calibrated RGB-to-field perception combining depth-guided volumetric lifting, multi-scale volumetric enhancement, and shared 2D/3D prototype supervision; (ii) an action-conditioned 4D world model (VoxWAM-WM) built on a time-preserving causal 3D Occupancy VAE, conditioning a 4D spatiotemporal DiT uniformly on swept 3D robot volumes to simulate con",
+    "published": "2026-12-24T02:23:56Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://yanty123.github.io/voxwam/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:29:52+00:00"
+  },
+  {
+    "id": "2612.33815",
+    "title": "Progressive 4D Gaussian Splatting for Dynamic Scene Rendering",
+    "url": "https://arxiv.org/abs/2612.33815",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "digests": [
+      "2026-12-27"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "高斯渲染"
+    ],
+    "abstract": "4D Gaussian Splatting (4DGS) has achieved high photorealistic representation and impressive rendering speed for dynamic scene reconstruction. However, existing 4DGS-based methods are designed for fixed-rate representations, which prevents transmission for on-demand applications unless multiple rate-specific models are generated. In this paper, we propose Prog4DGS, a post-hoc framework that converts pretrained 4DGS representations into a single progressive representation, enabling flexible rate-quality control across multiple operating points. Prog4DGS achieves this by decomposing Gaussians into a compact base layer and successive enhancement layers, enabling progressive transmission of the representation. To construct effective progressive layers, we first introduce spatio-temporal importance-guided layering, which jointly considers spatial and temporal Gaussian contributions to organize primitives into ordered layers. Based on these ordered layers, we propose a stochastic level distillation strategy to refine the reconstructed quality of early levels by aligning them with the complete Gaussian model. Additionally, to facilitate progressive transmission, the refined layers are furt",
+    "published": "2026-12-21T01:31:32Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "summary_zh": "针对现有4DGS方法只能固定码率表示、难以按需传输的问题，Prog4DGS提出事后框架，将预训练4DGS转换为单一渐进式表示。它把高斯分解为紧凑基础层与连续增强层，并用时空重要性引导分层、随机层级蒸馏和渐进高斯层压缩，在保持多级重建质量的同时支持灵活码率控制，显著降低存储成本。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:29:56+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
+    "id": "2612.32778",
+    "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.32778",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "digests": [
+      "2026-12-27"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "高斯渲染",
+      "三维几何"
+    ],
+    "abstract": "Feed-forward 4D Gaussian splatting models have been introduced to directly predict 4D Gaussian primitives from a video for dynamic novel view synthesis. However, current methods predominantly produce per-pixel, transient Gaussians with linear motion, without establishing persistent, nonlinear trajectories across the video. Even among persistent designs, pixel-aligned approaches introduce severe redundancy across spacetime, while token-aligned methods lack per-scene adaptivity. To address all these limitations, we propose feed-forward 4D Gaussian splatting from on-demand spatiotemporal queries, decoding Gaussian trajectories from a video by querying Gaussians adaptively across spacetime according to the scene complexity. Across eight standardized benchmarks, while prior models achieve an average PSNR of 18.7-24.5, our method improves it to 30.5.",
+    "published": "2026-12-20T03:10:34Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:29:55+00:00"
+  },
+  {
+    "id": "2612.32264",
+    "title": "HO4RT: Entity-Aware 4D Reconstruction of Egocentric Hand-Object Interactions",
+    "url": "https://arxiv.org/abs/2612.32264",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "digests": [
+      "2026-12-27"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建"
+    ],
+    "abstract": "Egocentric videos of hand-object interaction show how people manipulate objects, but recovering temporally consistent 3D trajectories of surface points from them is difficult: monocular depth is ambiguous, hands and objects repeatedly occlude each other, and a hand and the object it holds can move differently even where they touch. General-purpose 4D point trackers decode each query point independently from shared video features. They do not know whether a point lies on the hand or on the object, and they do not use the motion of nearby points when the point itself is hidden. We present HO4RT, a 4D reconstruction framework for egocentric hand-object interaction that addresses both limitations. First, an entity-aware decoder adds a learned hand/object/background embedding to each 3D query, so that a single decoder can predict different motions for adjacent points on different entities. Second, a two-step refinement corrects each predicted position, first with image evidence sampled at the target frame, and then with local SE(3) motion bases fitted to the trajectories of neighboring support points on the same entity. A learned gate controls how much of the motion-based correction is ",
+    "published": "2026-12-19T15:13:29Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:29:54+00:00"
+  },
+  {
     "id": "2612.41410",
     "title": "GeoPlan: Geometric Foundation Model as a Planner",
     "url": "https://arxiv.org/abs/2612.41410",
@@ -1223,8 +1341,11 @@
     "published": "2026-12-16T12:37:19Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "面向可泛化人体新视角合成，针对深度驱动高斯方法在边界与遮挡处几何不可靠、进而产生漂浮物与重影的问题，RASplat建立从几何估计到高斯属性预测的显式可靠性传播路径，融合多候选响应与跨视角一致性构建三维可靠性特征，提升渲染质量并减少伪影。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:29:58+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1243,9 +1364,15 @@
     "abstract": "4D reconstruction from a single casual video is highly underconstrained. One of the competitive directions for solving monocular dynamic reconstruction remains the low-rank motion model, popularized by Shape of Motion (SoM). In SoM, the movement of every Gaussian is modelled as a blend of a small set of shared rigid motion bases, which regularizes the reconstruction and keeps it compact. We analyze the behaviour of the motion bases over two monocular reconstruction benchmarks and find that SoM's basis optimization leads to overfitting the training views after a mere three to five bases, and that additional bases do not accurately reflect the rigid body motion in the scenes. To solve these problems, we propose MoMo, a progressive bases optimization scheme that starts with only one prominent motion per scene and adds a basis only where the remaining track residual is high, optimizing the number of bases for each scene individually. MoMo matches SoM's novel-view quality on the DyCheck and NVIDIA datasets with fewer bases, 8.1 and 6.0 on average instead of 10, and fewer motion parameters, and it assigns its bases to the moving parts of the scene.",
     "published": "2026-12-15T20:04:48Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实",
+    "code_url": "https://github.com/lulu-yunze/MoMo",
+    "code_status": "已公开代码 · MIT",
     "summary_zh": "单目四维重建高度欠约束，低秩运动基模型虽能正则化却易在少量基后过拟合训练视角。MoMo提出渐进式运动基优化：先以单个显著运动初始化，仅在轨迹残差大处增补基，逐场景自适应基数量，在保持新视角质量的同时减少运动基与参数数量，并使基对应真实运动部件。",
+    "project_url": "https://momo-4d.github.io",
+    "github_url": "https://github.com/lulu-yunze/MoMo",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:30:00+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1284,8 +1411,13 @@
     "published": "2026-12-15T18:58:38Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "从少量互联网照片渲染长时漫游视频面临视角稀疏与光照天气变化等挑战。WorldTour微调预训练视频世界模型，以参考照片、辅助照片和自生成帧为条件，结合点云投影与空间记忆，在无需逐场景优化下生成相机可控、外观一致的长视频，可支持全360度环绕漫游。",
+    "project_url": "https://tour-the-world.net/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:30:02+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1304,8 +1436,11 @@
     "published": "2026-12-15T16:46:37Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "动态场景重建需同时融合各对象观测并跟踪其身份与位姿，两者分解求解易导致身份碎片化与错误对象图。JODY将输入三维轨迹视为潜在动态对象的假设而非固定监督，联合重建动态高斯场景并优化对象图，通过渲染验证关联、优化时间耦合轨迹并恢复缺失生命周期状态。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:30:01+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1324,7 +1459,12 @@
     "published": "2026-12-15T13:44:05Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://filmworldmodel.github.io",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:30:05+00:00"
   },
   {
     "id": "2612.23533",
@@ -1344,8 +1484,11 @@
     "published": "2026-12-15T01:21:31Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "现有几何基础模型在结肠场景迁移性差，而真实结肠镜视频缺乏精确标签。SemiColon构建合成数据流水线：沿CT结肠造影模拟内镜轨迹获得精确深度与相机标签，用生成模型补全外观并拟合材质重渲染，从而得到精确几何与材质监督，微调多视角几何模型后提升深度估计与相机轨迹精度。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:30:03+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1364,7 +1507,12 @@
     "published": "2026-12-14T19:17:33Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://cnlintum.github.io/RoboWorld4D/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-27T02:30:06+00:00"
   },
   {
     "id": "2612.22925",
@@ -3248,7 +3396,9 @@
     "published": "2026-11-25T11:47:58Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "现有动态高斯泼溅多假设针孔相机，广角与鱼眼视频先去畸变会损失视场或细节。AnyCam4D直接在原始画面训练原生4D高斯，用基于光线的光栅化渲染，并对4D协方差开方做数值稳定条件化，以可靠恢复每个高斯的方向和尺寸。模型保留视场与分辨率，可渲染卷帘快门、景深和色差等效果，且无需为不同相机单独推导。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.32443",
@@ -3266,7 +3416,9 @@
     "published": "2026-11-24T11:41:22Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "研究长时程全景视频漫游中场景一致性难保持的问题，提出3D记忆引导框架PVWander：将生成观测累积为在线点云记忆并重投影以指导后续生成；用面向路径的规范化对齐运动与朝向，并用时间步感知门控调制自适应调整记忆引导强度。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.34944",
@@ -3286,7 +3438,9 @@
     "published": "2026-11-25T18:59:59Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "研究相机控制视频生成中绕物体改变视角困难的问题，提出以场景锚点物体表示相机：重建其3D并沿目标轨迹渲染，得到尺度明确、视角完整的相机信号，再由视频扩散模型迁移源视频内容与动态，并蒸馏为流式少步生成器。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.34939",
@@ -3306,7 +3460,9 @@
     "published": "2026-11-25T18:59:45Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "MEMO面向多视角同步相机采集的完整动态场景，逐帧重建几何并提取网格。它以类高斯过程为每个高斯建模位置与旋转随时间的轨迹，使高斯始终为有效表面元，从而由高斯场在任意时刻导出网格；同时用轨迹初始化适应大幅快速运动，并发布新基准。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.34914",
@@ -3325,7 +3481,9 @@
     "published": "2026-11-25T18:57:29Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "Cairn针对视觉语言动作模型易受训练布局限制、移动物体或障碍物易致错位与碰撞的问题，保持VLA冻结。其小型先验根据场景点云、被持物体及抓取姿态和指令采样SE(3)轨迹，绕障并调整朝向使其穿过间隙，再以双向反馈形成层级规划，引导VLA去噪而无需改动权重。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.34608",
@@ -3343,7 +3501,9 @@
     "published": "2026-11-25T15:59:54Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "DuCo针对视觉几何基础模型中密集全局注意力二次复杂度高的问题，提出免训练稀疏注意力框架。其分析发现跨层注意力分布相似与值表示冗余两类跨层一致性，进而复用历史注意力估计当前层概率，并用值聚类及跨层局部更新利用冗余，以加速长序列几何推理。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.34435",
@@ -3361,7 +3521,9 @@
     "published": "2026-11-25T14:19:27Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "本文研究如何用强视频先验构建动作条件世界模型，使生成过程忠实反映机器人具体动作的物理后果。Dianjing在MiniMax H3上冻结预训练骨干，仅训练0.34%参数，采用统一物理动作条件、集中于高噪声层的训练及原生历史条件，仅用约65小时机器人视频即完成适配。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.33467",
@@ -3380,7 +3542,9 @@
     "published": "2026-11-24T21:43:32Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "SplatWAM直接在紧凑3D高斯基元上学习动作条件动力学，而非在像素或隐空间预测未来。分词器将可变数量未定姿态视图编码为固定预算高斯token，动力学模型用对数欧氏协方差坐标和可微渲染监督单次前向预测未来高斯态，支持任意视点渲染并由SplatWAM-P轻量策略头联合训练。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.33141",
@@ -3398,7 +3562,9 @@
     "published": "2026-11-24T18:56:04Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "iWAM研究如何在不生成完整未来帧的前提下从世界模型高效预测动作。其利用流匹配模型可逆动力学将训练轨迹反演为潜噪声，并学习双向流映射摊销未来生成计算，使单次模型评估即可提供区分不同未来的条件特征，从而降低实时控制中的想象开销，同时保持动作预测质量。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.32473",
@@ -3436,7 +3602,9 @@
     "published": "2026-11-24T10:20:41Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "GOLD-SLAM面向全景相机与LiDAR视场不匹配导致的位姿估计与建图难题，在球域内执行跟踪与建图，并利用无LiDAR覆盖区域中已跟踪的视觉特征补充位姿估计；提出深度感知地图扩展与剪枝（DAEP）以缓解新表面覆盖不足和漂浮伪影，同时基于无人机采集的WHOLE数据集在几何准确性上优于透视系统。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.32198",
@@ -3497,7 +3665,9 @@
     "published": "2026-11-23T23:23:51Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "GeoMVGen面向机器人操作中的多视角视频生成，联合建模RGB外观与pointmap几何，在视频扩散Transformer上设置模态专用适配模块与跨模态残差连接，以捕捉外观和几何的不同特性并促进信息交换，从而在不同动作与相机配置下生成跨视角一致且时序连贯的预测。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.30898",
@@ -3535,7 +3705,9 @@
     "published": "2026-11-23T15:41:28Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "XFreq针对稀疏二维超声切片重建三维体时未观测区域大的问题，利用已知切片位姿与有限视野在三维位置查询二维特征，与泼溅强度互补；低频解码器预测平滑三维场，高频解码器融合查询特征预测残差细节，门控模块依几何与跨切片变化调节残差贡献。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.30573",
@@ -3553,7 +3725,9 @@
     "published": "2026-11-23T12:17:40Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "PersistWorld面向驾驶场景4D占据预测，指出相机式世界模型的短板在于难以保持已见空间而非预测变化。它把相机帧流式写入锚定场景的持久三维世界状态，每帧只写一次，并由演变器沿自车轨迹预测任意查询时刻的状态，在Occ3D-nuScenes上提升IoU并加速两倍以上。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.30372",
@@ -3573,7 +3747,9 @@
     "published": "2026-11-23T09:40:32Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对结肠镜导航与自主操控系统缺少可控世界模型的问题，ColonoWorld利用体内视频训练，以相机轨迹和粗略三维肠管为条件，生成从回盲部到直肠的完整操作视频，并能将息肉、器械和冲洗置于指定位置与时刻，降低轨迹误差32%、FVD 29%。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.28520",
@@ -3593,7 +3769,9 @@
     "published": "2026-11-21T03:13:59Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对视频生成模型做三维重建时缺少相机或需多步迭代去噪而较慢的问题，VG3R将预训练视频生成模型改造成前馈重建模型，提出片段级位移预测以校正逆深度偏移，并用多层相机头跨transformer块预测逐帧相机参数，无需迭代去噪即可重建场景并估计相机。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.27446",
@@ -3611,7 +3789,9 @@
     "published": "2026-11-20T10:41:53Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "GenPA反思机器人策略中对未来视觉预测的依赖，认为图像生成预训练获得的指令遵循与空间理解可直接支持控制。该方法以轻量19M参数动作回归适配器微调图像生成主干，并复用其原生生成目标做感知协同训练，推理时只需一次主干前向和动作回归。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.27719",
@@ -3630,7 +3810,9 @@
     "published": "2026-11-20T15:23:12Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对低光新视角合成中暗化不均匀且易被三维表示吸收的问题，提出VeilGS。每个高斯携带反照率与着色潜变量以分离表面色与光照；各视角经空间变化增益与全局色调曲线加暗，去掉遮罩即得恢复场景。网络从观测预测增益基，系数逐视角求解而非学习，从而不存储逐视角参数，也无需正常光配对监督。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.27459",
@@ -3668,7 +3850,9 @@
     "published": "2026-11-20T09:20:22Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "MoReWorld针对动作条件视频世界模型只优化全局重建、忽略交互区域而出现接触幻觉的问题，提出运动区域引导框架，用共享的运动区域同时指导局部运动预测、区域感知监督和运动门控的未来特征条件化，推理时仅由视觉历史与动作预测运动概率图，无需未来观测。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.27266",
@@ -3724,7 +3908,9 @@
     "published": "2026-11-19T18:55:41Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对单目深度估计中时序一致性与边界锐利度难以兼得的问题，提出Depth Pro 2。方法训练单一可扩展网络同时处理图像与视频，在原生分辨率下预测稠密度量深度，使结果同时具备度量精度、锐利边界与时序一致性。作者发布一系列模型，在度量精度、锐利度、时序一致性与运行时间上形成新的帕累托前沿。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.26595",
@@ -3742,7 +3928,9 @@
     "published": "2026-11-19T18:51:58Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "该工作针对Code2Video中代理建模与提示构造缺乏系统研究的问题，通过受控实验与盲测人评考察代理粒度、物理仿真和提示策略的收益与代价，进而提出任务自适应框架Coda-DaVinci，可在代理引导与直接生成间选择，并协调多智能体修复，提升指令遵循、场景一致性与物理合理性。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.26366",
@@ -3760,7 +3948,9 @@
     "published": "2026-11-19T16:33:02Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "该研究关注视频世界模型跨环境迁移时的视觉校准问题：仅凭外观难以判断当前物理规则，而不同条件的数据量不均会导致长尾分布，使模型偏向常见规则。作者提出TailWorld基准，通过两条参考未来轨迹衡量预测偏向；并提出RIFT方法，学习不同规则对物体运动的影响以推断当前规则，实现演示规则向新初始状态的迁移。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.26164",
@@ -3796,7 +3986,9 @@
     "published": "2026-11-19T12:55:04Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "PaveSplat面向逐像素前馈高斯泼溅中表面覆盖不牢的问题：由深度解析计算的面元协方差在深度框架病态处无法修正朝向，导致更高分辨率重渲染时出现孔洞。该方法保留解析协方差作为初始化，并加入恒等初始化的单位四元数残差，仅在有助于渲染时重定向面元使其重新贴合表面，从而在跨渲染分辨率下保持稳健的视觉质量。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.25626",
@@ -3815,7 +4007,9 @@
     "published": "2026-11-19T07:14:01Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "检验视频世界模型是否真正学到物理规律。作者设计非线性受迫响应实验，以激励晃动悬挂物支撑，引入视觉—数值双条件并仅用流匹配损失适配六个图生视频骨干。Wan预测准确并可泛化到未见激励、物体、姿态与场景；三级基于泰勒展开的测试显示多数模型复现线性响应与高阶非线性软化，但也暴露状态估计或传播错误下的失效。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.26540",
@@ -3833,7 +4027,9 @@
     "published": "2026-11-19T18:17:38Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "该工作针对音频驱动说话人视频扩散模型需数十步去噪并依赖多秒音频前瞻、难用于实时流式场景的问题，提出AURA。它以滚动KV缓存逐块生成视频，仅需当前块音频即可开始，提供1.3B与5B两种规模；两阶段蒸馏先用分块滑动窗口因果注意力对齐学生与教师轨迹，再用分布匹配蒸馏配合反向模拟缩小差距。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.26516",
@@ -4002,7 +4198,9 @@
     "published": "2026-11-19T07:18:47Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "该研究指出视频生成器作为世界模型评测中的悖论：减少去噪步数可提高物理指标，却让视频模糊或提前停止；原因是Physics-IQ仅与单一真实记录比较，可能奖励生成结果方差缩小。方法提出Kernel Physics-IQ，仅需每条件两个独立样本即可在期望上消除该偏差，并在受控系统验证其偏好真实分布。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.25338",
