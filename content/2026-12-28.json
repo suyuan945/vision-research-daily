@@ -1,0 +1,95 @@
+{
+  "title": "视觉研究日报：世界模型、动态高斯重建与可控视频编辑",
+  "summary": "本期从近24小时 arXiv 记录中筛选 6 篇视觉重点论文：世界模型方向保留语言中心化、机器人控制与空间结构化三类证据；动态/稀疏视角重建方向纳入 DUET 与 4D 非刚性配准；可控生成与几何基础模型方向纳入视频编辑编码化与全景重建。同步稀疏多视角动态重建在输入记录中证据不足，未强行选入。",
+  "tags": [
+    "世界模型",
+    "动态重建",
+    "高斯渲染",
+    "三维几何",
+    "可控生成",
+    "多模态 / 具身视觉"
+  ],
+  "highlights": [
+    "语言中心化世界模型将因果推理放回文本状态，视频生成退为渲染器",
+    "Motion World Models 以 RGB 预测、像素运动与相对深度联合支撑机器人控制",
+    "DUET 区分动态高斯渲染的预测误差与观测支撑，揭示稀疏单相机场景下两者趋同",
+    "4D-FAR 从稀疏对应前馈重建稠密 4D 非刚性形变场，强调 SE(3) 等变与实时性",
+    "Video Editing as Coding 将视频编辑转为可执行 3D 场景程序，便于几何与物理约束检查",
+    "PanoDPG 按任务解耦全景相机位姿与高分辨率几何重建"
+  ],
+  "markdown": "## 语言中心化因果世界模型\n[arXiv](https://arxiv.org/abs/2612.41447)\n面向视频世界模型将语言仅作浅层提示的问题，提出语言中心化设计：每隔数帧由语言模型生成密集状态描述，流匹配视频生成器仅渲染文本未覆盖的部分，二者共享交错历史的注意力并联合训练。在 rollout 稳定性与记忆两类世界模型核心挑战上报告显著改善。适用于需要因果状态追踪与长程一致性的场景；但密集文本状态会带来语言模型推理成本，且仅在给定记录中报告了这两类指标，复现状态未核实。\n\n## Motion World Models for Robot Control\n[arXiv](https://arxiv.org/abs/2612.41448)\n将预训练图文到视频扩散模型改造为 Motion Dreamer，以纯 RGB 观测和语言指令联合预测未来 RGB 帧、稠密像素运动与相对深度，再由 Transformer Action Expert 一次前向输出动作块。运动与几何预测使未来场景变化显式化，并反过来改善预测 RGB 质量；多个机器人学习基准上任务成功率优于纯 RGB 世界模型等基线。作者声明已开放代码与模型；限制在于依赖预训练扩散模型与多模态预测开销。\n\n## DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting\n[arXiv](https://arxiv.org/abs/2612.34987)\n在冻结的动态高斯重建上附加两个后验输出：一个由模型不确定性信号估计预测误差，另一个由训练视角证据度量观测支撑。在 DyCheck 上跨三个骨干验证，两类信号刻画不同失败模式——误差分数擅长排序渲染误差，支撑分数对欠观测区域的 AUROC 达 0.85–0.91，仅在极端稀疏单相机采集下二者趋同。对动态重建的补视角与不确定性诊断有直接价值。单目/多机位、相机标定与同步条件来源未说明，标注未核实；补采帧在低支撑区域带来更大 L1 改善。\n\n## 4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences\n[arXiv](https://arxiv.org/abs/2612.38684)\n针对大运动、噪声与遮挡下的 4D 非刚性点云配准，提出前馈框架：以 Heat Kernel Signature 引导的软划分分配容量，将稀疏对应聚合为局部形变 token，经时空分解注意力细化后解码为连续 3D 位移场，并保持 SE(3) 等变性。在 DeformingThings4D 等基准上兼顾精度与速度。适用于动态场景理解与人体运动捕捉；是否为多机位同步采集、相机标定方式来源未说明，标注未核实；代码与可视化已提供链接。\n\n## Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs\n[arXiv](https://arxiv.org/abs/2612.39604)\n将指令视频编辑从像素/潜空间迁移到可执行 3D 场景代码：重建智能体先把源视频提升为可复用 3D 场景程序，编辑智能体在内循环快速测试与修改场景代码，外循环依视觉反馈评估生成视频并迭代修订。相较隐式打包几何与动力学的端到端方法，该接口使视角变化、物理约束与多指令编辑的错误可检查、可修正，且无需视频编辑训练。适用于需几何一致性与可解释编辑的流程；代码状态未核实。\n\n## PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction\n[arXiv](https://arxiv.org/abs/2612.40650)\n面向高分辨率全景三维重建的计算瓶颈，提出双分支框架：在低分辨率等距柱状图上做全局相机推理，在高分辨率立方体视图上做细节几何重建，并以 register token 交换上下文。其观察是几何受益于高分辨率而位姿精度在中等分辨率即达峰。作为几何基础模型式的前馈全景重建方案，适用于机器人、VR 等 360 度场景；记录未给出下游监督或标定细节，复现状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.41447",
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
+      "url": "https://arxiv.org/abs/2612.41447",
+      "published": "2026-12-24T18:59:21Z",
+      "topics": [
+        "世界模型"
+      ],
+      "comments": "Project page: https://primecai.github.io/lcwm/"
+    },
+    {
+      "id": "2612.41448",
+      "title": "Motion World Models for Robot Control",
+      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "url": "https://arxiv.org/abs/2612.41448",
+      "published": "2026-12-24T18:59:23Z",
+      "topics": [
+        "视频生成",
+        "世界模型"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.34987",
+      "title": "DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting",
+      "summary": "Dynamic Gaussian Splatting reconstructs time-varying scenes efficiently, but its renders do not indicate where predictions are likely to be inaccurate or where the training observations provide insufficient evidence. To study when the two failure modes separate and when they should be combined, we introduce DUET, a framework that attaches two post-hoc outputs to a frozen dynamic Gaussian reconstruction. One score estimates predictive error from model-derived uncertainty signals, and the other score measures observation support from training-view evidence. We evaluate each output against its corresponding task to understand whether predicting rendering error also reveals insufficient observation support. Across three backbones on DyCheck, the two signals capture different failure modes. The predictive error score is strong for ranking rendering error but weak in identifying lack of support, while the support score reaches $0.85$--$0.91$ AUROC against image-derived covisibility labels. The two signals become more aligned only under extremely sparse single-camera capture. At matched predicted error, newly acquired frames reduce L1 error by $17.7\\times10^{-3}$ more in low-support regio",
+      "url": "https://arxiv.org/abs/2612.34987",
+      "published": "2026-12-21T15:12:56Z",
+      "topics": [
+        "动态重建",
+        "高斯渲染"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.38684",
+      "title": "4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences",
+      "summary": "Dynamic scene understanding and human motion capture relies on 4D non-rigid point cloud registration, which must satisfy four central requirements: high accuracy under large motion, robustness to sensor noise and occlusions, real-time computational efficiency, and SE(3)-equivariance under arbitrary sensor viewpoints. Existing methods struggle to simultaneously meet these demands, either relying on slow test-time optimization or failing to reliably propagate sparse, noisy correspondences across dynamic surfaces. We introduce 4D-FAR, a feed-forward framework that satisfies all four criteria by reconstructing dense, temporally coherent deformation fields from sparse correspondences. 4D-FAR decomposes the source geometry into Heat Kernel Signature (HKS)-guided soft partitions that allocate more capacity to geometrically complex regions. Within each partition, sparse correspondences are aggregated into local deformation tokens, which are refined across space and time using factorized attention. These tokens are then decoded and smoothly blended across the surface to recover continuous 3D displacements. 4D-FAR outperforms state-of-the-art methods in both accuracy and speed on DeformingTh",
+      "url": "https://arxiv.org/abs/2612.38684",
+      "published": "2026-12-23T09:23:50Z",
+      "topics": [
+        "三维几何"
+      ],
+      "comments": "Code and visualizations are available at: https://lorenzopettinari.github.io/4DFAR/"
+    },
+    {
+      "id": "2612.39604",
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of modern LLM coding agents, this interface unlocks long-horizon planning, geometric computation, and physics simulation with no video-editing training. We build a two-loop editing workflow driven by general coding agents. A reconstruction agent first lifts a source video into a reusable 3D scene program. In the inner loop, an editing agent rapidly tests and refines the 3D scene code and edits the first frame as needed, without costly video generation. In the outer loop, the agent evaluates the generated video against the editing instruction and uses visual feedback to guide further revisions in the in",
+      "url": "https://arxiv.org/abs/2612.39604",
+      "published": "2026-12-23T17:47:33Z",
+      "topics": [
+        "视频生成",
+        "可控生成"
+      ],
+      "comments": "Project page: https://nagara214.github.io/video-editing-as-coding/"
+    },
+    {
+      "id": "2612.40650",
+      "title": "PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction",
+      "summary": "Panoramic imagery captures 360-degree scene context for applications such as robotics and virtual reality. However, its wide field of view limits local detail at low resolution, making high-resolution inputs important for accurate, high-fidelity 3D reconstruction. Feed-forward panoramic 3D reconstruction becomes computationally expensive at high resolution, especially when pose estimation and dense geometry reconstruction share global interactions. Our key observation is that geometry benefits from higher resolution, while pose accuracy peaks at moderate resolutions. This motivates task-specific processing for pose and geometry. We propose PanoDPG, a dual-branch framework that performs global camera reasoning on low-resolution equirectangular images and detailed geometry reconstruction on high-resolution cubemap views. This design preserves the broad panoramic context needed for pose estimation while reducing spherical distortion and retaining fine-grained details for geometry prediction. The two branches communicate through register tokens, which also exchange context across cubemap groups without all-to-all interaction among high-resolution tokens. Experiments on multiple dataset",
+      "url": "https://arxiv.org/abs/2612.40650",
+      "published": "2026-12-24T09:18:34Z",
+      "topics": [
+        "三维几何",
+        "几何基础模型"
+      ],
+      "comments": ""
+    }
+  ],
+  "date": "2026-12-28",
+  "kind": "自动生成 · 网页日报"
+}

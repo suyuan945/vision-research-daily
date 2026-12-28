@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本期从近24小时 arXiv 记录中筛选 6 篇视觉重点论文：世界模型方向保留语言中心化、机器人控制与空间结构化三类证据；动态/稀疏视角重建方向纳入 DUET 与 4D 非刚性配准；可控生成与几何基础模型方向纳入视频编辑编码化与全景重建。同步稀疏多视角动态重建在输入记录中证据不足，未强行选入。"><title>视觉研究日报：世界模型、动态高斯重建与可控视频编辑 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-28 / 自动生成 · 网页日报</div><h1>视觉研究日报：世界模型、动态高斯重建与可控视频编辑</h1><p class="article-intro">本期从近24小时 arXiv 记录中筛选 6 篇视觉重点论文：世界模型方向保留语言中心化、机器人控制与空间结构化三类证据；动态/稀疏视角重建方向纳入 DUET 与 4D 非刚性配准；可控生成与几何基础模型方向纳入视频编辑编码化与全景重建。同步稀疏多视角动态重建在输入记录中证据不足，未强行选入。</p><div class="tag-list"><span class="tag">世界模型</span><span class="tag">动态重建</span><span class="tag">高斯渲染</span><span class="tag">三维几何</span><span class="tag">可控生成</span><span class="tag">多模态 / 具身视觉</span></div></div><article class="prose"><h2>语言中心化因果世界模型</h2>
+<p><a href="https://arxiv.org/abs/2612.41447">arXiv</a>
+面向视频世界模型将语言仅作浅层提示的问题，提出语言中心化设计：每隔数帧由语言模型生成密集状态描述，流匹配视频生成器仅渲染文本未覆盖的部分，二者共享交错历史的注意力并联合训练。在 rollout 稳定性与记忆两类世界模型核心挑战上报告显著改善。适用于需要因果状态追踪与长程一致性的场景；但密集文本状态会带来语言模型推理成本，且仅在给定记录中报告了这两类指标，复现状态未核实。</p>
+<h2>Motion World Models for Robot Control</h2>
+<p><a href="https://arxiv.org/abs/2612.41448">arXiv</a>
+将预训练图文到视频扩散模型改造为 Motion Dreamer，以纯 RGB 观测和语言指令联合预测未来 RGB 帧、稠密像素运动与相对深度，再由 Transformer Action Expert 一次前向输出动作块。运动与几何预测使未来场景变化显式化，并反过来改善预测 RGB 质量；多个机器人学习基准上任务成功率优于纯 RGB 世界模型等基线。作者声明已开放代码与模型；限制在于依赖预训练扩散模型与多模态预测开销。</p>
+<h2>DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting</h2>
+<p><a href="https://arxiv.org/abs/2612.34987">arXiv</a>
+在冻结的动态高斯重建上附加两个后验输出：一个由模型不确定性信号估计预测误差，另一个由训练视角证据度量观测支撑。在 DyCheck 上跨三个骨干验证，两类信号刻画不同失败模式——误差分数擅长排序渲染误差，支撑分数对欠观测区域的 AUROC 达 0.85–0.91，仅在极端稀疏单相机采集下二者趋同。对动态重建的补视角与不确定性诊断有直接价值。单目/多机位、相机标定与同步条件来源未说明，标注未核实；补采帧在低支撑区域带来更大 L1 改善。</p>
+<h2>4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences</h2>
+<p><a href="https://arxiv.org/abs/2612.38684">arXiv</a>
+针对大运动、噪声与遮挡下的 4D 非刚性点云配准，提出前馈框架：以 Heat Kernel Signature 引导的软划分分配容量，将稀疏对应聚合为局部形变 token，经时空分解注意力细化后解码为连续 3D 位移场，并保持 SE(3) 等变性。在 DeformingThings4D 等基准上兼顾精度与速度。适用于动态场景理解与人体运动捕捉；是否为多机位同步采集、相机标定方式来源未说明，标注未核实；代码与可视化已提供链接。</p>
+<h2>Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs</h2>
+<p><a href="https://arxiv.org/abs/2612.39604">arXiv</a>
+将指令视频编辑从像素/潜空间迁移到可执行 3D 场景代码：重建智能体先把源视频提升为可复用 3D 场景程序，编辑智能体在内循环快速测试与修改场景代码，外循环依视觉反馈评估生成视频并迭代修订。相较隐式打包几何与动力学的端到端方法，该接口使视角变化、物理约束与多指令编辑的错误可检查、可修正，且无需视频编辑训练。适用于需几何一致性与可解释编辑的流程；代码状态未核实。</p>
+<h2>PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction</h2>
+<p><a href="https://arxiv.org/abs/2612.40650">arXiv</a>
+面向高分辨率全景三维重建的计算瓶颈，提出双分支框架：在低分辨率等距柱状图上做全局相机推理，在高分辨率立方体视图上做细节几何重建，并以 register token 交换上下文。其观察是几何受益于高分辨率而位姿精度在中等分辨率即达峰。作为几何基础模型式的前馈全景重建方案，适用于机器人、VR 等 360 度场景；记录未给出下游监督或标定细节，复现状态未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+</article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>

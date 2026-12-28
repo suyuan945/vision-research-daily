@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-27T10:29:22+08:00",
+  "checked_at": "2026-12-28T10:46:59+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -608,6 +608,20 @@
       "paper_ids": [
         "2602.17659"
       ]
+    },
+    {
+      "id": "1513565932",
+      "name": "BorisFX-Download/.github",
+      "url": "https://github.com/BorisFX-Download/.github",
+      "description": "Boris FX is a professional software company specializing in visual effects, motion graphics, video editing tools, and audio production solutions.",
+      "created_at": "2026-12-27T09:36:33Z",
+      "first_seen": "2026-12-28",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1501036787",
@@ -1465,6 +1479,20 @@
       "paper_ids": []
     },
     {
+      "id": "1510363315",
+      "name": "GNZ48LKJ/AI-text-to-image",
+      "url": "https://github.com/GNZ48LKJ/AI-text-to-image",
+      "description": "自定义接入图像模型，AI文生图、图生图",
+      "created_at": "2026-12-24T16:26:30Z",
+      "first_seen": "2026-12-28",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1455585943",
       "name": "GolovchenkoA/text-to-image",
       "url": "https://github.com/GolovchenkoA/text-to-image",
@@ -1493,6 +1521,20 @@
       "paper_ids": [
         "2612.08518"
       ]
+    },
+    {
+      "id": "1505264864",
+      "name": "gracech0322-cmd/seedance-2-6-api",
+      "url": "https://github.com/gracech0322-cmd/seedance-2-6-api",
+      "description": "Seedance 2.6 & Flash API guide with Python, JavaScript and cURL examples. Native 4K video generation, multimodal references, video editing and extension. Get 200 free trial credits on SeeGen AI.",
+      "created_at": "2026-12-21T07:02:38Z",
+      "first_seen": "2026-12-28",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
     },
     {
       "id": "662028682",
@@ -2109,7 +2151,7 @@
       "id": "1509891167",
       "name": "justianbuilds/OpenPersonGS",
       "url": "https://github.com/justianbuilds/OpenPersonGS",
-      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
       "created_at": "2026-12-24T09:21:01Z",
       "first_seen": "2026-12-25",
       "license": "MIT",
@@ -3325,6 +3367,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1513436679",
+      "name": "realTaki/animake",
+      "url": "https://github.com/realTaki/animake",
+      "description": "Reusable procedural character modelling, multi-view reconstruction and fitting",
+      "created_at": "2026-12-27T07:00:02Z",
+      "first_seen": "2026-12-28",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多视角重建"
       ],
       "paper_ids": []
     },
@@ -4683,6 +4739,20 @@
       "paper_ids": []
     },
     {
+      "id": "1513881484",
+      "name": "xuebinxu0724-arch/office-3d-tour",
+      "url": "https://github.com/xuebinxu0724-arch/office-3d-tour",
+      "description": "3D Gaussian Splatting interactive office tour",
+      "created_at": "2026-12-27T14:52:37Z",
+      "first_seen": "2026-12-28",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1481880280",
       "name": "yangruoliu/MoPlan",
       "url": "https://github.com/yangruoliu/MoPlan",
@@ -4969,6 +5039,20 @@
       "paper_ids": []
     },
     {
+      "id": "1511894533",
+      "name": "zynordev/Ebruli",
+      "url": "https://github.com/zynordev/Ebruli",
+      "description": "Türkçe text-to-image: Z-Image (6B) ince ayarı",
+      "created_at": "2026-12-25T23:02:17Z",
+      "first_seen": "2026-12-28",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1468848873",
       "name": "ZzxArthur/vla-learning",
       "url": "https://github.com/ZzxArthur/vla-learning",
@@ -4984,6 +5068,45 @@
     }
   ],
   "events": [
+    {
+      "id": "repo:1513881484",
+      "repository_id": "1513881484",
+      "kind": "new",
+      "date": "2026-12-27T14:52:37Z",
+      "first_seen": "2026-12-28",
+      "title": "xuebinxu0724-arch/office-3d-tour",
+      "url": "https://github.com/xuebinxu0724-arch/office-3d-tour"
+    },
+    {
+      "id": "repo:1513565932",
+      "repository_id": "1513565932",
+      "kind": "new",
+      "date": "2026-12-27T09:36:33Z",
+      "first_seen": "2026-12-28",
+      "title": "BorisFX-Download/.github",
+      "url": "https://github.com/BorisFX-Download/.github"
+    },
+    {
+      "id": "repo:1513436679",
+      "repository_id": "1513436679",
+      "kind": "new",
+      "date": "2026-12-27T07:00:02Z",
+      "first_seen": "2026-12-28",
+      "title": "realTaki/animake",
+      "url": "https://github.com/realTaki/animake"
+    },
+    {
+      "id": "release:499232622",
+      "repository_id": "1507534732",
+      "kind": "release",
+      "date": "2026-12-27T06:01:36Z",
+      "first_seen": "2026-12-28",
+      "title": "v0.1.1 — Cinematic Poster Video Editing",
+      "version": "v0.1.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/Akhilappu1527/cinematic-poster-video-editing/releases/tag/v0.1.1"
+    },
     {
       "id": "release:498965621",
       "repository_id": "1504220028",
@@ -5042,6 +5165,15 @@
       "url": "https://github.com/mamuncseru/Embodied-Vision-Language-Action-Agent"
     },
     {
+      "id": "repo:1511894533",
+      "repository_id": "1511894533",
+      "kind": "new",
+      "date": "2026-12-25T23:02:17Z",
+      "first_seen": "2026-12-28",
+      "title": "zynordev/Ebruli",
+      "url": "https://github.com/zynordev/Ebruli"
+    },
+    {
       "id": "release:497715670",
       "repository_id": "1504220028",
       "kind": "release",
@@ -5075,6 +5207,18 @@
       "url": "https://github.com/ManoRanjith-04/Text-to-Image-Genration"
     },
     {
+      "id": "release:497321293",
+      "repository_id": "1510363315",
+      "kind": "release",
+      "date": "2026-12-25T12:51:33Z",
+      "first_seen": "2026-12-28",
+      "title": "AI 扩图工作台（空白版）v1.0.1",
+      "version": "v1.0.1",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/GNZ48LKJ/AI-text-to-image/releases/tag/v1.0.1"
+    },
+    {
       "id": "repo:1511212525",
       "repository_id": "1511212525",
       "kind": "new",
@@ -5082,6 +5226,27 @@
       "first_seen": "2026-12-26",
       "title": "Zanue/Dropout-Forcing",
       "url": "https://github.com/Zanue/Dropout-Forcing"
+    },
+    {
+      "id": "release:496378213",
+      "repository_id": "1510363315",
+      "kind": "release",
+      "date": "2026-12-24T16:52:09Z",
+      "first_seen": "2026-12-28",
+      "title": "AI 扩图工作台（空白版）v1.0.0",
+      "version": "v1.0.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/GNZ48LKJ/AI-text-to-image/releases/tag/v1.0.0"
+    },
+    {
+      "id": "repo:1510363315",
+      "repository_id": "1510363315",
+      "kind": "new",
+      "date": "2026-12-24T16:26:30Z",
+      "first_seen": "2026-12-28",
+      "title": "GNZ48LKJ/AI-text-to-image",
+      "url": "https://github.com/GNZ48LKJ/AI-text-to-image"
     },
     {
       "id": "repo:1510126621",
@@ -5466,6 +5631,15 @@
       "first_seen": "2026-12-22",
       "title": "hdy117/video_generation",
       "url": "https://github.com/hdy117/video_generation"
+    },
+    {
+      "id": "repo:1505264864",
+      "repository_id": "1505264864",
+      "kind": "new",
+      "date": "2026-12-21T07:02:38Z",
+      "first_seen": "2026-12-28",
+      "title": "gracech0322-cmd/seedance-2-6-api",
+      "url": "https://github.com/gracech0322-cmd/seedance-2-6-api"
     },
     {
       "id": "repo:1505177674",
