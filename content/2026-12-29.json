@@ -1,0 +1,100 @@
+{
+  "title": "视觉研究日报：动态重建、4D 生成与可控生成",
+  "summary": "本期从近 24 小时 arXiv 记录中筛选 6 篇视觉研究重点论文，覆盖同步多视角动态高斯重建、单目 4D 生成、4K 视频编辑、世界模型、图像概念绑定与无线交互。同步多机位与相机标定条件在来源中未充分说明的，已标注未核实。",
+  "tags": [
+    "动态重建",
+    "4D 重建",
+    "4D 生成",
+    "可控生成",
+    "世界模型",
+    "图像生成",
+    "高斯渲染"
+  ],
+  "highlights": [
+    "STAGEs 面向单图到同步多视角视频的免优化动态高斯重建，但多机位标定与同步条件未核实。",
+    "CoMO4D 从单目视频生成多物体 4D 场景，明确输出每帧空间状态与共享规范几何。",
+    "TLK-Edit 将编辑能力从 540p/1080p 迁移至原生 4K，提供局部交互与低分辨率引导。",
+    "ProxyAnything、PhyStory 与 TerraWeld 分别覆盖世界模型代理合成、长时记忆与持久 3D 世界。",
+    "StableCtrl 与 BATCON 分别解决单步编辑稳定性与文本到图像概念绑定。"
+  ],
+  "markdown": "## STAGEs：面向多输入的静态-动态自适应高斯重建\n[arXiv](https://arxiv.org/abs/2612.42756)\n\n研究问题：从单张图像、静态多视角图像、单目视频以及同步多视角视频四类输入统一重建自由视点可探索的高斯场景，且不做逐场景优化。方法：先用冻结几何骨干估计相机与深度，再融合几何特征、外观和相机射线预测高斯属性及动态概率；静态高斯跨视角与时间聚合，动态高斯只在同一观测时间戳内融合，并加入表面外观一致性和覆盖度目标以减少视角变化时的点状碎片。证据与差异：摘要报告在静态多视角和单目动态重建上表现较强，但未给出具体数值指标。适用场景：自由视点导航与动态场景表示。限制：摘要未说明同步多机位相机的标定方式、配准与同步精度，多机位条件未核实；也不等价于完整的 4D 生成。复现状态：未核实。\n\n## CoMO4D：单目视频的多物体 4D 生成式重建\n[arXiv](https://arxiv.org/abs/2612.41988)\n\n研究问题：在遮挡下从单目视频重建时序一致的多物体 4D 场景，保留语义对象组织与时空一致性。方法：用单个共享规范几何与逐帧空间状态表示每个被跟踪的动态刚体；结合单目深度与语义线索构造对象级点云序列，并通过语义区域、对象间关系、跨帧时序推理及自适应门控融合补全观测；同时构建 CARLA 数据集 CoScene4D 提供结构语义、几何、空间与时间监督。证据与差异：摘要说明方法直接建模每个物体的共享几何与逐帧状态演化，强调在遮挡下保持对象组织；未给出量化指标。适用场景：从单目视频获得可随时间变化的对象级三维表示。限制：输入为单目视频，未涉及多机位、相机标定与同步条件（未核实）；对遮挡与刚体假设的依赖需查看实验。复现状态：未核实。\n\n## TLK-Edit：面向原生 4K 的免训练分辨率迁移视频编辑\n[arXiv](https://arxiv.org/abs/2612.43007)\n\n研究问题：高分辨率配对编辑数据稀缺，直接把已有编辑器用于 4K 视频代价高且质量下降。方法：在主要使用线性注意力的扩散 Transformer 中引入 Transferable Locality Kernel，把目标与对齐源的交互限制在固定时空邻域，使每 token 交互范围与注意力开销跨分辨率恒定；再用共享权重的两遍流程，先生成低分辨率编辑预览，再将其作为全局引导进行全分辨率编辑。证据与差异：摘要报告仅用 540p 与 1080p 编辑对训练，在自建 TLK-4K Bench 上编辑质量超过现有编辑器；训练和评测均基于编辑对，未显示相机条件或跨视角一致性证据。适用场景：超分辨率视频编辑与大范围可控修改。限制：摘要关注编辑质量与分辨率迁移，长视频与相机一致性未验证。复现状态：未核实。\n\n## ProxyAnything：面向代码世界模型的可扩展视频代理合成\n[arXiv](https://arxiv.org/abs/2612.42000)\n\n研究问题：代码世界模型的神经渲染器需要视频与同场景简化代理成对数据，真实素材做 3D 重建获取代理代价高且易错。方法：训练 Video-to-Proxy 模型从成对图像学习代理外观；用代理关键帧与深度引导冻结视频生成器，再跟踪源视频运动以过滤突变与漂移；联合真实素材保留片段与图像对训练，并构建 ProxyAnything-200K（208,067 个视频-代理对，298.2 小时）。证据与差异：摘要称在真实素材与游戏基准综合排名第一；在 Core150 上相对深度误差比 ProxyVerse 低 45.3%，未微调即可使用。适用场景：世界模型、动作条件视频生成与三维几何监督。限制：代理是低多边形平面着色视图而非真实材质，未展示相机标定或跨视角一致性的定量证据；同步条件未核实。复现状态：代码链接已给出（github.com/wangpuyi/ProxyAnything），未核实实际可运行性。\n\n## PhyStory：持久时序记忆的实时自我中心世界模型\n[arXiv](https://arxiv.org/abs/2612.42818)\n\n研究问题：自我中心世界模型需要记住物体离开视野后发生的事件（如哪个抽屉被打开、杯子里放了什么），多数长时视频世界模型依赖相机重叠或滑动窗口，丢掉中间动作。方法：5B 开源模型每个 30fps 片段关注最多 2,048 帧历史（约 17 分钟），历史带相机位姿、手部骨架与时间戳；用 FlowDelta 线性注意力与块稀疏注意力降低开销；在 WMData 上训练，并用 CausalStream 蒸馏为 3 步实时模型。证据与差异：摘要报告在 LotusTea-Bench 上对交互后状态回忆比 Seedance 2.0 高 19 点，并可从单图生成长时视频。适用场景：长时具身交互、动作条件预测与实时世界模拟。限制：依赖相机位姿与手部骨架标注，实际部署的位姿精度未核实；多机位同步条件不适用或未核实。复现状态：开放模型，代码未核实。\n\n## TerraWeld：从不完美生成视图重建持久 3D 高斯世界\n[arXiv](https://arxiv.org/abs/2612.42213)\n\n研究问题：世界生成既需高质量新视角，也需在新视角上保持结构纹理的持久 3D 重建。方法：从稀疏生成全景构建几何骨架，用相机条件前馈 3D 重建模型做分块深度对齐（TerraAlign）减少跨视角表面分离，用前馈高斯预测器初始化属性，再逐位置采样渲染方向视图，用单步参考条件扩散 Transformer（TerraFix）恢复后固定目标做多次高斯更新。证据与差异：摘要报告在 50 个场景上验证，强调跨视角几何一致性与持久纹理，但未给出量化数值。适用场景：稀疏全景输入下的世界生成与几何一致渲染。限制：生成视图本身不完美，依赖条件扩散修复；跨视角一致性来自渲染结果而非相机标定同步的多机位采集。复现状态：项目页链接已给出，代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.42756",
+      "title": "STAGEs: Static-Temporal Adaptive Gaussian Estimation",
+      "summary": "Free-viewpoint exploration of dynamic scenes requires temporally faithful reconstruction and coherent appearance under viewpoint changes. We present \\textbf{STAGEs}, \\textbf{S}tatic-\\textbf{T}emporal \\textbf{A}daptive \\textbf{G}aussian \\textbf{Es}timation, a unified feed-forward framework for Gaussian scene reconstruction from single images, static multi-view images, monocular videos, and synchronized multi-view videos, without per-scene optimization. STAGEs estimates cameras and depth with a frozen geometry backbone, then combines geometric features, appearance, and camera rays to predict Gaussian attributes and dynamic probabilities. These probabilities guide static--temporal fusion: static Gaussians are aggregated across views and time, while dynamic Gaussians are fused only within each observed timestamp. Our training objectives encourage coherent surface appearance and complete coverage, reducing fragmented, point-like artifacts during viewpoint changes. The resulting dynamic Gaussian scenes support free-viewpoint navigation at observed times, with adjustable spatial fusion. Experiments demonstrate strong performance in static multi-view and monocular dynamic reconstruction. P",
+      "url": "https://arxiv.org/abs/2612.42756",
+      "published": "2026-12-26T12:07:06Z",
+      "topics": [
+        "动态重建",
+        "三维几何"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.41988",
+      "title": "CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video",
+      "summary": "Observation-conditioned generative reconstruction of temporally consistent multi object 4D scenes from a monocular video is fundamental to dynamic scene mod eling, yet existing methods often struggle to retain semantic object organization and maintain spatial and temporal consistency under occlusion. We propose CoMO4D, a structured generative 4D reconstruction framework that explicitly represents each tracked dynamic rigid object with a single shared canonical ge ometry and a sequence of frame-wise spatial states, thereby describing both the stable object structure and its time-varying spatial evolution throughout the video. CoMO4D combines monocular depth estimates with semantic cues to construct object-level point-cloud sequences. At its core is a spatiotemporal completion mechanism that integrates semantic-region and inter-object relational reasoning, cross-frame temporal reasoning, and adaptive gated fusion to aggregate comple mentary observations for canonical geometry reconstruction and consistent frame wise object-state prediction. We further construct CoScene4D, a CARLA-based 4D dataset for structured semantic, geometric, spatial, and temporal supervision. CoMO4D is trained",
+      "url": "https://arxiv.org/abs/2612.41988",
+      "published": "2026-12-25T09:26:54Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "4D 生成"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.43007",
+      "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "summary": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a si",
+      "url": "https://arxiv.org/abs/2612.43007",
+      "published": "2026-12-26T19:50:56Z",
+      "topics": [
+        "可控生成"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.42000",
+      "title": "ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models",
+      "summary": "Code World Models use executable 3D programs to control video generation, but training their neural renderers requires large collections of videos paired with simplified renderings of the same scenes. For real footage, obtaining these proxies through 3D reconstruction is costly and error-prone. We show that a renderer can learn from proxies inferred directly from real footage and then follow proxies rendered by code, as both encode scene layout, object motion, and camera trajectories in a sequence of flat-shaded, low-poly views. We introduce ProxyAnything, a Video-to-Proxy model that learns proxy appearance from paired images. To obtain video supervision, we guide a frozen video generator with proxy keyframes and depth, then track motion in the source footage to filter out abrupt jumps and gradual drift. Trained jointly on the retained clips and image pairs, ProxyAnything ranks first overall on both real footage and gameplay benchmarks. We use this approach to build ProxyAnything-200K, a collection of 208,067 video-proxy pairs spanning 298.2 hours. With a renderer trained on these pairs, our system achieves 45.3% lower relative depth error than ProxyVerse on Core150. Without fine-t",
+      "url": "https://arxiv.org/abs/2612.42000",
+      "published": "2026-12-25T09:42:03Z",
+      "topics": [
+        "视频生成",
+        "世界模型",
+        "三维几何"
+      ],
+      "comments": "17 pages, 10 figures, 9 tables. Project page: https://wangpuyi.github.io/ProxyAnything-page/ Code: https://github.com/wangpuyi/ProxyAnything"
+    },
+    {
+      "id": "2612.42818",
+      "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+      "summary": "Hands change the world; cameras only look at it. An egocentric world model must therefore remember not only where things are but what happened to them, such as which drawer was opened or what went into a cup, long after those objects leave the view. Most long-horizon video world models build a retrieval rule such as camera overlap or a sliding window into training, which discards the intervening actions that explain these changes. We present PhyStory, an open-source 5B egocentric world model that instead keeps the full chronological history in context. Each 30 fps chunk attends to up to 2,048 past frames, about 17 minutes, tagged with camera pose, hand skeletons and timestamps, so the model learns end to end how actions alter the scene. A hybrid backbone without dense attention makes this affordable: FlowDelta linear-attention layers carry the evolving state, block-sparse layers retrieve fine detail, and history is encoded once per chunk. We train on WMData, over 110M egocentric clips under a unified camera and hand interface, and distill a 3-step real-time model with CausalStream. On LotusTea-Bench, PhyStory recalls post-interaction state 19 points better than Seedance 2.0, and it",
+      "url": "https://arxiv.org/abs/2612.42818",
+      "published": "2026-12-26T14:01:17Z",
+      "topics": [
+        "世界模型",
+        "三维几何"
+      ],
+      "comments": "Technical Report, 54 pages. Project page: https://evophys.com/models/phystory/"
+    },
+    {
+      "id": "2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show",
+      "url": "https://arxiv.org/abs/2612.42213",
+      "published": "2026-12-25T15:11:49Z",
+      "topics": [
+        "世界模型",
+        "可控生成",
+        "三维几何",
+        "几何基础模型"
+      ],
+      "comments": "Project page: https://ealicesora.github.io/TerraWeld/"
+    }
+  ],
+  "date": "2026-12-29",
+  "kind": "自动生成 · 网页日报"
+}

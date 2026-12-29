@@ -1,5 +1,153 @@
 [
   {
+    "id": "2612.43007",
+    "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+    "url": "https://arxiv.org/abs/2612.43007",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "digests": [
+      "2026-12-29"
+    ],
+    "tags": [
+      "可控生成"
+    ],
+    "abstract": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a si",
+    "published": "2026-12-26T19:50:56Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://ziyang1106.github.io/TLK-Edit/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:14+00:00"
+  },
+  {
+    "id": "2612.42818",
+    "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+    "url": "https://arxiv.org/abs/2612.42818",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "digests": [
+      "2026-12-29"
+    ],
+    "tags": [
+      "世界模型",
+      "三维几何"
+    ],
+    "abstract": "Hands change the world; cameras only look at it. An egocentric world model must therefore remember not only where things are but what happened to them, such as which drawer was opened or what went into a cup, long after those objects leave the view. Most long-horizon video world models build a retrieval rule such as camera overlap or a sliding window into training, which discards the intervening actions that explain these changes. We present PhyStory, an open-source 5B egocentric world model that instead keeps the full chronological history in context. Each 30 fps chunk attends to up to 2,048 past frames, about 17 minutes, tagged with camera pose, hand skeletons and timestamps, so the model learns end to end how actions alter the scene. A hybrid backbone without dense attention makes this affordable: FlowDelta linear-attention layers carry the evolving state, block-sparse layers retrieve fine detail, and history is encoded once per chunk. We train on WMData, over 110M egocentric clips under a unified camera and hand interface, and distill a 3-step real-time model with CausalStream. On LotusTea-Bench, PhyStory recalls post-interaction state 19 points better than Seedance 2.0, and it",
+    "published": "2026-12-26T14:01:17Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://evophys.com/models/phystory/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:17+00:00"
+  },
+  {
+    "id": "2612.42756",
+    "title": "STAGEs: Static-Temporal Adaptive Gaussian Estimation",
+    "url": "https://arxiv.org/abs/2612.42756",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "digests": [
+      "2026-12-29"
+    ],
+    "tags": [
+      "动态重建",
+      "三维几何"
+    ],
+    "abstract": "Free-viewpoint exploration of dynamic scenes requires temporally faithful reconstruction and coherent appearance under viewpoint changes. We present \\textbf{STAGEs}, \\textbf{S}tatic-\\textbf{T}emporal \\textbf{A}daptive \\textbf{G}aussian \\textbf{Es}timation, a unified feed-forward framework for Gaussian scene reconstruction from single images, static multi-view images, monocular videos, and synchronized multi-view videos, without per-scene optimization. STAGEs estimates cameras and depth with a frozen geometry backbone, then combines geometric features, appearance, and camera rays to predict Gaussian attributes and dynamic probabilities. These probabilities guide static--temporal fusion: static Gaussians are aggregated across views and time, while dynamic Gaussians are fused only within each observed timestamp. Our training objectives encourage coherent surface appearance and complete coverage, reducing fragmented, point-like artifacts during viewpoint changes. The resulting dynamic Gaussian scenes support free-viewpoint navigation at observed times, with adjustable spatial fusion. Experiments demonstrate strong performance in static multi-view and monocular dynamic reconstruction. P",
+    "published": "2026-12-26T12:07:06Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "summary_zh": "STAGEs面向单图、静态多视角、单目视频和同步多视角视频的统一高斯重建，无需逐场景优化。它用冻结几何骨干估计相机与深度，结合几何特征、外观和相机光线预测高斯属性及动态概率，据此融合静态与时间高斯，并约束表面外观一致与覆盖完整，减少视角变化时的碎片伪影，支持可调空间融合的自由视点导航。",
+    "project_url": "https://inspatio.github.io/stages",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "链接待核实",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:12+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
+    "id": "2612.42213",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "url": "https://arxiv.org/abs/2612.42213",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "digests": [
+      "2026-12-29"
+    ],
+    "tags": [
+      "世界模型",
+      "可控生成",
+      "三维几何",
+      "几何基础模型"
+    ],
+    "abstract": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show",
+    "published": "2026-12-25T15:11:49Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://ealicesora.github.io/TerraWeld/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:18+00:00"
+  },
+  {
+    "id": "2612.42000",
+    "title": "ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models",
+    "url": "https://arxiv.org/abs/2612.42000",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "digests": [
+      "2026-12-29"
+    ],
+    "tags": [
+      "世界模型",
+      "视频生成",
+      "三维几何"
+    ],
+    "abstract": "Code World Models use executable 3D programs to control video generation, but training their neural renderers requires large collections of videos paired with simplified renderings of the same scenes. For real footage, obtaining these proxies through 3D reconstruction is costly and error-prone. We show that a renderer can learn from proxies inferred directly from real footage and then follow proxies rendered by code, as both encode scene layout, object motion, and camera trajectories in a sequence of flat-shaded, low-poly views. We introduce ProxyAnything, a Video-to-Proxy model that learns proxy appearance from paired images. To obtain video supervision, we guide a frozen video generator with proxy keyframes and depth, then track motion in the source footage to filter out abrupt jumps and gradual drift. Trained jointly on the retained clips and image pairs, ProxyAnything ranks first overall on both real footage and gameplay benchmarks. We use this approach to build ProxyAnything-200K, a collection of 208,067 video-proxy pairs spanning 298.2 hours. With a renderer trained on these pairs, our system achieves 45.3% lower relative depth error than ProxyVerse on Core150. Without fine-t",
+    "published": "2026-12-25T09:42:03Z",
+    "source": "arxiv_metadata",
+    "code_url": "https://github.com/wangpuyi/ProxyAnything",
+    "code_status": "仓库存在 · 代码未确认",
+    "project_url": "https://wangpuyi.github.io/ProxyAnything-page/",
+    "github_url": "https://github.com/wangpuyi/ProxyAnything",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:16+00:00"
+  },
+  {
+    "id": "2612.41988",
+    "title": "CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video",
+    "url": "https://arxiv.org/abs/2612.41988",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "digests": [
+      "2026-12-29"
+    ],
+    "tags": [
+      "4D 生成",
+      "动态重建",
+      "4D 重建"
+    ],
+    "abstract": "Observation-conditioned generative reconstruction of temporally consistent multi object 4D scenes from a monocular video is fundamental to dynamic scene mod eling, yet existing methods often struggle to retain semantic object organization and maintain spatial and temporal consistency under occlusion. We propose CoMO4D, a structured generative 4D reconstruction framework that explicitly represents each tracked dynamic rigid object with a single shared canonical ge ometry and a sequence of frame-wise spatial states, thereby describing both the stable object structure and its time-varying spatial evolution throughout the video. CoMO4D combines monocular depth estimates with semantic cues to construct object-level point-cloud sequences. At its core is a spatiotemporal completion mechanism that integrates semantic-region and inter-object relational reasoning, cross-frame temporal reasoning, and adaptive gated fusion to aggregate comple mentary observations for canonical geometry reconstruction and consistent frame wise object-state prediction. We further construct CoScene4D, a CARLA-based 4D dataset for structured semantic, geometric, spatial, and temporal supervision. CoMO4D is trained",
+    "published": "2026-12-25T09:26:54Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:13+00:00"
+  },
+  {
     "id": "2612.41448",
     "title": "Motion World Models for Robot Control",
     "url": "https://arxiv.org/abs/2612.41448",
@@ -244,9 +392,11 @@
     "source": "arxiv_metadata",
     "code_url": null,
     "code_status": "未发现作者代码链接",
+    "summary_zh": "现有前馈4D高斯泼溅多产生逐像素瞬态高斯与线性运动，难以建立持续的跨视频非线性轨迹，像素对齐方案存在时空冗余，token对齐方案又缺乏逐场景自适应性。本文提出按需时空查询的前馈4D高斯泼溅，依据场景复杂度自适应解码高斯轨迹；在八个标准基准上平均PSNR由先前的18.7至24.5提升至30.5。",
     "weights_status": "未发现作者权重链接",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-27T02:29:55+00:00"
+    "resource_checked_at": "2026-12-27T02:29:55+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.32264",
@@ -266,9 +416,11 @@
     "source": "arxiv_metadata",
     "code_url": null,
     "code_status": "未发现作者代码链接",
+    "summary_zh": "针对第一人称手物交互视频中单目深度歧义、相互遮挡及手物接触处运动各异导致的4D轨迹重建难题，HO4RT先为每个三维查询加入可学习的手/物/背景实体嵌入，使同一解码器能为相邻的不同实体预测不同运动；再以目标帧图像证据和同实体邻近支撑点的局部SE(3)运动基进行两步位置修正，并由学习门控调节修正量。",
     "weights_status": "未发现作者权重链接",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-27T02:29:54+00:00"
+    "resource_checked_at": "2026-12-27T02:29:54+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.41410",
@@ -313,12 +465,14 @@
     "source": "arxiv_metadata",
     "code_url": "https://github.com/ZhengXunzhi/SIFT-4D",
     "code_status": "代码可见 · 许可证待核实",
+    "summary_zh": "真实视频中的四维重建与跟踪仍难有效利用基础模型伪标签，因其含噪、冗余且几何与运动监督分布不均。SIFT-4D提出强化学习式选择性知识迁移框架，结合运动感知过滤与轻量策略动态调节真实数据贡献，并以验证奖励闭环反馈模型表现与数据使用。相比现有方法，世界坐标跟踪端点误差降低47。",
     "project_url": "https://zhengxunzhi.github.io/sift4d/",
     "github_url": "https://github.com/ZhengXunzhi/SIFT-4D",
     "weights_status": "未发现作者权重链接",
     "project_status": "页面可访问",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-26T02:55:55+00:00"
+    "resource_checked_at": "2026-12-26T02:55:55+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.40339",
@@ -389,9 +543,11 @@
     "source": "arxiv_metadata",
     "code_url": null,
     "code_status": "未发现作者代码链接",
+    "summary_zh": "在线动态场景重建逐帧更新3D高斯时需决定更新、运动与新初始化。CodecSplat利用视频编码器已有的预测误差、编码模式与运动矢量，驱动高斯更新分配、多视图验证的运动初始化及参考感知致密化，将码流信息转为3D高斯更新，几乎无额外计算开销。",
     "weights_status": "未发现作者权重链接",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-26T02:56:01+00:00"
+    "resource_checked_at": "2026-12-26T02:56:01+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.40687",
@@ -1545,12 +1701,14 @@
     "source": "arxiv_metadata",
     "code_url": "https://github.com/wenc-k/ReCast",
     "code_status": "仓库存在 · 代码未确认",
+    "summary_zh": "流式视频生成中插入新参考图切换主体时，缓存历史与新参考部分冲突，全保留会残留旧主体、全丢弃又丢失场景。ReCast冻结因果骨干仅训练轻量组件，通过少步条件对齐、参考条件分布匹配蒸馏与角色记忆定位主体，并在参考更新后屏蔽旧主体token，配套SwitchBench基准。",
     "project_url": "https://wenc-k.github.io/ReCast-page/",
     "github_url": "https://github.com/wenc-k/ReCast",
     "weights_status": "未发现作者权重链接",
     "project_status": "页面可访问",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-28T02:47:38+00:00"
+    "resource_checked_at": "2026-12-28T02:47:38+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.25140",
@@ -1619,11 +1777,13 @@
     "source": "arxiv_metadata",
     "code_url": null,
     "code_status": "未发现作者代码链接",
+    "summary_zh": "针对小说到电影生成缺乏显式共享世界、只能逐镜头重建而非继承场景状态的问题，本文将任务重构为耦合的世界执行与观测：由小说构建动态世界图，编译成全局视觉设计与场景级执行观测日程，再由3D世界模拟器沿统一时间线渲染相机代理观测，并提供SceneWorldBench评测跨镜头世界持续性。",
     "project_url": "https://filmworldmodel.github.io",
     "weights_status": "未发现作者权重链接",
     "project_status": "页面可访问",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-27T02:30:05+00:00"
+    "resource_checked_at": "2026-12-27T02:30:05+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.23533",
@@ -1667,11 +1827,13 @@
     "source": "arxiv_metadata",
     "code_url": null,
     "code_status": "未发现作者代码链接",
+    "summary_zh": "面向机器人操作预测世界模型在计算开销与物理保真之间的权衡，RoboWorld4D以单次前向预测任意查询位置的度量3D场景运动：将场景编码与轨迹解码分离，引入刚性运动耦合以无掩码估计成对运动亲和并将点预测拉向共享刚体运动，生成显式3D目标流指导闭环策略。",
     "project_url": "https://cnlintum.github.io/RoboWorld4D/",
     "weights_status": "未发现作者权重链接",
     "project_status": "页面可访问",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-27T02:30:06+00:00"
+    "resource_checked_at": "2026-12-27T02:30:06+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.22925",
@@ -1826,8 +1988,13 @@
     "published": "2026-12-11T15:24:53Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "从视频生成4D网格需让每帧图像证据与几何精确对应，而现有方法在统一规范盒中生成整段序列，大位移与形变下损失分辨率。Mosaic4D为每帧在锚定于相机射线的紧致盒中生成几何并联合求解各盒位置，使几何精确投影到像素，并通过盒token恢复相对尺度与深度，统一支持单图、多视角和动态生成。",
+    "project_url": "https://robinborth.github.io/mosaic4d/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "链接待核实",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:19+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1846,7 +2013,12 @@
     "published": "2026-12-11T12:57:50Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "summary_zh": "稀疏文本锚点驱动的空间可控3D世界生成面临多提示特征对应建模不足及重叠区域解码不一致的问题。AnchorWorld为免训练框架：以最优传输的Wasserstein重心建立提示间特征对应，分阶段生成稀疏结构与结构化潜变量并共享世界状态，再按体素与高斯槽协同解码，实现区域可控与边界一致。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:21+00:00",
+    "summary_source": "arXiv 摘要"
   },
   {
     "id": "2612.18421",
@@ -1865,8 +2037,11 @@
     "published": "2026-12-11T12:28:13Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "考古文物数字修复需在多类退化下同时恢复纹理与完整几何并保留完好表面，2D修复易跨视角不一致，3D生成模型又少在文本引导下联合修复几何与纹理。ArchaeoRestore以文本引导的视频修复结合证据锚定提升，仅在不完整处补全，并构建损坏-完好配对数据集，评测显示其能保留完好表面并减少臆造面。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:20+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1885,9 +2060,13 @@
     "abstract": "Multi-view 3D foundation models (3DFMs) reconstruct scenes in seconds, but their camera poses are less accurate than those of classical Structure-from-Motion (SfM), which relies on feature matching and bundle adjustment. We show that edge alignment, with no keypoint matching or tracks, closes the gap once its ambiguity, discretization, and conditioning are addressed. Our method jointly optimizes the cameras and depth of a frozen 3DFM by aligning image edges with sub-pixel residuals on a coarse-to-fine schedule. It serves offline and online reconstruction and visual relocalization. On ETH3D, it lifts the AUC@1 of VGGT-$Ω$ from 23.1 to 86.4 (87.4 with the featuremetric stage) and matches or exceeds COLMAP+LoMa on every offline pose benchmark at up to 16$\\times$ lower runtime. Applied unchanged to six 3DFMs, it brings all of them above 80 AUC@1 averaged over ETH3D and DTU. Online, it has the lowest trajectory error on six of eight datasets, and in relocalization it matches or exceeds the state of the art. Code is available at https://github.com/mattiadurso/EPO.",
     "published": "2026-12-11T11:40:09Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实",
+    "code_url": "https://github.com/mattiadurso/EPO",
+    "code_status": "代码可见 · 许可证待核实",
     "summary_zh": "针对3D基础模型相机位姿精度不及经典SfM的问题，提出基于边缘对齐的位姿优化方法，无需关键点匹配与轨迹。方法联合优化相机与冻结模型的深度，按由粗到精策略以亚像素残差对齐图像边缘，并处理歧义、离散化与条件数问题。实验表明其离线与在线重建及重定位均具竞争力，且通用性强、推理更快。",
+    "github_url": "https://github.com/mattiadurso/EPO",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:25+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1905,9 +2084,15 @@
     "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-mo",
     "published": "2026-12-10T18:59:33Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实",
+    "code_url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+    "code_status": "已公开代码 · Apache-2.0",
     "summary_zh": "该工作研究改变动作与事件而非外观的文本驱动视频运动编辑。方法先用编码智能体借助视觉工具度量源视频的点轨迹，再将源轨迹转写为符合提示的目标轨迹；随后由轨迹条件化的视频到视频模型按轨迹生成编辑结果，未变动轨迹保持场景其余部分。实验显示其对动作、交互与物理事件的编辑准确性和保持性均提升。",
+    "project_url": "https://agentic-video-motion-editing.github.io/",
+    "github_url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:23+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -1926,7 +2111,9 @@
     "published": "2026-12-10T18:59:32Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对流式前馈3DGS在重叠区域重复生成高斯引起冗余与错位的问题，ReMemSplat引入高斯空间记忆与token记忆两类机制：通过渲染检索既有高斯，仅在新增或重建较差区域初始化查询，并由解码器做token检索、流式精化器更新受影响的旧token。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.16913",
@@ -1966,7 +2153,9 @@
     "published": "2026-12-10T14:42:09Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对从俯视布局生成真实3D城市场景时几何细节不足、语义引导缺失的问题，Planopolis基于预训练三维生成模型提出级联语义条件，逐步注入语义并解码，借高度感知的语义分布提升生成语义网格，再为视频扩散提供深度与语义条件，实现贴合布局、结构连贯的城市场景外观生成。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.15909",
@@ -1986,9 +2175,15 @@
     "abstract": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across",
     "published": "2026-12-09T23:42:51Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实",
+    "code_url": "https://github.com/joon-stack/LTA",
+    "code_status": "已公开代码 · MIT",
     "summary_zh": "针对从无标签视频学到的潜在动作虽局部一致却缺乏全局一致性的问题，提出潜变换注意力机制，将潜在动作表示为正交矩阵，并在注意力中作为视角间相对变换使用。由此，重建本身依赖潜在动作的组合，促使组合性与顺序依赖自然涌现，无需显式正则。仅用重建损失学习后，迁移至预训练视频扩散模型实现相机可控的世界模型。",
+    "project_url": "https://joon-stack.github.io/LTA/",
+    "github_url": "https://github.com/joon-stack/LTA",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-29T04:38:27+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2008,7 +2203,9 @@
     "published": "2026-12-09T20:53:48Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "从平面切片的时序观测重建4D几何受限于空间与时间双重稀疏性，易生虚假表面与阶梯伪影。DynaSlice用正弦网络参数化的多通道4D神经SDF直接建模动态表面，联合优化时空消除逐帧拟合与显式对应，并引入时间频率控制以稳定未观测区间的重建。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.15486",
@@ -2027,7 +2224,9 @@
     "published": "2026-12-09T18:58:32Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "前馈3D/4D重建的细节受限于编码器表征质量。CROSSBOW是轻量适配器，将冻结2D基础模型的特征注入冻结重建模型的中间编码块，把高分辨率空间细节与多帧推理解耦，使冻结解码器无需昂贵重训和稀缺高分辨率3D/4D数据即可恢复细薄结构与锐利物体边界。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.17342",
@@ -2195,7 +2394,9 @@
     "published": "2026-12-10T16:06:21Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "该研究旨在让视频扩散Transformer的隐式三维先验转化为显式的新视角合成能力。方法包括并行相机注意力适配器，以相机感知位置编码注入相对几何；以及基于已知相机极线验证的稀疏SIFT对应损失，用InfoNCE监督查询-键投影。仅2.7%的可训练参数即支持单次生成最多20个几何一致视角。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.16990",
@@ -2235,7 +2436,9 @@
     "published": "2026-12-10T14:50:12Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对相机控制图像转视频依赖外部深度估计、尺度需逐片段估计且运动物体被当作静态的问题，VideoSRC让视频DiT通过控制相机的适配器读取自身场景几何并预测深度，用该深度沿轨迹渲染首帧再回填为图像条件，使相机控制与深度共享同一表征，并由训练视频相机确定深度单位。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.16838",
@@ -2256,7 +2459,9 @@
     "published": "2026-12-10T14:35:12Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "为支持体积视频的任意亚帧时刻渲染与高帧率播放，TimeResGS提出可时间重采样的4D高斯表示：以多个局部时间规范锚点配合时间条件运动场刻画帧间非线性运动，并用Beta核不透明度在时间区间内自适应调制各基元贡献，使高斯跨相邻观测持续存在并获得足够的时序覆盖。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.08678",
@@ -2278,7 +2483,9 @@
     "published": "2026-12-05T08:13:00Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "该研究面向具身仿真，从单目视频重建可编辑且具物理约束的4D多物体交互场景。Harness4D采用两阶段智能体化Real2Sim流程，无需人工点击与多视角真值。第一阶段融合4D感知、事件采样与碰撞校验，第二阶段以冻结父分支进行细化回滚，并引入遮挡记忆，以缓解深度尺度与穿透问题。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.15409",
@@ -2364,7 +2571,9 @@
     "published": "2026-12-09T08:36:22Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对单目动态视频重建缺乏几何一致性与优化成本高的问题，提出Mono4D，将单图像前馈3DGS模型提升至时序一致的四维场景。通过相机位姿估计、逐帧高斯预测、几何对齐与跨帧对应，将高斯原语统一到世界坐标；背景经空间融合形成全局一致表示，前景按时间建模，支持高效邻近新视角渲染。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.14551",
@@ -2402,7 +2611,9 @@
     "published": "2026-12-08T13:54:48Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "视频世界模型需在相机探索与回访中保持场景一致。JanusWorld让生成器兼任记忆器：记忆写入与读取共享预训练视频扩散Transformer，在生成模型特征空间内压缩历史，无需额外记忆编码器参数；两阶段训练并行编码历史块并联合预测与重建，推理时末次去噪融入记忆压缩。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.13258",
@@ -2866,7 +3077,9 @@
     "published": "2026-11-27T18:59:01Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对少量未标定相机拍摄动态场景的4D重建问题，Jojo4D从前馈模型估计出发，用稠密匹配构建轨迹，并在其上进行鲁棒光束平差，联合优化相机内参、位姿与稀疏几何；同步视角与静止点提供互补约束，细化后固定相机再三角化可靠锚点。该框架可在两台同步未标定相机下恢复一致的相机参数与动态几何。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.37387",
@@ -2886,7 +3099,9 @@
     "published": "2026-11-27T12:53:44Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对原生4D高斯泼溅生成中时序几何与外观动态耦合难题，TESLA提出前馈式生成框架。其核心是通过时序结构化潜表示解耦几何与外观生成：先建立捕捉基本结构动态的粗粒度时序几何，再以此为条件合成细粒度外观细节，并由原生4DGS解码器直接映射为4D表示，支持任意视角与时间步的渲染。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.06207",
@@ -2905,7 +3120,9 @@
     "published": "2026-12-03T18:18:46Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "本文重新审视视频扩散模型适配新视角合成的方式，主张保留冻结主干已有能力、只训练其缺失部分。通过探测发现模型已能迁移参考视角内容，欠缺的是精确相机控制，因此设计可将条件信号准确路由至目标帧的架构，使单模型同时处理稀疏视角与连续轨迹合成，并以较少训练开销取得更好的感知质量与相机控制精度。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.04905",
@@ -2986,7 +3203,9 @@
     "published": "2026-12-01T18:46:16Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "现有视频生成难以建模复杂物理交互及其因果依赖。DominoPlanner将代码工具组合为可执行的物理计划，在生成前显式计算交互并协调依赖事件；PhyHarness执行计划并按事件规约校验，再把数值、结构与外观控制路由至冻结的视频生成器，配合自建监督数据集与强化学习提升规划可靠性。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.02267",
@@ -3205,7 +3424,9 @@
     "published": "2026-11-26T17:34:23Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "Apollo World面向自动驾驶长尾场景需求，将交通参与者建模为相互作用的AI智能体，各参与者按自身目标随自车及其他智能体行为自适应调整。生成世界模型据预测的智能体状态，以布局或重建场景高斯渲染为条件，按因果顺序联合生成多视角相机与激光雷达观测，支持驾驶栈闭环探索记录之外的世界。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.36418",
@@ -3260,7 +3481,9 @@
     "published": "2026-11-26T16:06:14Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "GenDAG针对开放文生图模型难以处理隐含内容与多重显式约束的问题，提出智能体框架，联合决定执行哪些操作及信息输入，合成查询自适应有向无环图，边携带类型化中间结果。执行前由检查器做类型校验并给出修复诊断，生成后以视觉检查驱动重生成。无需微调Qwen-Image-2.1即在WISE得88.70分。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.35909",
@@ -3316,7 +3539,9 @@
     "published": "2026-11-25T16:44:16Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对生成式视频模型缺少传统渲染系统那样可预测控制接口的问题，NeurCo自动探测冻结视频模型，构建模型专属能力手册；用对象、约束、事件与相机的模型无关中间表示刻画用户意图，再编译为模型特定执行策略，对不可靠要求选择性改写或改用替代策略。在合成多要求任务上提升要求满足率。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.34461",
@@ -3355,7 +3580,9 @@
     "published": "2026-11-25T10:30:48Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "现有世界模型评测常忽视机器人场景对运动与物体交互的细粒度物理约束。WorldPhy构建含300个任务、初始帧与指令的基准，覆盖多样机器人场景与构型，并采集逾1.2万条人工标注训练WorldPhyReward，从六个物理维度及指令遵循维度给出评分与理由，再系统评测13个前沿世界模型。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.33886",

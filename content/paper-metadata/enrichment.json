@@ -1010,8 +1010,8 @@
     "resource_status": "已检查作者摘要/备注"
   },
   "2612.24488": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
     "project_url": "https://filmworldmodel.github.io",
     "project_status": "页面可访问",
     "code_status": "未发现作者代码链接",
@@ -1025,11 +1025,16 @@
       }
     ],
     "resource_checked_at": "2026-12-27T02:30:05+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "针对小说到电影生成缺乏显式共享世界、只能逐镜头重建而非继承场景状态的问题，本文将任务重构为耦合的世界执行与观测：由小说构建动态世界图，编译成全局视觉设计与场景级执行观测日程，再由3D世界模拟器沿统一时间线渲染相机代理观测，并提供SceneWorldBench评测跨镜头世界持续性。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "554a844312b8241c1447f4525339edc425dc3eccde128358477e1bfaef1d510f",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.23210": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
     "project_url": "https://cnlintum.github.io/RoboWorld4D/",
     "project_status": "页面可访问",
     "code_status": "未发现作者代码链接",
@@ -1043,11 +1048,16 @@
       }
     ],
     "resource_checked_at": "2026-12-27T02:30:06+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "面向机器人操作预测世界模型在计算开销与物理保真之间的权衡，RoboWorld4D以单次前向预测任意查询位置的度量3D场景运动：将场景编码与轨迹解码分离，引入刚性运动耦合以无掩码估计成对运动亲和并将点预测拉向共享刚体运动，生成显式3D目标流指导闭环策略。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "66337e3d9726b2699b8060a5701125fbc78d6cda20353f315140edec3cf0e523",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.25882": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
     "project_url": "https://wenc-k.github.io/ReCast-page/",
     "project_status": "页面可访问",
     "github_url": "https://github.com/wenc-k/ReCast",
@@ -1072,7 +1082,12 @@
       }
     ],
     "resource_checked_at": "2026-12-28T02:47:38+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "流式视频生成中插入新参考图切换主体时，缓存历史与新参考部分冲突，全保留会残留旧主体、全丢弃又丢失场景。ReCast冻结因果骨干仅训练轻量组件，通过少步条件对齐、参考条件分布匹配蒸馏与角色记忆定位主体，并在参考更新后屏蔽旧主体token，配套SwitchBench基准。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "c840aa013f895500b2986941d4ba8170dc25ef0752c649c8d0043126aa5830b1",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.22925": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1232,7 +1247,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "399574dd8a59e1c2df88ed2af2395aa7005fbc21beacaf0d2327fb69cac6db7b",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://robinborth.github.io/mosaic4d/",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.18685",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.18685",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:19+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.18421": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1241,11 +1270,28 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "75d473e89147f3921dac8711a756ff700beca42d0da0b6a06bf1512a1fd08327",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.18421",
+    "evidence": [],
+    "resource_checked_at": "2026-12-29T04:38:20+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.18458": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.18458",
+    "evidence": [],
+    "resource_checked_at": "2026-12-29T04:38:21+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "稀疏文本锚点驱动的空间可控3D世界生成面临多提示特征对应建模不足及重叠区域解码不一致的问题。AnchorWorld为免训练框架：以最优传输的Wasserstein重心建立提示间特征对应，分阶段生成稀疏结构与结构化潜变量并共享世界状态，再按体素与高斯槽协同解码，实现区域可控与边界一致。",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "3e64ac217793965f9a456f0e748e3df5e7fdc8cabbcd144d5f136462f0fea246",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.17336": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1254,7 +1300,32 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "8106be3e186fa331b846789e7b3052e10ae713f88ef4823a90161347ae91a665",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://agentic-video-motion-editing.github.io/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+    "code_status": "已公开代码 · Apache-2.0",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.17336",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.17336",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://agentic-video-motion-editing.github.io/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/cdfan0627/Agentic-Video-Motion-Editing",
+        "status": "已公开代码 · Apache-2.0"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:23+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.18375": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1263,7 +1334,25 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "7eac86fee6acd6b85e6793f90dfc500a63ddb39fffa2e67619a44a8d4bffb918",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "github_url": "https://github.com/mattiadurso/EPO",
+    "code_status": "代码可见 · 许可证待核实",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.18375",
+    "evidence": [
+      {
+        "field": "github_url",
+        "source": "https://arxiv.org/abs/2612.18375",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/mattiadurso/EPO",
+        "status": "代码可见 · 许可证待核实"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:25+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.15909": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1272,23 +1361,68 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "6a7834e9e63a0d74fb2869a06b3f13e7bac925770747967a552c552ca7d4da52",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://joon-stack.github.io/LTA/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/joon-stack/LTA",
+    "code_status": "已公开代码 · MIT",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.15909",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.15909",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://joon-stack.github.io/LTA/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/joon-stack/LTA",
+        "status": "已公开代码 · MIT"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:27+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.15486": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "前馈3D/4D重建的细节受限于编码器表征质量。CROSSBOW是轻量适配器，将冻结2D基础模型的特征注入冻结重建模型的中间编码块，把高分辨率空间细节与多帧推理解耦，使冻结解码器无需昂贵重训和稀缺高分辨率3D/4D数据即可恢复细薄结构与锐利物体边界。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "d194878a81b2f004b0213bbf7098eaf13ff4c6f74aa7ae7090c0a7a471973049",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.15779": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "从平面切片的时序观测重建4D几何受限于空间与时间双重稀疏性，易生虚假表面与阶梯伪影。DynaSlice用正弦网络参数化的多通道4D神经SDF直接建模动态表面，联合优化时空消除逐帧拟合与显式对应，并引入时间频率控制以稳定未观测区间的重建。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "c6a723d1430edb6bbf0bd2ac2fb55df839125e81a23d85c9ced7fb38b03e8378",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.17335": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对流式前馈3DGS在重叠区域重复生成高斯引起冗余与错位的问题，ReMemSplat引入高斯空间记忆与token记忆两类机制：通过渲染检索既有高斯，仅在新增或重建较差区域初始化查询，并由解码器做token检索、流式精化器更新受影响的旧token。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "17b95c20398c9fbc0a3c21385d13a7ab13adb1f33fef94ebe02c426b9e583a69",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.16851": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对从俯视布局生成真实3D城市场景时几何细节不足、语义引导缺失的问题，Planopolis基于预训练三维生成模型提出级联语义条件，逐步注入语义并解码，借高度感知的语义分布提升生成语义网格，再为视频扩散提供深度与语义条件，实现贴合布局、结构连贯的城市场景外观生成。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "85ccde4ce35b3c96fa6b72aa293b0bf344712e27bcdbaab60974aa61d2f0db9e",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.16913": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1354,8 +1488,13 @@
     "schema": 1
   },
   "2612.16999": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该研究旨在让视频扩散Transformer的隐式三维先验转化为显式的新视角合成能力。方法包括并行相机注意力适配器，以相机感知位置编码注入相对几何；以及基于已知相机极线验证的稀疏SIFT对应损失，用InfoNCE监督查询-键投影。仅2.7%的可训练参数即支持单次生成最多20个几何一致视角。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2b933025931026807edafd3c9b3b35edcd48b211992345d48802d2dddd877a9f",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.17162": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1367,8 +1506,13 @@
     "schema": 1
   },
   "2612.16863": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对相机控制图像转视频依赖外部深度估计、尺度需逐片段估计且运动物体被当作静态的问题，VideoSRC让视频DiT通过控制相机的适配器读取自身场景几何并预测深度，用该深度沿轨迹渲染首帧再回填为图像条件，使相机控制与深度共享同一表征，并由训练视频相机确定深度单位。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "c73ded6db1e1d79e5ba00befe1ac8eccc59c5c952b08813e5c3d428ab7acac8f",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.16990": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1380,12 +1524,22 @@
     "schema": 1
   },
   "2612.16838": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "为支持体积视频的任意亚帧时刻渲染与高帧率播放，TimeResGS提出可时间重采样的4D高斯表示：以多个局部时间规范锚点配合时间条件运动场刻画帧间非线性运动，并用Beta核不透明度在时间区间内自适应调制各基元贡献，使高斯跨相邻观测持续存在并获得足够的时序覆盖。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "002ebc6bc1902fcbedb4d7d7b00e47326a0a4d2edc1463d7542319ae0428c7d9",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.08678": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该研究面向具身仿真，从单目视频重建可编辑且具物理约束的4D多物体交互场景。Harness4D采用两阶段智能体化Real2Sim流程，无需人工点击与多视角真值。第一阶段融合4D感知、事件采样与碰撞校验，第二阶段以冻结父分支进行细化回滚，并引入遮挡记忆，以缓解深度尺度与穿透问题。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "8d5a87eb98d847f2172e752a3fd1811479bdaae76d85092231503e1d893e60e6",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.15409": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1397,19 +1551,24 @@
     "schema": 1
   },
   "2612.14568": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对单目动态视频重建缺乏几何一致性与优化成本高的问题，提出Mono4D，将单图像前馈3DGS模型提升至时序一致的四维场景。通过相机位姿估计、逐帧高斯预测、几何对齐与跨帧对应，将高斯原语统一到世界坐标；背景经空间融合形成全局一致表示，前景按时间建模，支持高效邻近新视角渲染。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "e54cc06d718382ebb501de1945a26c22a578a487aefb0e432754d30f0de3ba62",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.14777": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.14551": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.15208": {
-    "summary_attempted_at": "2026-12-25T12:59:38+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.40950": {
@@ -1438,8 +1597,13 @@
     ],
     "resource_checked_at": "2026-12-26T02:55:55+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "真实视频中的四维重建与跟踪仍难有效利用基础模型伪标签，因其含噪、冗余且几何与运动监督分布不均。SIFT-4D提出强化学习式选择性知识迁移框架，结合运动感知过滤与轻量策略动态调节真实数据贡献，并以验证奖励闭环反馈模型表现与数据使用。相比现有方法，世界坐标跟踪端点误差降低47。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "05eae830f3c24ac62c1d3a25089bfaf419fd1a2ffea06dee75df950024f88182",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.40339": {
     "code_status": "未发现作者代码链接",
@@ -1505,7 +1669,7 @@
     ],
     "resource_checked_at": "2026-12-26T02:56:00+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.35100": {
@@ -1515,12 +1679,22 @@
     "evidence": [],
     "resource_checked_at": "2026-12-26T02:56:01+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "在线动态场景重建逐帧更新3D高斯时需决定更新、运动与新初始化。CodecSplat利用视频编码器已有的预测误差、编码模式与运动矢量，驱动高斯更新分配、多视图验证的运动初始化及参考感知致密化，将码流信息转为3D高斯更新，几乎无额外计算开销。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "bd38c4684ba146c757956af82eaa84ce32824a9bcc155da76b617af37dc34c2b",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.13205": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "视频世界模型需在相机探索与回访中保持场景一致。JanusWorld让生成器兼任记忆器：记忆写入与读取共享预训练视频扩散Transformer，在生成模型特征空间内压缩历史，无需额外记忆编码器参数；两阶段训练并行编码历史块并联合预测与重建，推理时末次去噪融入记忆压缩。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "377d9a38da675c669495a32c523fa87b2bd29ee98d3c494c73a14daff079e915",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.12890": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -1649,11 +1823,11 @@
     "schema": 1
   },
   "2612.06292": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.04715": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.05465": {
@@ -1675,16 +1849,26 @@
     "schema": 1
   },
   "2612.04228": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.37946": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对少量未标定相机拍摄动态场景的4D重建问题，Jojo4D从前馈模型估计出发，用稠密匹配构建轨迹，并在其上进行鲁棒光束平差，联合优化相机内参、位姿与稀疏几何；同步视角与静止点提供互补约束，细化后固定相机再三角化可靠锚点。该框架可在两台同步未标定相机下恢复一致的相机参数与动态几何。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "e7f70bb9d6f9625257ed02e76785d1d15adf475eccc3c5e3165db00957b9acc0",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2611.37387": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对原生4D高斯泼溅生成中时序几何与外观动态耦合难题，TESLA提出前馈式生成框架。其核心是通过时序结构化潜表示解耦几何与外观生成：先建立捕捉基本结构动态的粗粒度时序几何，再以此为条件合成细粒度外观细节，并由原生4DGS解码器直接映射为4D表示，支持任意视角与时间步的渲染。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "3faf120e3fd12d4175f07faac166e8a9743bde411db0bfbc498a6b5cde087ae5",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.04049": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -1714,16 +1898,26 @@
     "schema": 1
   },
   "2612.06207": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "本文重新审视视频扩散模型适配新视角合成的方式，主张保留冻结主干已有能力、只训练其缺失部分。通过探测发现模型已能迁移参考视角内容，欠缺的是精确相机控制，因此设计可将条件信号准确路由至目标帧的架构，使单模型同时处理稀疏视角与连续轨迹合成，并以较少训练开销取得更好的感知质量与相机控制精度。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "af7c4a2eaa4f9d8bbf77ed9e6dfd856fe24d90ba0f8a69f812ec690e201fe74a",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.04759": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.02403": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "现有视频生成难以建模复杂物理交互及其因果依赖。DominoPlanner将代码工具组合为可执行的物理计划，在生成前显式计算交互并协调依赖事件；PhyHarness执行计划并按事件规约校验，再把数值、结构与外观控制路由至冻结的视频生成器，配合自建监督数据集与强化学习提升规划可靠性。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "943acfa25a91c8fb7a08cacdf16fb67d01e3c1b8a7e20edf1081e19b737ca7e6",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.01206": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -1753,27 +1947,27 @@
     "schema": 1
   },
   "2612.01792": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41909": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41903": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41760": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41729": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41353": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41905": {
@@ -1795,67 +1989,87 @@
     "schema": 1
   },
   "2611.35909": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.36356": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.36445": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "Apollo World面向自动驾驶长尾场景需求，将交通参与者建模为相互作用的AI智能体，各参与者按自身目标随自车及其他智能体行为自适应调整。生成世界模型据预测的智能体状态，以布局或重建场景高斯渲染为条件，按因果顺序联合生成多视角相机与激光雷达观测，支持驾驶栈闭环探索记录之外的世界。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "6e9d2476ebb6f2e2418f6799e4a3454bbcfe2d93c520154949808ecf523cf812",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2611.36418": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.36311": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "GenDAG针对开放文生图模型难以处理隐含内容与多重显式约束的问题，提出智能体框架，联合决定执行哪些操作及信息输入，合成查询自适应有向无环图，边携带类型化中间结果。执行前由检查器做类型校验并给出修复诊断，生成后以视觉检查驱动重生成。无需微调Qwen-Image-2.1即在WISE得88.70分。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "656868357cbc00859732ea43599a0cc124416d1e4178b373b9fccbd5bf64d16b",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2611.34680": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对生成式视频模型缺少传统渲染系统那样可预测控制接口的问题，NeurCo自动探测冻结视频模型，构建模型专属能力手册；用对象、约束、事件与相机的模型无关中间表示刻画用户意图，再编译为模型特定执行策略，对不可靠要求选择性改写或改用替代策略。在合成多要求任务上提升要求满足率。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "a13b0d639a37e778a4c9a1441fe49daacb3e93759003e57f925459e0f20f91dc",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2611.34130": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "现有世界模型评测常忽视机器人场景对运动与物体交互的细粒度物理约束。WorldPhy构建含300个任务、初始帧与指令的基准，覆盖多样机器人场景与构型，并采集逾1.2万条人工标注训练WorldPhyReward，从六个物理维度及指令遵循维度给出评分与理由，再系统评测13个前沿世界模型。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "8e953e352f1f9aa78fb27cc46d6afec28e1fd6935091ec1147c2466e8ed02a21",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2611.33886": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.33591": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34931": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34461": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34912": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34064": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34079": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34489": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.33796": {
-    "summary_attempted_at": "2026-12-26T02:55:54+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.40194": {
@@ -1873,7 +2087,7 @@
     ],
     "resource_checked_at": "2026-12-27T02:29:52+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.32264": {
@@ -1883,8 +2097,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-27T02:29:54+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对第一人称手物交互视频中单目深度歧义、相互遮挡及手物接触处运动各异导致的4D轨迹重建难题，HO4RT先为每个三维查询加入可学习的手/物/背景实体嵌入，使同一解码器能为相邻的不同实体预测不同运动；再以目标帧图像证据和同实体邻近支撑点的局部SE(3)运动基进行两步位置修正，并由学习门控调节修正量。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "3c217101b8a98d98fc3d7de9bf0152a0e6a3e1f6cd68aa930f4782831463ba88",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.32778": {
     "code_status": "未发现作者代码链接",
@@ -1893,8 +2112,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-27T02:29:55+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "现有前馈4D高斯泼溅多产生逐像素瞬态高斯与线性运动，难以建立持续的跨视频非线性轨迹，像素对齐方案存在时空冗余，token对齐方案又缺乏逐场景自适应性。本文提出按需时空查询的前馈4D高斯泼溅，依据场景复杂度自适应解码高斯轨迹；在八个标准基准上平均PSNR由先前的18.7至24.5提升至30.5。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "b84c8d77de5d79b2ec007890bd93904d910661771bbb3525a041b65cb6950657",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
   },
   "2612.33815": {
     "code_status": "未发现作者代码链接",
@@ -1927,7 +2151,7 @@
     "schema": 1
   },
   "2611.34941": {
-    "summary_attempted_at": "2026-12-27T02:29:52+00:00",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34730": {
@@ -2755,5 +2979,121 @@
     "summary_hash": "a4e2f0da391c2db857856003d5e9d4e9f5dad8711619c54c324cb29950389eed",
     "summary_generated_at": "2026-12-28T02:47:28+00:00",
     "schema": 1
+  },
+  "2612.42756": {
+    "project_url": "https://inspatio.github.io/stages",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.42756",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.42756",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:12+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_zh": "STAGEs面向单图、静态多视角、单目视频和同步多视角视频的统一高斯重建，无需逐场景优化。它用冻结几何骨干估计相机与深度，结合几何特征、外观和相机光线预测高斯属性及动态概率，据此融合静态与时间高斯，并约束表面外观一致与覆盖完整，减少视角变化时的碎片伪影，支持可调空间融合的自由视点导航。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "4b8f279dd8706e03623a0fcce48c5252e52e2d3959cbf340837af651fe9466c9",
+    "summary_generated_at": "2026-12-29T04:38:12+00:00",
+    "schema": 1
+  },
+  "2612.41988": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.41988",
+    "evidence": [],
+    "resource_checked_at": "2026-12-29T04:38:13+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.43007": {
+    "project_url": "https://ziyang1106.github.io/TLK-Edit/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.43007",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.43007",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:14+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.42000": {
+    "project_url": "https://wangpuyi.github.io/ProxyAnything-page/",
+    "github_url": "https://github.com/wangpuyi/ProxyAnything",
+    "project_status": "页面可访问",
+    "code_status": "仓库存在 · 代码未确认",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.42000",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.42000",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://arxiv.org/abs/2612.42000",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/wangpuyi/ProxyAnything",
+        "status": "仓库存在 · 代码未确认"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:16+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.42818": {
+    "project_url": "https://evophys.com/models/phystory/",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.42818",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.42818",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:17+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.42213": {
+    "project_url": "https://ealicesora.github.io/TerraWeld/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.42213",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.42213",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-29T04:38:18+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2026-12-29T04:38:12+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
   }
 }
