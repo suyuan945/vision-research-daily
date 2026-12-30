@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="本日从近 24 小时记录中筛选 5 篇视觉重点论文，覆盖视频生成效率、可控生成与世界模型、单目 4D 重建及高斯渲染。当前记录中未发现附带明确同步稀疏多视角动态重建证据的论文，故不强行纳入；4D 重建的相机标定与同步条件均按来源标注未核实。"><title>视觉研究日报：稀疏视频注意力、4D 世界程序与动态高斯重建 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2026-12-30 / 自动生成 · 网页日报</div><h1>视觉研究日报：稀疏视频注意力、4D 世界程序与动态高斯重建</h1><p class="article-intro">本日从近 24 小时记录中筛选 5 篇视觉重点论文，覆盖视频生成效率、可控生成与世界模型、单目 4D 重建及高斯渲染。当前记录中未发现附带明确同步稀疏多视角动态重建证据的论文，故不强行纳入；4D 重建的相机标定与同步条件均按来源标注未核实。</p><div class="tag-list"><span class="tag">视频生成</span><span class="tag">可控生成</span><span class="tag">世界模型</span><span class="tag">4D 重建</span><span class="tag">高斯渲染</span></div></div><article class="prose"><h2>BlockFit：面向稀疏视频注意力的块摘要拟合</h2>
+<p><a href="https://arxiv.org/abs/2612.46412">arXiv:2612.46412</a></p>
+<p>研究问题：块稀疏注意力加速视频生成时，未精算块的摘要精度取决于实际读取它的查询。方法：BlockFit 为训练免费方法，保持原始路由与代表键不变，采样查询作为探针，依据输出残差对摘要的贡献联合优化代表值与共享注意力权重乘子，并由二次上界给出闭式解。证据：在 5 个 Wan2.2 文生视频场景、相同精确块比例 19.96% 下，相对 Spark 平均 PSNR 提升 1.169 dB，且 5 个场景的 PSNR 与 SSIM 均更高。适用与限制：适合复用已有块稀疏路由的生成加速；来源未给出官方代码状态，复现未核实。</p>
+<h2>Evo4D：可执行 4D 场景程序驱动的可控视频世界模型</h2>
+<p><a href="https://arxiv.org/abs/2612.45392">arXiv:2612.45392</a></p>
+<p>研究问题：相机可控视频生成器在物体或动作离开视野后，屏外动态停滞并破坏跨时间与跨相机一致性。方法：将世界显式表示为 Blender 中可执行的 4D 场景程序，由编码代理重建可见 3D 场景并扩展到未见区域，再通过脚本化运动与物理模拟演化动态；独立评审代理依据输入衍生的评分准则审计场景与运动程序并回传修订。虚拟相机沿目标轨迹渲染同一共享 4D 世界，因此屏外事件连续演化且同步视图在空间上一致。证据：摘要支持的差异是共享世界与闭环审计机制，而非单一渲染质量指标。适用与限制：面向相机控制与跨视角一致性视频生成；计算开销与代码状态未核实。</p>
+<h2>VAMANA4D：从随手视频到紧凑 4D 高斯表示</h2>
+<p><a href="https://arxiv.org/abs/2612.45341">arXiv:2612.45341</a></p>
+<p>研究问题：逐场景优化 4D 高斯质量高但耗时，前馈方法快却表示体积大。方法：将无位姿随手视频编码为三平面、锚点与 MLP 的比特流，并以跟踪包围盒对齐动态三平面以便标准视频编解码器压缩，解码后得到高斯用于手机端交互式 4D 回放；另提出 Everyday4D 基准。证据：表示平均 4.3MB（16Mbps），比最强基线小至少 113 倍，质量匹配或超过现有前馈重建。重建条件：输入为无位姿单目 casual video，相机标定与多视角同步条件未核实。适用与限制：适合存储与流式传输受限的动态重建；代码状态未核实。</p>
+<h2>GaussTrace：单目视频的持续 3D 轨迹动态高斯重建</h2>
+<p><a href="https://arxiv.org/abs/2612.41651">arXiv:2612.41651</a></p>
+<p>研究问题：随手拍摄的单目视频观测稀疏且含歧义，现有 4DGS 管线依赖碎片化预处理或昂贵的逐场景优化。方法：把单次前馈 4D 预测转为统一的动态高斯基线，包括轨迹基运动建模、运动感知路由与时间核心集，以及先稳定场景再联合优化高斯属性与运动修正的渐进优化。证据：在 NVIDIA Dynamic Scenes、iPhone DyCheck 与 DAVIS 上取得更强重建质量、更清晰动态边界，且优化效率显著高于代表性单目 4DGS 系统。重建条件：单目视频输入；相机标定与多视角同步条件未核实。适用与限制：适合单目动态场景重建；ICLR 2027 接收，代码状态未核实。</p>
+<h2>EvoFX：流式视频编辑中的演化特效</h2>
+<p><a href="https://arxiv.org/abs/2612.44709">arXiv:2612.44709</a></p>
+<p>研究问题：洪水漫入房间、装甲围绕人物组装等效果需要渐变变换并保持已建立的变化。方法：提出 EvoBench（419 对源-目标、16 类效果）与流式 V2V 模型 EvoFX，结合轨迹监督与几何引导记忆；记忆依据空间对应与时间新近度检索，在编辑区域回到视野时恢复相关状态。证据：效果家族的中位编辑区域过渡跨度为片长 34.41%，而公开对比数据约 1.15%，显示基准覆盖了更长的演化轨迹。适用与限制：适合需要视角变化下持续性的流式特效编辑；技术报告，代码状态未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>新仓库 · <a href="https://github.com/sartkthegr8/text-to-image-app">sartkthegr8/text-to-image-app</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>
