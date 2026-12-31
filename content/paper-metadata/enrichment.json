@@ -1729,7 +1729,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "c73ded6db1e1d79e5ba00befe1ac8eccc59c5c952b08813e5c3d428ab7acac8f",
     "summary_generated_at": "2026-12-29T04:38:12+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.16863",
+    "evidence": [],
+    "resource_checked_at": "2026-12-31T04:01:40+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.16990": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1738,7 +1744,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "480a04f2357f4a359a2fc4ba8c6c2a9d509461d7dd5a8927f1747418c5637d61",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.16990",
+    "evidence": [],
+    "resource_checked_at": "2026-12-31T04:01:41+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.16838": {
     "summary_attempted_at": "2026-12-29T04:38:12+00:00",
@@ -1747,7 +1759,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "002ebc6bc1902fcbedb4d7d7b00e47326a0a4d2edc1463d7542319ae0428c7d9",
     "summary_generated_at": "2026-12-29T04:38:12+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.16838",
+    "evidence": [],
+    "resource_checked_at": "2026-12-31T04:01:42+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.08678": {
     "summary_attempted_at": "2026-12-29T04:38:12+00:00",
@@ -1756,7 +1774,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "8d5a87eb98d847f2172e752a3fd1811479bdaae76d85092231503e1d893e60e6",
     "summary_generated_at": "2026-12-29T04:38:12+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.08678",
+    "evidence": [],
+    "resource_checked_at": "2026-12-31T04:01:43+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.15409": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -1765,7 +1789,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "28377afc7b6bab1c4a50d05512d3c0b4fc8264505fca7f1b05e14f8bdf4dd042",
     "summary_generated_at": "2026-12-25T12:59:38+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://aion-4d.github.io",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.15409",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.15409",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-31T04:01:45+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.14568": {
     "summary_attempted_at": "2026-12-29T04:38:12+00:00",
@@ -1774,11 +1812,39 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "e54cc06d718382ebb501de1945a26c22a578a487aefb0e432754d30f0de3ba62",
     "summary_generated_at": "2026-12-29T04:38:12+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://muses0229.github.io/mono4d",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.14568",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.14568",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-31T04:01:46+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.14777": {
     "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_status": "输出未通过校验 · 待重试",
+    "project_url": "https://genuxtech.com/research/object-anchor/",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.14777",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.14777",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-31T04:01:47+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.14551": {
     "summary_attempted_at": "2026-12-31T03:40:00+00:00",
@@ -1787,11 +1853,23 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "ad1449902c00129142774ca6ac2e99449222b45a4895b62d75bf1c79cae92eff",
     "summary_generated_at": "2026-12-31T03:40:00+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.14551",
+    "evidence": [],
+    "resource_checked_at": "2026-12-31T04:01:48+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.15208": {
     "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_status": "输出未通过校验 · 待重试",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.15208",
+    "evidence": [],
+    "resource_checked_at": "2026-12-31T04:01:49+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.40950": {
     "project_url": "https://zhengxunzhi.github.io/sift4d/",
@@ -1921,7 +1999,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "377d9a38da675c669495a32c523fa87b2bd29ee98d3c494c73a14daff079e915",
     "summary_generated_at": "2026-12-29T04:38:12+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://nagara214.github.io/JanusWorld/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.13205",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.13205",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-31T04:01:50+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.12890": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -1930,7 +2022,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "fe7c0b0cabd00f21f60c29001a49fd28d026873c446b39057680896453475d9b",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://daeyeonkr.github.io/publication/GG4D/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.12890",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.12890",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2026-12-31T04:01:51+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.12136": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -1939,7 +2045,32 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "3e1dbec7538f8d40980ece1f9f2a7f3506bc4cbc0223bb1b5cd248ea4a6f5c19",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://agt4d.github.io/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/phai-lab/AGT",
+    "code_status": "已公开代码 · Apache-2.0",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.12136",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.12136",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://agt4d.github.io/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/phai-lab/AGT",
+        "status": "已公开代码 · Apache-2.0"
+      }
+    ],
+    "resource_checked_at": "2026-12-31T04:01:53+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.12859": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2830,8 +2961,13 @@
     "schema": 1
   },
   "2611.23226": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "FastFrames针对自回归视频扩散模型推理过慢、难以支持流畅交互的问题，剖析推理流水线后发现，VAE解码与KV缓存更新等被视作固定细节的操作占端到端时延的一半以上。作者否定其不可替代的假设，用轻量模块替换，在不牺牲画质的前提下实现交互级延迟，并支持相机与物理条件控制的实时视频交互。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "eb7bb594e0c3cb8a8cc72dd5a9b05d811a2234c59ce45f1c883698e2fb8e0db0",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2611.22925": {
     "summary_attempted_at": "2026-12-30T03:28:24+00:00",
@@ -3128,16 +3264,31 @@
     "schema": 1
   },
   "2611.16840": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "Kosmo-GFM是面向生产的场景重建系统，整合几何基础模型GFM、位姿优化引擎PoseEngine与由重建生成的监督KosmoWorld。GFM从图像和视频预测相机参数、深度、跨视图对应与动态三维点，PoseEngine结合几何优化恢复场景级位姿与几何以服务3D和4D高斯泼溅；在稀疏与中等子集上其深度误差与位姿AUC表现领先。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "554fcfa16f184dd4ce370d9f35051e2988623f8f631f9d4e211d973217a580a0",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2611.17331": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "TTB针对仅解码器大视图合成模型依赖KV缓存、而测试时训练层牺牲画质的问题，提出测试时烘焙策略：复用快速权重MLP显式学习跨视图注意力映射，并将上下文token解耦为仅相机信息的渲染输入与含图像内容的目标，从而缓解模态错位，在保持测试时训练渲染效率的同时显著提升新视角质量。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "c24a606c47063864ac800a2b5cc7d63b1c66b8b59670b96f2f15f2621bcbad53",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2611.17336": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "PixVid指出视频扩散在VAE潜空间中的时空压缩虽利于训练，却限制高分辨率、可控与交互式生成：分辨率翻倍令牌数增至四倍，条件作用成组帧，响应须等待整个帧块。它保留扩散Transformer，用卷积头替换VAE解码器直接逐帧生成像素视频，并发现预测干净视频配合更大噪声偏移是质量关键，从而支持更高分辨率、快速运动下条件编辑对齐与逐帧响应。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "7a01c9589bac105b60b932d3d89a1609cf668e083c3b129337d49a99064278b8",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2611.16589": {
     "summary_attempted_at": "2026-12-28T02:47:28+00:00",
@@ -3194,12 +3345,22 @@
     "schema": 1
   },
   "2611.06974": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "T2-Splat将拓扑自适应与外观细化解耦：用安全受限Delaunay三角化初始化网格连通性，再以动态拓扑演化通过边折叠与顶点分裂调整三角形分配，最后在固定网格上用残差逐面Mip纹理配合尺度自适应滤波精修外观。它在多个数据集上以更紧凑网格取得竞争性结果，并支持将面数压缩至原始约一成。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "9815168a620fb9c428132b47ba216267504e94be3c97b4285405decb02edc9a7",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2611.07049": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "Gaussolve针对网格-高斯混合渲染中加性残差难以处理的多视图不一致问题：残差几何误差、遮挡错配与视角相关外观会使同一网格在一视角下正确、另一视角下出错。该框架先按视角选择性溶解不一致网格内容，再由残差高斯填补；轻量神经溶解场以标量球谐高斯参数化溶解位置与方向，持续透射融合规则渐进暴露后方高斯并保持重建梯度。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "3381c844cfb295b06995e8a1d1c6527bd9c350c397affcc6d4a4ef6ad69e20b4",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2611.07873": {
     "summary_attempted_at": "2026-12-30T03:28:24+00:00",
@@ -3229,20 +3390,25 @@
     "schema": 1
   },
   "2611.08436": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.08288": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.06849": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.06593": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对前馈3D高斯泼溅中像素对齐方法易生成冗余高斯、导致表示规模与渲染开销随分辨率及输入视角增长的问题，提出预算可控的前馈框架BudgetSplat。该方法将压缩视为重要性估计、空间覆盖与跨视角冗余的联合问题，通过联合掩码监督、预算条件特征调制与覆盖感知选择，使单一模型支持不同视角数和测试时预算而无需重训练，在保持渲染质量的同时显著降低存储与渲染成本。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "0492da8f8880b5fa837efa009cfc6efc6cafb42e90f1ead6343f132fb7bb8bc6",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2611.04666": {
     "summary_attempted_at": "2026-12-28T02:47:28+00:00",
@@ -3263,8 +3429,13 @@
     "schema": 1
   },
   "2611.03098": {
-    "summary_attempted_at": "2026-12-30T03:28:24+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对场景坐标回归在不同相机模型间泛化差的局限，提出轻量扩展Ray-SCR。该方法依据标定视线对局部视觉特征进行条件化，并用浅层局部Transformer精化相邻视线特征，同时直接在射线空间构建监督，以稀疏SfM点作为连接跨视角与跨相机观测的度量锚点。由此单一场景表示即可定位针孔、鱼眼及全向相机查询图像，显著提升跨相机泛化与定位性能。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "da981413151589a24d20d38b43a51f7dcda0bee8982aee9373c1c620b0d66dca",
+    "summary_generated_at": "2026-12-31T04:01:40+00:00",
+    "schema": 1
   },
   "2610.40640": {
     "summary_attempted_at": "2026-12-28T02:47:28+00:00",

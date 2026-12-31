@@ -2762,8 +2762,11 @@
     "published": "2026-12-10T16:02:38Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "长时程视频世界模型在重访已建场景时难以保持空间一致性，现有记忆机制随生成延长而退化。PersistentMem通过几何对齐维护持续累积的RGB-D记忆，并据此构建3D几何以供后续视频生成，同时引入训练策略将记忆有效融入长时视频生成。实验表明，该方法在长时滚动生成中比现有方法保持更稳定的空间一致性。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:41+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2783,8 +2786,11 @@
     "published": "2026-12-10T14:50:12Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "针对相机控制图像转视频依赖外部深度估计、尺度需逐片段估计且运动物体被当作静态的问题，VideoSRC让视频DiT通过控制相机的适配器读取自身场景几何并预测深度，用该深度沿轨迹渲染首帧再回填为图像条件，使相机控制与深度共享同一表征，并由训练视频相机确定深度单位。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:40+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2806,8 +2812,11 @@
     "published": "2026-12-10T14:35:12Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "为支持体积视频的任意亚帧时刻渲染与高帧率播放，TimeResGS提出可时间重采样的4D高斯表示：以多个局部时间规范锚点配合时间条件运动场刻画帧间非线性运动，并用Beta核不透明度在时间区间内自适应调制各基元贡献，使高斯跨相邻观测持续存在并获得足够的时序覆盖。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:42+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2830,8 +2839,11 @@
     "published": "2026-12-05T08:13:00Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "该研究面向具身仿真，从单目视频重建可编辑且具物理约束的4D多物体交互场景。Harness4D采用两阶段智能体化Real2Sim流程，无需人工点击与多视角真值。第一阶段融合4D感知、事件采样与碰撞校验，第二阶段以冻结父分支进行细化回滚，并引入遮挡记忆，以缓解深度尺度与穿透问题。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:43+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2853,8 +2865,13 @@
     "published": "2026-12-09T18:15:00Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "现有几何基础模型只能在输入帧时刻重建场景，帧间与帧后的运动未被建模。Aion将带时间戳的RGB帧编码为全局连续时间4D场景表示，联合建模相机与物体运动；在帧间可借助LiDAR等异步测量直接学习，在帧后能预测以米为尺度的3D轨迹，预测性能较最强基线提升约30%。",
+    "project_url": "https://aion-4d.github.io",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:45+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2874,7 +2891,10 @@
     "published": "2026-12-09T15:59:55Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:49+00:00"
   },
   {
     "id": "2612.14777",
@@ -2894,7 +2914,12 @@
     "published": "2026-12-09T11:04:13Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://genuxtech.com/research/object-anchor/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:47+00:00"
   },
   {
     "id": "2612.14568",
@@ -2918,8 +2943,13 @@
     "published": "2026-12-09T08:36:22Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "针对单目动态视频重建缺乏几何一致性与优化成本高的问题，提出Mono4D，将单图像前馈3DGS模型提升至时序一致的四维场景。通过相机位姿估计、逐帧高斯预测、几何对齐与跨帧对应，将高斯原语统一到世界坐标；背景经空间融合形成全局一致表示，前景按时间建模，支持高效邻近新视角渲染。",
+    "project_url": "https://muses0229.github.io/mono4d",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "链接待核实",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:46+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2939,8 +2969,11 @@
     "published": "2026-12-09T08:22:24Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "面向多相机视频生成，RigAttn以无训练方式将相机标定注入扩散模型：各相机独立运行冻结模型，并在自注意力中读取邻近相机token，将其RoPE位置按射线在本视图中的投影重新分配并延伸至视图外。这样每个视角保留全分辨率与独立条件，又能在无像素重叠的相机装配下生成同一场景。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:48+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2960,8 +2993,13 @@
     "published": "2026-12-08T13:54:48Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "视频世界模型需在相机探索与回访中保持场景一致。JanusWorld让生成器兼任记忆器：记忆写入与读取共享预训练视频扩散Transformer，在生成模型特征空间内压缩历史，无需额外记忆编码器参数；两阶段训练并行编码历史块并联合预测与重建，推理时末次去噪融入记忆压缩。",
+    "project_url": "https://nagara214.github.io/JanusWorld/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:50+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3004,8 +3042,13 @@
     "published": "2026-12-08T10:32:34Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "GG4D 针对动态新视角合成中显式方法受几何误差限制、隐式渲染多视角一致性差的问题，提出前馈框架。它先以无需光流或分割模型的分割模块分离静态与动态区域，聚合跨帧几何构建4D点云作为显式表示，再结合隐式图像合成，兼顾多视角一致性与高渲染保真度。",
+    "project_url": "https://daeyeonkr.github.io/publication/GG4D/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:51+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3069,9 +3112,15 @@
     "abstract": "With the recent advancement of 4D Gaussian Splatting (4DGS) reconstruction, autonomous driving policies are increasingly trained and evaluated in reconstructed simulation worlds. However, these reconstructions rely on clean, curated data from dedicated autonomous driving datasets, which limits their scale. In-the-wild driving videos are abundant on the web, but they carry no annotations and are obstructed by occluders, reflections and watermarks. To bridge this gap, we present Amodal Gaussian Transformer (AGT), a feed-forward model for amodal 4D reconstruction. It reconstructs the full 4D scene from obstructed driving videos, including the parts that camera-attached occluders hide. As the camera moves, other frames observe part of each occluded region, and no input frame observes the rest. AGT therefore reconstructs the observed part from the input frames in a single forward pass and fills only the unobserved part with generative completion. To train and evaluate the model, we build AmodalDrive, a dataset synthesized from dashcam videos and curated driving datasets. Trained only on the Waymo part of AmodalDrive, AGT outperforms prior feed-forward and per-scene optimization methods ",
     "published": "2026-12-07T21:57:17Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实",
+    "code_url": "https://github.com/phai-lab/AGT",
+    "code_status": "已公开代码 · Apache-2.0",
     "summary_zh": "针对网络驾驶视频无标注且受遮挡、反光干扰、难以用于4D重建的问题，提出前馈模型AGT。它从多个移动视角观测到的部分恢复可见区域，仅对被遮挡且无任何帧直接观察到的部分进行生成式补全，实现非模态4D场景重建。作者还构建了AmodalDrive数据集用于训练与评测。",
+    "project_url": "https://agt4d.github.io/",
+    "github_url": "https://github.com/phai-lab/AGT",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T04:01:53+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -5180,7 +5229,9 @@
     "published": "2026-11-17T18:59:13Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "FastFrames针对自回归视频扩散模型推理过慢、难以支持流畅交互的问题，剖析推理流水线后发现，VAE解码与KV缓存更新等被视作固定细节的操作占端到端时延的一半以上。作者否定其不可替代的假设，用轻量模块替换，在不牺牲画质的前提下实现交互级延迟，并支持相机与物理条件控制的实时视频交互。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.23051",
@@ -5538,7 +5589,9 @@
     "published": "2026-11-12T18:59:55Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "PixVid指出视频扩散在VAE潜空间中的时空压缩虽利于训练，却限制高分辨率、可控与交互式生成：分辨率翻倍令牌数增至四倍，条件作用成组帧，响应须等待整个帧块。它保留扩散Transformer，用卷积头替换VAE解码器直接逐帧生成像素视频，并发现预测干净视频配合更大噪声偏移是质量关键，从而支持更高分辨率、快速运动下条件编辑对齐与逐帧响应。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.17331",
@@ -5556,7 +5609,9 @@
     "published": "2026-11-12T18:59:52Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "TTB针对仅解码器大视图合成模型依赖KV缓存、而测试时训练层牺牲画质的问题，提出测试时烘焙策略：复用快速权重MLP显式学习跨视图注意力映射，并将上下文token解耦为仅相机信息的渲染输入与含图像内容的目标，从而缓解模态错位，在保持测试时训练渲染效率的同时显著提升新视角质量。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.17324",
@@ -5621,7 +5676,9 @@
     "published": "2026-11-12T14:17:22Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "Kosmo-GFM是面向生产的场景重建系统，整合几何基础模型GFM、位姿优化引擎PoseEngine与由重建生成的监督KosmoWorld。GFM从图像和视频预测相机参数、深度、跨视图对应与动态三维点，PoseEngine结合几何优化恢复场景级位姿与几何以服务3D和4D高斯泼溅；在稀疏与中等子集上其深度误差与位姿AUC表现领先。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.16589",
@@ -5732,7 +5789,9 @@
     "code_status": "未核实",
     "aliases": [
       "Gaussolve"
-    ]
+    ],
+    "summary_zh": "Gaussolve针对网格-高斯混合渲染中加性残差难以处理的多视图不一致问题：残差几何误差、遮挡错配与视角相关外观会使同一网格在一视角下正确、另一视角下出错。该框架先按视角选择性溶解不一致网格内容，再由残差高斯填补；轻量神经溶解场以标量球谐高斯参数化溶解位置与方向，持续透射融合规则渐进暴露后方高斯并保持重建梯度。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.06974",
@@ -5754,7 +5813,9 @@
     "code_status": "未核实",
     "aliases": [
       "T²-Splat"
-    ]
+    ],
+    "summary_zh": "T2-Splat将拓扑自适应与外观细化解耦：用安全受限Delaunay三角化初始化网格连通性，再以动态拓扑演化通过边折叠与顶点分裂调整三角形分配，最后在固定网格上用残差逐面Mip纹理配合尺度自适应滤波精修外观。它在多个数据集上以更紧凑网格取得竞争性结果，并支持将面数压缩至原始约一成。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.08330",
@@ -5916,7 +5977,9 @@
     "code_status": "未核实",
     "aliases": [
       "BudgetSplat"
-    ]
+    ],
+    "summary_zh": "针对前馈3D高斯泼溅中像素对齐方法易生成冗余高斯、导致表示规模与渲染开销随分辨率及输入视角增长的问题，提出预算可控的前馈框架BudgetSplat。该方法将压缩视为重要性估计、空间覆盖与跨视角冗余的联合问题，通过联合掩码监督、预算条件特征调制与覆盖感知选择，使单一模型支持不同视角数和测试时预算而无需重训练，在保持渲染质量的同时显著降低存储与渲染成本。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.04666",
@@ -5986,7 +6049,9 @@
     "code_status": "未核实",
     "aliases": [
       "Ray-SCR"
-    ]
+    ],
+    "summary_zh": "针对场景坐标回归在不同相机模型间泛化差的局限，提出轻量扩展Ray-SCR。该方法依据标定视线对局部视觉特征进行条件化，并用浅层局部Transformer精化相邻视线特征，同时直接在射线空间构建监督，以稀疏SfM点作为连接跨视角与跨相机观测的度量锚点。由此单一场景表示即可定位针孔、鱼眼及全向相机查询图像，显著提升跨相机泛化与定位性能。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2610.40640",
