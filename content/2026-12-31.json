@@ -1,0 +1,100 @@
+{
+  "title": "视觉研究重点：多视角世界建模、4D生成与几何基础模型",
+  "summary": "本期从近期 arXiv 视觉论文中筛选 6 篇，覆盖视频世界模型、4D 生成、单目 4D 重建、几何基础模型、高斯渲染与可控图像编辑。重点提示：多智能体全景世界模型通过共享全景状态交换几何对应特征；文本驱动 4D 网格生成提供显式时序三维资产；羽毛球单目 4D 重建明确使用标定相机但同步条件未核实；馈送式 3D 基础模型的焦距误差可系统性制造虚假运动。所有论文代码状态均未核实。",
+  "tags": [
+    "世界模型",
+    "4D 生成",
+    "4D 重建",
+    "几何基础模型",
+    "高斯渲染",
+    "可控生成"
+  ],
+  "highlights": [
+    "PanoExchange 以共享全景状态实现多智能体视角间几何引导的双向特征交换",
+    "Horizon4D 用轨迹体素隐变量生成显式 4D 网格动画，支持长序列文本驱动",
+    "羽毛球 4D 重建为单目、已标定相机，多机位同步条件来源未说明（未核实）",
+    "PwP 仅用目标域透视多视角视频即可适配 360° 相机可控视频生成",
+    "RaViS 以点锚定几何嵌入替代光栅化，缓解几何误差导致的可见伪影",
+    "Mackey-SE(3)-RoPE 面向相机可控视频与视角合成提供 SE(3) 几何编码"
+  ],
+  "markdown": "## PanoExchange：共享全景状态的多智能体世界建模\n[arXiv](https://arxiv.org/abs/2612.47118)\n研究多智能体世界模型在共享演化环境中生成不同视角一致观测的问题。方法以全景视频作为显式共享场景状态，两阶段框架先用深度引导对齐将初始观测投影为稀疏全景并补全，再通过 PanoExchange Attention 在几何引导的 token 对应关系上双向交换特征，使透视流贡献局部证据并检索全景上下文，同时构建 PanoXAgent 数据集。适用于多视角世界模型与视角一致性监督场景；限制在于依赖全景先验与几何引导对应，定量结论摘要未完整给出，代码状态未核实。\n\n## Horizon4D：紧凑轨迹体素隐变量的文本驱动 4D 网格生成\n[arXiv](https://arxiv.org/abs/2612.47492)\n针对文本驱动 4D 网格动画在长序列、空间复杂运动上的困难，提出 Trajectory Voxels（T-Voxels）表示，将运动绑定到位置与网格连接性上，使接触表面可独立运动且拓扑保持一致；再在空间与时间上压缩为紧凑隐空间以支持可扩展生成，并构建 Horizon-1600h 数据集。输出为随时间变化的显式 4D 网格资产，支持顺序文本提示的长序列生成。评估报告几何保真、运动质量与文本对齐优于基线；限制在于依赖大规模设计者标注数据集，具体跨视角一致性指标摘要未给出，代码状态未核实。\n\n## 羽毛球回合的单目 4D 重建：击球与挥拍动力学\n[arXiv](https://arxiv.org/abs/2612.47094)\n从单目广播视频重建羽毛球场景，输出球的三维轨迹、球员位置与身体姿态。方法使用球场标线标定相机（相机标定条件明确），并以标定冲击模型将球速变化与拍线运动关联，结合逆动力学的力矩正则化在多种可行挥拍中择优。在 EgoHumans 上，加入冲击约束使出球速度误差相对多视角估计从 10.37 m/s 降至 2.95 m/s，第二个视角的快攻中拍心位移误差降低 32.3%。属单目、已标定相机；多机位同步条件来源未说明（未核实）。适用于自由视角回放与运动分析；限制是依赖受控运动模型与力矩正则化假设，代码状态未核实。\n\n## PwP：仅用透视多视角适配的 360° 相机可控视频生成\n[arXiv](https://arxiv.org/abs/2612.46997)\n解决驾驶等目标域缺乏完整 360° ERP 视频、难以适配全景生成模型的问题。两阶段框架先在通用域 360° 视频上学习全景先验，训练从部分初始观测生成完整 ERP 视频并支持相机控制；第二阶段仅用目标域透视多视角视频完成适配。推理时接受单透视视角到完整 ERP 等多样初始观测。适用于目标域全景/多视角视频生成与相机条件补视角场景；限制为仍依赖通用域全景先验，且跨视角一致性指标摘要未完整给出，代码状态未核实。\n\n## RaViS：点锚定几何嵌入的无光栅化视角合成\n[arXiv](https://arxiv.org/abs/2612.47825)\n针对几何基础模型（如 VGGT）估计误差经光栅化直接变成重叠复制、孔洞等伪影的问题，提出无光栅化视角合成模型：用 Transformer 合成目标视角，仅让估计几何决定 patch 间注意力关系，通过点锚定几何嵌入使注意力依赖相对三维位置与相机旋转，并注入几何基础模型的隐特征。适用于基于几何基础模型的新视角合成与几何优化场景；优势是几何误差不以结构伪影形式复制到图像，但依赖基础模型几何质量，代码状态未核实。\n\n## Mackey-SE(3)-RoPE：用于三维注意力的酉几何编码\n[arXiv](https://arxiv.org/abs/2612.46967)\n研究姿态可分双线性注意力中精确左-SE(3) 不变性、可写一次复用的 KV 缓存与一致有界姿态编码三者不可兼得的问题，证明连续平移依赖核的不可能性定理，并提出 Mackey-SE(3)-RoPE：在对称球面设计上离散化球面平面波，利用对跖对称打包为实向量，采用可控阶球面求积，放松连续 SO(3) 旋转不变性而保留全局平移不变性，支持写一次 KV 缓存与 FlashAttention、FP8/INT8，且保证特征等距（条件数 1）。实验覆盖相机可控视频生成、视角合成、宽跨度三维理解与流式记忆；局限在于旋转不变性为近似放松，具体量化幅度摘要未给出，代码状态未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.47118",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing",
+      "url": "https://arxiv.org/abs/2612.47118",
+      "published": "2026-12-29T18:26:53Z",
+      "topics": [
+        "视频生成",
+        "世界模型"
+      ],
+      "comments": "Project Page: https://haowensun-me.github.io/panoexchange"
+    },
+    {
+      "id": "2612.47492",
+      "title": "Horizon4D: Scaling Text-Driven 4D Mesh Generation with Compact Trajectory Voxel Latents",
+      "summary": "Generating realistic 4D mesh animations from text is a significant challenge in 3D content creation. While recent methods achieve promising results, they struggle to generate spatially and temporally complex motions over long sequences. In this paper, we propose Horizon4D, a text-driven framework that achieves highly naturalistic and coherent 4D mesh animation. We also curate Horizon-1600h, a new 4D mesh dataset created by designers and artists, offering greater duration and diversity than existing datasets. First, we introduce Trajectory Voxels (T-Voxels), a 4D mesh representation that binds motion to both position and mesh connectivity, which supports spatially complex motions and allows touching surfaces to move independently while keeping the topology consistent. Second, to handle dense meshes and long sequences, we compress T-Voxels in both space and time into a compact latent space, enabling scalable 4D generation. Finally, the proposed architecture produces coherent long-sequence generation that follows sequential text prompts. Evaluations show superior performance compared to baselines in geometry fidelity, motion quality, and text alignment, for both short and long sequenc",
+      "url": "https://arxiv.org/abs/2612.47492",
+      "published": "2026-12-29T23:59:23Z",
+      "topics": [
+        "4D 生成",
+        "三维几何"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.47094",
+      "title": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
+      "summary": "Reconstructing sports scenes from monocular video enables free-viewpoint replay and analysis of athletic performance. In badminton, the camera records the shuttle's flight even when impact falls between frames. A reconstructed racket can reach the shuttle yet move too slowly to produce the observed return. We reconstruct rallies by constraining each swing to produce the observed flight. A calibrated impact model links the change in shuttle velocity to the motion of the strings. Since different swings can produce the same return, we use inverse dynamics to favor those with lower peak and sustained joint torques. On EgoHumans, adding the impact constraint to a torque-regularized fit reduces outgoing velocity error against multiview estimates from 10.37 m/s to 2.95 m/s. With impact enforced, torque regularization reduces racket center displacement error in a second view by 32.3% on fast forehands in additional professional rallies. Our 4D replays let viewers follow both players and the shuttle throughout a rally and examine individual strokes in slow motion.",
+      "url": "https://arxiv.org/abs/2612.47094",
+      "published": "2026-12-29T18:15:40Z",
+      "topics": [
+        "动态重建",
+        "4D 重建",
+        "三维几何"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.46997",
+      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360$^\\circ$ Video from Any View via Perspective-Only Adaptation",
+      "summary": "Though diffusion models can generate 360$^\\circ$ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360$^\\circ$ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360$^\\circ$ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain 360$^\\circ$ videos and trains the model to generate complete ERP videos from partial initial observations with camera control. Stage II adapts this prior with target-domain perspective multi-view videos only. PwP accepts diverse initial observations at inference, from a single perspective view to a full ERP, and generates a full 360$^\\circ$ ERP video. Extensive experiments show that PwP attains the state of the art compared with prior 360$^\\circ$ video generation on either target-domain or general-domain evaluation with explicit performance gain at nearly all metrics, showing our framework successfully adapts 360$^\\circ$ generation to the target driving domain using only its perspec",
+      "url": "https://arxiv.org/abs/2612.46997",
+      "published": "2026-12-29T17:28:34Z",
+      "topics": [
+        "视频生成",
+        "可控生成",
+        "三维几何"
+      ],
+      "comments": "21 pages, 11 figures. Project page: https://pwp-360.github.io/"
+    },
+    {
+      "id": "2612.47825",
+      "title": "Raster-Free View Synthesis with Point-Anchored Geometric Embeddings",
+      "summary": "Geometry foundation models (GFMs) such as VGGT estimate camera poses and depth from multi-view images in a single forward pass, and recent feed-forward novel-view synthesis (NVS) methods build on this geometry by rasterizing it into the target view. However, the estimated geometry inevitably contains small errors, and rasterization turns them directly into visible artifacts, such as objects appearing as overlapping copies. We propose RaViS, a raster-free view synthesis model built on a simple principle of attending to the geometry rather than rasterizing it. RaViS synthesizes the target view with a transformer and uses the estimated geometry only to tell attention how image patches are related in 3D. To this end, we introduce a point-anchored geometric embedding that places each patch at its own estimated 3D point, so that attention between two patches depends on their relative 3D position and camera rotation. Since the geometry only steers attention and is never rasterized, its errors are not copied into the image as structural artifacts such as overlapping copies or holes. To further inject 3D structure and semantics, we feed the synthesis transformer with the latent features tha",
+      "url": "https://arxiv.org/abs/2612.47825",
+      "published": "2026-12-30T06:01:15Z",
+      "topics": [
+        "三维几何",
+        "几何基础模型"
+      ],
+      "comments": "ICLR 2027. Project page: https://daeyeonkr.github.io/publication/ravis/"
+    },
+    {
+      "id": "2612.46967",
+      "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
+      "summary": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators. We prove an asymmetric impossibility theorem for continuous, translation-dependent kernels with finite-dimensional pose-separable bilinear factorizations. Exact left-SE(3) invariance forces both the query and key operators to be unbounded over SE(3). Guided by Mackey's induced unitary representations, we introduce Mackey-SE(3)-RoPE. It discretizes spherical plane waves on centrally symmetric spherical designs and exploits antipodal symmetry to pack complex waves into real-valued vectors. Using spherical quadrature of controllable order, our per-token encoding relaxes (i) only for continuous SO(3) rotations while preserving exact global $\\mathbb{R}^3$ translation invariance. It supports write-once KV caching with FlashAttention and FP8/INT8 and guarantees exact feature isometry (condition number 1). Experiments span camera-controlled video generation, view synthesis, wide-span 3D understanding, and streaming memory. By avoiding query-time re-enco",
+      "url": "https://arxiv.org/abs/2612.46967",
+      "published": "2026-12-29T17:09:36Z",
+      "topics": [
+        "视频生成",
+        "可控生成",
+        "三维几何"
+      ],
+      "comments": "34 pages, 11 figures, 21 tables, including appendices and references. Heyun Zhang and Yabo Chen contributed equally. Yuan Shen and Xuelong Li are corresponding authors. Project page: https://zhy-tdt.github.io/Mackey-SE3-RoPE/"
+    }
+  ],
+  "date": "2026-12-31",
+  "kind": "自动生成 · 网页日报"
+}

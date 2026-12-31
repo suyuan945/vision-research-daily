@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-30T11:28:02+08:00",
+  "checked_at": "2026-12-31T11:39:24+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -1072,6 +1072,22 @@
         "4D 重建"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1516275824",
+      "name": "DAVIAN-Robotics/PointmapVLA",
+      "url": "https://github.com/DAVIAN-Robotics/PointmapVLA",
+      "description": "[ICLR 2027] PointmapVLA: a vision-language-action model that sees in metric 3D via robot-base-frame pointmaps. Code, checkpoints and fine-tuning/eval for LIBERO, LIBERO-Plus and RoboCasa.",
+      "created_at": "2026-12-29T07:52:26Z",
+      "first_seen": "2026-12-31",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2612.43639"
+      ]
     },
     {
       "id": "1455399572",
@@ -2881,6 +2897,22 @@
       "paper_ids": []
     },
     {
+      "id": "1517639413",
+      "name": "MingxiJiang/SOLVER",
+      "url": "https://github.com/MingxiJiang/SOLVER",
+      "description": "Official repository for \"Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations\" (SOLVER, arXiv:2612.46774)",
+      "created_at": "2026-12-30T05:44:24Z",
+      "first_seen": "2026-12-31",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2612.46774"
+      ]
+    },
+    {
       "id": "1456953923",
       "name": "minjaetidtid/Mark4D",
       "url": "https://github.com/minjaetidtid/Mark4D",
@@ -3771,6 +3803,20 @@
       "paper_ids": []
     },
     {
+      "id": "1513185270",
+      "name": "santos-mahmoud4032/wondershare-filmora-14-full",
+      "url": "https://github.com/santos-mahmoud4032/wondershare-filmora-14-full",
+      "description": "Wondershare Filmora 14 is a video editing suite for Windows content creators. Includes AI auto-cut tools, 4K timeline export, and a stock effects library.",
+      "created_at": "2026-12-27T00:52:49Z",
+      "first_seen": "2026-12-31",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1467061026",
       "name": "saraliu1234/WorldModelImplementation",
       "url": "https://github.com/saraliu1234/WorldModelImplementation",
@@ -4306,6 +4352,20 @@
       ]
     },
     {
+      "id": "1516506606",
+      "name": "sun254667/Introduction_to_World_Models",
+      "url": "https://github.com/sun254667/Introduction_to_World_Models",
+      "description": "一套面向本科生、研究生和研究者的世界模型开源书稿：先划清“世界模型”一词的多种用法，再沿基础、模型、系统、评测与部署展开，把定义、方法、系统落地和评测证据串成一条可以对照阅读的路径。",
+      "created_at": "2026-12-29T11:20:01Z",
+      "first_seen": "2026-12-31",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1465144657",
       "name": "SUNFlower-027/world_model_cf",
       "url": "https://github.com/SUNFlower-027/world_model_cf",
@@ -4604,6 +4664,20 @@
       "license_name": "",
       "topics": [
         "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1513188262",
+      "name": "Tree-branch-build/final-cut-pro-11",
+      "url": "https://github.com/Tree-branch-build/final-cut-pro-11",
+      "description": "Final Cut Pro 11; non-linear video editing suite for macOS; magnetic timeline, multicam editing, ProRes and HDR export. Video editors and post-production teams.",
+      "created_at": "2026-12-27T00:57:26Z",
+      "first_seen": "2026-12-31",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "topics": [
+        "视频编辑"
       ],
       "paper_ids": []
     },
@@ -5334,6 +5408,15 @@
   ],
   "events": [
     {
+      "id": "repo:1517639413",
+      "repository_id": "1517639413",
+      "kind": "new",
+      "date": "2026-12-30T05:44:24Z",
+      "first_seen": "2026-12-31",
+      "title": "MingxiJiang/SOLVER",
+      "url": "https://github.com/MingxiJiang/SOLVER"
+    },
+    {
       "id": "repo:1517214372",
       "repository_id": "1517214372",
       "kind": "new",
@@ -5350,6 +5433,24 @@
       "first_seen": "2026-12-30",
       "title": "xzpAM/MoTac-VLA",
       "url": "https://github.com/xzpAM/MoTac-VLA"
+    },
+    {
+      "id": "repo:1516506606",
+      "repository_id": "1516506606",
+      "kind": "new",
+      "date": "2026-12-29T11:20:01Z",
+      "first_seen": "2026-12-31",
+      "title": "sun254667/Introduction_to_World_Models",
+      "url": "https://github.com/sun254667/Introduction_to_World_Models"
+    },
+    {
+      "id": "repo:1516275824",
+      "repository_id": "1516275824",
+      "kind": "new",
+      "date": "2026-12-29T07:52:26Z",
+      "first_seen": "2026-12-31",
+      "title": "DAVIAN-Robotics/PointmapVLA",
+      "url": "https://github.com/DAVIAN-Robotics/PointmapVLA"
     },
     {
       "id": "repo:1516046059",
@@ -5577,6 +5678,15 @@
       "url": "https://github.com/Akhilappu1527/cinematic-poster-video-editing/releases/tag/v0.1.1"
     },
     {
+      "id": "repo:1513188262",
+      "repository_id": "1513188262",
+      "kind": "new",
+      "date": "2026-12-27T00:57:26Z",
+      "first_seen": "2026-12-31",
+      "title": "Tree-branch-build/final-cut-pro-11",
+      "url": "https://github.com/Tree-branch-build/final-cut-pro-11"
+    },
+    {
       "id": "repo:1513186822",
       "repository_id": "1513186822",
       "kind": "new",
@@ -5584,6 +5694,15 @@
       "first_seen": "2026-12-30",
       "title": "Stephaniel441/blender-3-video-editor",
       "url": "https://github.com/Stephaniel441/blender-3-video-editor"
+    },
+    {
+      "id": "repo:1513185270",
+      "repository_id": "1513185270",
+      "kind": "new",
+      "date": "2026-12-27T00:52:49Z",
+      "first_seen": "2026-12-31",
+      "title": "santos-mahmoud4032/wondershare-filmora-14-full",
+      "url": "https://github.com/santos-mahmoud4032/wondershare-filmora-14-full"
     },
     {
       "id": "repo:1513173451",

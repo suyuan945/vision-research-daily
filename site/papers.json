@@ -1,5 +1,155 @@
 [
   {
+    "id": "2612.47825",
+    "title": "Raster-Free View Synthesis with Point-Anchored Geometric Embeddings",
+    "url": "https://arxiv.org/abs/2612.47825",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "digests": [
+      "2026-12-31"
+    ],
+    "tags": [
+      "三维几何",
+      "几何基础模型"
+    ],
+    "abstract": "Geometry foundation models (GFMs) such as VGGT estimate camera poses and depth from multi-view images in a single forward pass, and recent feed-forward novel-view synthesis (NVS) methods build on this geometry by rasterizing it into the target view. However, the estimated geometry inevitably contains small errors, and rasterization turns them directly into visible artifacts, such as objects appearing as overlapping copies. We propose RaViS, a raster-free view synthesis model built on a simple principle of attending to the geometry rather than rasterizing it. RaViS synthesizes the target view with a transformer and uses the estimated geometry only to tell attention how image patches are related in 3D. To this end, we introduce a point-anchored geometric embedding that places each patch at its own estimated 3D point, so that attention between two patches depends on their relative 3D position and camera rotation. Since the geometry only steers attention and is never rasterized, its errors are not copied into the image as structural artifacts such as overlapping copies or holes. To further inject 3D structure and semantics, we feed the synthesis transformer with the latent features tha",
+    "published": "2026-12-30T06:01:15Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "summary_zh": "RaViS面向多视角几何估计误差经栅格化放大为可见伪影的问题，提出免栅格化新视角合成。它用点锚定几何嵌入将每个图像块置于估计三维点，使注意力依赖相对三维位置与相机旋转，并引入几何基础模型的潜在特征；仅用估计相机位姿即可提升RealEstate10K与DL3DV结果及零样本泛化。",
+    "project_url": "https://daeyeonkr.github.io/publication/ravis/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:06+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
+    "id": "2612.47492",
+    "title": "Horizon4D: Scaling Text-Driven 4D Mesh Generation with Compact Trajectory Voxel Latents",
+    "url": "https://arxiv.org/abs/2612.47492",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "digests": [
+      "2026-12-31"
+    ],
+    "tags": [
+      "三维几何",
+      "4D 生成"
+    ],
+    "abstract": "Generating realistic 4D mesh animations from text is a significant challenge in 3D content creation. While recent methods achieve promising results, they struggle to generate spatially and temporally complex motions over long sequences. In this paper, we propose Horizon4D, a text-driven framework that achieves highly naturalistic and coherent 4D mesh animation. We also curate Horizon-1600h, a new 4D mesh dataset created by designers and artists, offering greater duration and diversity than existing datasets. First, we introduce Trajectory Voxels (T-Voxels), a 4D mesh representation that binds motion to both position and mesh connectivity, which supports spatially complex motions and allows touching surfaces to move independently while keeping the topology consistent. Second, to handle dense meshes and long sequences, we compress T-Voxels in both space and time into a compact latent space, enabling scalable 4D generation. Finally, the proposed architecture produces coherent long-sequence generation that follows sequential text prompts. Evaluations show superior performance compared to baselines in geometry fidelity, motion quality, and text alignment, for both short and long sequenc",
+    "published": "2026-12-29T23:59:23Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:01+00:00"
+  },
+  {
+    "id": "2612.47118",
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "url": "https://arxiv.org/abs/2612.47118",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "digests": [
+      "2026-12-31"
+    ],
+    "tags": [
+      "世界模型",
+      "视频生成"
+    ],
+    "abstract": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing",
+    "published": "2026-12-29T18:26:53Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://haowensun-me.github.io/panoexchange",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "链接待核实",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:00+00:00"
+  },
+  {
+    "id": "2612.47094",
+    "title": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
+    "url": "https://arxiv.org/abs/2612.47094",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "digests": [
+      "2026-12-31"
+    ],
+    "tags": [
+      "动态重建",
+      "4D 重建",
+      "三维几何"
+    ],
+    "abstract": "Reconstructing sports scenes from monocular video enables free-viewpoint replay and analysis of athletic performance. In badminton, the camera records the shuttle's flight even when impact falls between frames. A reconstructed racket can reach the shuttle yet move too slowly to produce the observed return. We reconstruct rallies by constraining each swing to produce the observed flight. A calibrated impact model links the change in shuttle velocity to the motion of the strings. Since different swings can produce the same return, we use inverse dynamics to favor those with lower peak and sustained joint torques. On EgoHumans, adding the impact constraint to a torque-regularized fit reduces outgoing velocity error against multiview estimates from 10.37 m/s to 2.95 m/s. With impact enforced, torque regularization reduces racket center displacement error in a second view by 32.3% on fast forehands in additional professional rallies. Our 4D replays let viewers follow both players and the shuttle throughout a rally and examine individual strokes in slow motion.",
+    "published": "2026-12-29T18:15:40Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:02+00:00"
+  },
+  {
+    "id": "2612.46997",
+    "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360$^\\circ$ Video from Any View via Perspective-Only Adaptation",
+    "url": "https://arxiv.org/abs/2612.46997",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "digests": [
+      "2026-12-31"
+    ],
+    "tags": [
+      "可控生成",
+      "视频生成",
+      "三维几何"
+    ],
+    "abstract": "Though diffusion models can generate 360$^\\circ$ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360$^\\circ$ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360$^\\circ$ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain 360$^\\circ$ videos and trains the model to generate complete ERP videos from partial initial observations with camera control. Stage II adapts this prior with target-domain perspective multi-view videos only. PwP accepts diverse initial observations at inference, from a single perspective view to a full ERP, and generates a full 360$^\\circ$ ERP video. Extensive experiments show that PwP attains the state of the art compared with prior 360$^\\circ$ video generation on either target-domain or general-domain evaluation with explicit performance gain at nearly all metrics, showing our framework successfully adapts 360$^\\circ$ generation to the target driving domain using only its perspec",
+    "published": "2026-12-29T17:28:34Z",
+    "source": "arxiv_metadata",
+    "code_url": "https://github.com/PwP-360/PwP",
+    "code_status": "已公开代码 · Apache-2.0",
+    "summary_zh": "PwP针对目标域缺少完整360度全景视频难以适配扩散模型的问题，提出两阶段框架：先在通用域360度视频上学习全景先验并支持相机控制，仅靠部分初始观测生成完整ERP视频；再用目标域透视多视角视频做适配。推理时可接收单视角到完整ERP等输入，并生成全景视频。",
+    "project_url": "https://pwp-360.github.io/",
+    "github_url": "https://github.com/PwP-360/PwP",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:05+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
+    "id": "2612.46967",
+    "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
+    "url": "https://arxiv.org/abs/2612.46967",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "digests": [
+      "2026-12-31"
+    ],
+    "tags": [
+      "视频生成",
+      "可控生成",
+      "三维几何"
+    ],
+    "abstract": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators. We prove an asymmetric impossibility theorem for continuous, translation-dependent kernels with finite-dimensional pose-separable bilinear factorizations. Exact left-SE(3) invariance forces both the query and key operators to be unbounded over SE(3). Guided by Mackey's induced unitary representations, we introduce Mackey-SE(3)-RoPE. It discretizes spherical plane waves on centrally symmetric spherical designs and exploits antipodal symmetry to pack complex waves into real-valued vectors. Using spherical quadrature of controllable order, our per-token encoding relaxes (i) only for continuous SO(3) rotations while preserving exact global $\\mathbb{R}^3$ translation invariance. It supports write-once KV caching with FlashAttention and FP8/INT8 and guarantees exact feature isometry (condition number 1). Experiments span camera-controlled video generation, view synthesis, wide-span 3D understanding, and streaming memory. By avoiding query-time re-enco",
+    "published": "2026-12-29T17:09:36Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "summary_zh": "该工作分析姿态可分离双线性注意力在精确SE(3)不变性、可复用KV缓存与一致有界编码间的矛盾，并证明相关不可能性。Mackey-SE(3)-RoPE基于诱导酉表示，将球面平面波离散到球面设计并以对跖对称压缩为实向量，保留平移不变性、支持一次写入缓存与低精度计算，改善空间外推和低精度稳定性。",
+    "project_url": "https://zhy-tdt.github.io/Mackey-SE3-RoPE/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:07+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
     "id": "2612.46412",
     "title": "BlockFit: Fitting Block Summaries for Sparse Video Attention",
     "url": "https://arxiv.org/abs/2612.46412",
@@ -241,12 +391,14 @@
     "source": "arxiv_metadata",
     "code_url": "https://github.com/wangpuyi/ProxyAnything",
     "code_status": "仓库存在 · 代码未确认",
+    "summary_zh": "ProxyAnything针对代码世界模型训练神经渲染器所需视频与代理配对数据不足的问题，提出直接从真实视频推断低多边形平涂代理的视频到代理模型。方法用代理关键帧与深度引导冻结的视频生成器，并跟踪源视频运动以过滤跳变与漂移，联合图像对训练；据此构建约二十万组视频-代理对的数据集，并训练渲染器。",
     "project_url": "https://wangpuyi.github.io/ProxyAnything-page/",
     "github_url": "https://github.com/wangpuyi/ProxyAnything",
     "weights_status": "未发现作者权重链接",
     "project_status": "页面可访问",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-29T04:38:16+00:00"
+    "resource_checked_at": "2026-12-29T04:38:16+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.41988",
@@ -267,9 +419,11 @@
     "source": "arxiv_metadata",
     "code_url": null,
     "code_status": "未发现作者代码链接",
+    "summary_zh": "CoMO4D面向单目视频的多目标4D场景生成，针对遮挡下语义组织与时空一致性难以保持的问题，为每个被跟踪的动态刚性物体用共享规范几何与逐帧空间状态显式建模。方法结合单目深度与语义线索构建物体级点云序列，并借助语义区域、物体关系与时序推理及自适应门控融合补全观测，另构建CARLA数据集用于监督。",
     "weights_status": "未发现作者权重链接",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-29T04:38:13+00:00"
+    "resource_checked_at": "2026-12-29T04:38:13+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.41448",
@@ -564,12 +718,14 @@
     "source": "arxiv_metadata",
     "code_url": "https://github.com/tzmhuang/geoplan",
     "code_status": "仓库存在 · 代码未确认",
+    "summary_zh": "GeoPlan复用几何基础模型VGGT-Ω的跨帧处理与相机位姿预测能力，通过引入可学习提示作为未来帧占位符，直接生成未来相机轨迹，无需额外规划头。其架构兼容性支持对未来帧重建进行特权自蒸馏，并可在无位姿野外驾驶视频上预训练，在开环与闭环基准上展现出有竞争力的规划性能、标签效率及随数据规模扩展的收益。",
     "project_url": "https://tzmhuang.github.io/geoplan/",
     "github_url": "https://github.com/tzmhuang/geoplan",
     "weights_status": "未发现作者权重链接",
     "project_status": "页面可访问",
     "resource_status": "已检查作者摘要/备注",
-    "resource_checked_at": "2026-12-26T02:56:00+00:00"
+    "resource_checked_at": "2026-12-26T02:56:00+00:00",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.40950",
@@ -2400,8 +2556,13 @@
     "published": "2026-12-10T18:59:54Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "针对相对几何估计难以恢复准确度量尺度、且真实场景监督稀缺的问题，本文利用图像中尺寸已知的偶发标尺物体。通过智能体流程自动识别标尺、检索其物理尺寸分布并将其作为尺度参照，将相对几何转换为度量深度，构建了来自大规模视频的数据集并训练单目度量深度模型，提升了对任意非受限真实输入的泛化能力。",
+    "project_url": "https://guangzhaohe.com/mage",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:12+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2473,8 +2634,11 @@
     "published": "2026-12-10T09:14:26Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "TrackBack针对单目视频恢复的人形动作在闭环执行中易漂移失稳的问题，提出轻量精修模块，将闭环跟踪动力学经可微世界模型反传，锁定根轨迹并仅优化关节指令，以极小姿态代价和毫秒级延迟提升物理可执行性与路径跟踪精度。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:11+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2494,8 +2658,11 @@
     "published": "2026-12-10T06:28:05Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "Splat2View在已重建的3D高斯场景中学习连续视角效用场，融合渲染可靠性与对象代表性。它由TraceNet从高斯属性预测观测轨迹、IconNet蒸馏视觉语言模型的视角偏好，且前馈推断无需训练图像和相机位姿，可高效查询视角选择与相机规划。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:10+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2515,8 +2682,13 @@
     "published": "2026-12-10T01:22:06Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "Latent Attention Models提出面向几何与运动表征的自监督方法，用时空潜在token阵列编码跨帧注意力图以捕捉稠密对应；通过逆向与正向动力学的不对称潜在空间及无外观KQ注意力抑制外观泄漏，在光流、相机位姿等任务上优于领先自监督方法。",
+    "project_url": "https://latent-attention.github.io/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:08+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2536,9 +2708,16 @@
     "abstract": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world model that jointly generates multi-view video and explicit entity states. Shared-state diffusion represents each entity as a token in a shared state row and denoises these tokens together with the video in one network. This formulation couples physical dynamics with visual synthesis, grounds all views in a common world state, and enables state readout and editing throughout a rollout. Shared-state distillation combines flow-map learning with on-policy distribution matching to produce video and state in a single step, and aligns every view with the generated state. On four-player Rocket League, our method achieves state-of-the-art performance, and its one-step model runs in real time while surpassing every compared method in visual quality, control, and cross-view consistency and giving the best one-minute rollouts. Edits of the generated state carry ov",
     "published": "2026-12-10T17:31:12Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实",
+    "code_url": "https://github.com/Enderfga/DONK",
+    "code_status": "已公开代码 · Apache-2.0",
     "summary_zh": "多玩家世界模型需在保持各玩家动作后果的同时合成一致的多视角。DONK将实体状态建模为共享状态行中的token，与视频在同一扩散网络中联合去噪，使物理动态与视觉合成耦合；共享状态蒸馏结合流图学习与在线分布匹配实现单步生成并对齐各视角。在四玩家Rocket League上达到SOTA，单步模型可实时运行。",
+    "project_url": "https://enderfga.cn/DONK",
+    "github_url": "https://github.com/Enderfga/DONK",
+    "huggingface_url": "https://huggingface.co/Enderfga/DONK",
+    "weights_status": "公开权重文件可见",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:15+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2559,8 +2738,11 @@
     "published": "2026-12-10T16:06:21Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "该研究旨在让视频扩散Transformer的隐式三维先验转化为显式的新视角合成能力。方法包括并行相机注意力适配器，以相机感知位置编码注入相对几何；以及基于已知相机极线验证的稀疏SIFT对应损失，用InfoNCE监督查询-键投影。仅2.7%的可训练参数即支持单次生成最多20个几何一致视角。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2026-12-31T03:40:13+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -2757,7 +2939,9 @@
     "published": "2026-12-09T08:22:24Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "面向多相机视频生成，RigAttn以无训练方式将相机标定注入扩散模型：各相机独立运行冻结模型，并在自注意力中读取邻近相机token，将其RoPE位置按射线在本视图中的投影重新分配并延伸至视图外。这样每个视角保留全分辨率与独立条件，又能在无像素重叠的相机装配下生成同一场景。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2612.13205",
@@ -3530,7 +3714,9 @@
     "published": "2026-11-30T17:44:56Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对具身导航中世界模型把空间状态与视觉外观耦合、易发生模式坍缩且跨域泛化受限的问题，NavCWM提出免训练框架，借可执行三维场景代码解耦语义路径规划与视觉渲染：代码前端依历史第一人称观测与语言指令合成并视觉精修场景程序，再规划无碰撞路径，后端可接冻结视频生成器或3D高斯泼溅。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.41353",
@@ -3549,7 +3735,9 @@
     "published": "2026-11-30T15:04:50Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "动态高斯泼溅在新视角与新时刻的渲染质量波动大，而缺乏真值难以判断误差。Foresight提出事后逐像素误差方差估计方法：借鉴回归预测区间，将训练视角观测误差乘以一加杠杆值，以刻画新渲染受训练视角约束不足的程度，并用一个留出相机校准；可在任意视角与时刻、甚至超出采集时段估计已训练模型的错误位置与幅度。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.36476",
@@ -3666,7 +3854,9 @@
     "published": "2026-11-26T11:01:15Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "面向类别无关的三维实体理解，Entity3R在现有多视角几何基础模型依赖超参敏感聚类、且原生分辨率低的问题下，提出端到端实体感知几何基础模型：双分支骨干提取高分辨率几何与实例表征，以可学习全局物体查询解码三维/四维一致掩码，并用免训练分块解码突破查询预算、处理更长序列，另构建大规模联合语料。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.34931",
@@ -4682,7 +4872,9 @@
     "published": "2026-11-19T16:43:42Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "针对视频扩散模型在多步推理规划中频繁违背物理与逻辑约束的问题，ViDecide将解视为一系列决策而非固定长度片段，训练模型因果预测状态转移并决定停止时机。结合决策导向训练与纠正微调（CFT），在不依赖策略梯度优化的情况下修正失败决策，在抽象游戏与机器人规划任务上显著提升严格成功率。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.26347",
@@ -4722,7 +4914,9 @@
     "published": "2026-11-19T13:51:14Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "CryoGaussian面向冷冻电镜的异质性重构，将显式高斯密度表示直接拟合到粒子图像上，借助可微光栅化渲染受CTF调制的正交线积分。高斯数量由分子密度空间支撑估计确定，并结合粒子与逐高斯隐变量共同调制位置、振幅和尺度，以刻画组分与构象变化，在CryoBench上取得最先进重构精度。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.26040",
@@ -4740,7 +4934,9 @@
     "published": "2026-11-19T12:50:47Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "Streaming-AAA针对可控流式视频生成在保真度、帧率与交互延迟上难以兼顾的问题，提出可无限生成的AAA级游戏视频范式。系统重新设计VAE以支持1080p实时解码，用扩散强制并延长时间训练跨度以捕捉长期依赖，再经后训练蒸馏与记忆压缩提升推理效率，可在A800上以43 FPS生成并保持长时一致性。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.25838",
@@ -4759,7 +4955,9 @@
     "published": "2026-11-19T09:53:53Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "ContextRenderer是面向交互式游戏世界的自回归视频扩散渲染框架，针对持续游戏过程中条件变化与视觉连续性难兼顾的问题。它通过动态上下文学习提供片段级交互监督，用循环历史压缩在有限token预算内保持连续性，并以跨表示流对齐实现跨代理泛化，同时构建了WorldPrism交互数据集支持训练。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.25648",
@@ -4777,7 +4975,9 @@
     "published": "2026-11-19T07:32:00Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "TRACE解决顺序图像编辑中需同时满足新指令并保留仍有效历史要求的问题，其难点在于颜色与材质的载体可能混用。方法将持续属性与其视觉载体分离，通过活跃目标绑定确定应保留内容，载体选择提供合适像素，色调校准减轻高光阴影附近偏色，并在完整请求检查下优先执行局部外观操作。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.25632",
@@ -4818,7 +5018,9 @@
     "published": "2026-11-19T01:25:30Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "VideoRNG从文本或单张图像生成完整可重光照的3D资产，无需预设网格或解析材质模型。第一阶段微调视频扩散模型生成已知位姿、相机与光照下的结构化RGBA转台序列，第二阶段用前馈大重构模型将视频VAE潜帧直接映射为数百万各向异性高斯及神经外观特征，再由方向解码器与随机高斯光线追踪渲染新视角和新光照。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.23697",
@@ -4836,7 +5038,9 @@
     "published": "2026-11-18T01:41:16Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "该研究考察在仅有若干带位姿参考图像时，学习式三维模型对相机预测究竟带来何种增益。作者在八个模型及五个测试集上比较参考图像数量、交换位姿分量并干预参考图像，发现几何估计在细粒度位姿误差阈值下通常不逊于学习模型，而学习模型的平移幅值收益取决于参考图像选择，且检索跨地点时会分阶段失败。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.24940",
@@ -4893,7 +5097,9 @@
     "published": "2026-11-18T18:20:39Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "论文针对交互世界建模中用户自定义规则的持久性与视觉实现难题，提出WorldRuler。它将规则定义、依赖和对象状态组织为可执行三维规则图，把规则执行、视频生成与感知反馈构成闭环；规则图支持规则与世界状态联合保存恢复，动态对象绑定可将规则实体落到视觉实例并用存储状态约束首次生成。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.24731",
@@ -4953,7 +5159,9 @@
     "published": "2026-11-17T19:20:06Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实"
+    "code_status": "未核实",
+    "summary_zh": "论文提出自回归视图模型AVM，不构建显式三维表示，而以视图流生成场景。它通过统一上下文接口接收图像或视频，沿指定相机路径生成短片段，检索输入与生成历史中的相关视图形成有界上下文；方法微调双向视频扩散transformer并融合流匹配，再用因果模型自回归微调以提升真实感、减少去噪步数并抑制漂移。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.23226",

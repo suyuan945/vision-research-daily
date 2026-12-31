@@ -5,11 +5,11 @@
     },
     "量子位": {
       "state": "ok",
-      "newest": "2026-12-29"
+      "newest": "2026-12-30"
     },
     "我爱计算机视觉": {
       "state": "ok",
-      "newest": "2026-12-29"
+      "newest": "2026-12-30"
     },
     "3D视觉工坊": {
       "state": "manual"
@@ -19,6 +19,16 @@
     }
   },
   "articles": [
+    {
+      "account": "量子位",
+      "title": "翁家翌365字节代码复现宇树转笔，“训具身模型的都是骗子”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247974299&idx=2&sn=3991b38b8fc53912c85a291ef0ebcfae",
+      "date": "2026-12-30",
+      "tags": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "量子位",
       "title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
