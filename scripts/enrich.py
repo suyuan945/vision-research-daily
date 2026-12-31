@@ -157,7 +157,7 @@ def parse_summaries(result, papers):
     if not isinstance(result, dict):
         raise ValueError("invalid summary batch")
     accepted = {}
-    missing = rejected = 0
+    missing = short = long = language = wrong_type = 0
     for paper in papers:
         pid = paper["id"]
         value = result.get(pid)
@@ -167,13 +167,20 @@ def parse_summaries(result, papers):
             missing += 1
         elif valid_summary(value):
             accepted[pid] = value.strip()
+        elif not isinstance(value, str):
+            wrong_type += 1
+        elif len(re.sub(r"\s", "", value)) < 80:
+            short += 1
+        elif len(re.sub(r"\s", "", value)) > 150:
+            long += 1
         else:
-            rejected += 1
-    print(f"Summary validation: {len(accepted)}/{len(papers)} accepted, {missing} missing IDs, {rejected} invalid texts")
+            language += 1
+    print(f"Summary validation: {len(accepted)}/{len(papers)} accepted, {missing} missing IDs, "
+          f"{short} too short, {long} too long, {language} insufficient Chinese, {wrong_type} invalid type")
     return accepted
 
 
-def summarize(papers, key):
+def summarize(papers, key, attempt=0):
     payload = {
         "model": os.getenv("DEEPSEEK_MODEL", "deepseek-flash"),
         "thinking": {"type": "disabled"}, "response_format": {"type": "json_object"},
@@ -183,6 +190,11 @@ def summarize(papers, key):
             {"role": "user", "content": json.dumps([{"id": p["id"], "title": p["title"], "abstract": p["abstract"]} for p in papers], ensure_ascii=False)},
         ],
     }
+    if attempt:
+        payload["messages"][0]["content"] += (
+            "此前输出未通过校验，请重新生成而非照抄。将每段控制在约100–115个非空白字符，"
+            "英文缩写也按字符计数。优先保留问题、关键机制和结果，删去重复背景与非必要全称；"
+            "过短则补充摘要中明确的机制或结果。提交前检查字符数。")
     raw = fetch("https://api.deepseek.com/chat/completions", payload=payload, token=key)
     try:
         choice = json.loads(raw)["choices"][0]
@@ -333,7 +345,21 @@ def due(value, now, days):
         return True
 
 
-def run(limit=12, content=CONTENT, cache_path=CACHE, now=None, summary_limit=60):
+def summary_candidates(records, cache, now, scope="all"):
+    """Latest issue first; old failures become eligible again after one hour."""
+    latest = max((paper["date"] for paper in records.values()), default="")
+    pending = [paper for pid, paper in records.items()
+               if (scope == "all" or paper["date"] == latest)
+               and not valid_summary(cache.get(pid, {}).get("summary_zh"))
+               and due(cache.get(pid, {}).get("summary_attempted_at"), now, 1 / 24)]
+    # The newest issue has priority even if it already had a failed attempt.
+    # History rotates by last attempt time to prevent a bad record monopolizing the queue.
+    pending.sort(key=lambda paper: (paper["date"] != latest,
+                                   cache.get(paper["id"], {}).get("summary_attempted_at") or ""))
+    return pending
+
+
+def run(limit=12, content=CONTENT, cache_path=CACHE, now=None, summary_limit=60, summary_scope="all"):
     now = now or datetime.now(timezone.utc)
     cache = read_cache(cache_path)
     records = catalog(content)
@@ -341,7 +367,6 @@ def run(limit=12, content=CONTENT, cache_path=CACHE, now=None, summary_limit=60)
     # Resource and summary queues have independent budgets so old papers cannot
     # be starved by resource verification for newly collected papers.
     resources = []
-    summaries = []
     for pid, paper in records.items():
         old = cache.get(pid, {})
         retry_resource = "失败" in old.get("resource_status", "") or any(
@@ -349,12 +374,10 @@ def run(limit=12, content=CONTENT, cache_path=CACHE, now=None, summary_limit=60)
         resource_due = due(old.get("resource_checked_at"), now, 1 if retry_resource else 7)
         if resource_due:
             resources.append(paper)
-        if key and not valid_summary(old.get("summary_zh")) and due(old.get("summary_attempted_at"), now, 1):
-            summaries.append(paper)
     resources.sort(key=lambda paper: bool(cache.get(paper["id"], {}).get("resource_checked_at")))
-    # Every run starts with newest unattempted papers, then retries older
-    # failures by their last attempt time; catalog order breaks ties.
-    summaries.sort(key=lambda paper: cache.get(paper["id"], {}).get("summary_attempted_at") or "")
+    summaries = summary_candidates(records, cache, now, summary_scope) if key and summary_limit else []
+    if summary_limit and not key:
+        print("::warning::DEEPSEEK_API_KEY unavailable; leaving summary cache intact")
     selected = resources[:limit]
     for paper in selected:
         pid = paper["id"]
@@ -386,11 +409,12 @@ def run(limit=12, content=CONTENT, cache_path=CACHE, now=None, summary_limit=60)
         results = {}
         try:
             results = summarize(batch, key)
-            # Retry only rejected/missing entries in smaller groups. A valid
-            # first-pass result never gets regenerated or replaced.
-            missing = [paper for paper in batch if paper["id"] not in results]
-            for offset in range(0, len(missing), 3):
-                results.update(summarize(missing[offset:offset+3], key))
+            # Retry only rejected/missing entries: first groups of 3, then
+            # single papers with an explicit length-correction instruction.
+            for attempt, size in ((1, 3), (2, 1)):
+                missing = [paper for paper in batch if not valid_summary(results.get(paper["id"]))]
+                for offset in range(0, len(missing), size):
+                    results.update(summarize(missing[offset:offset+size], key, attempt=attempt))
         except Exception as error:
             print(f"::warning::Summary batch unavailable: {type(error).__name__}")
             failed = True
@@ -417,5 +441,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=12)
     parser.add_argument("--summary-limit", type=int, default=60, help="Independent missing-summary backfill budget")
+    parser.add_argument("--summary-scope", choices=("latest", "all"), default="all")
+    parser.add_argument("--check-summary-due", action="store_true", help="Print true if any missing summary is eligible now; no network requests")
     args = parser.parse_args()
-    run(max(0, min(args.limit, 30)), summary_limit=max(0, min(args.summary_limit, 240)))
+    if args.check_summary_due:
+        records, cache = catalog(), read_cache()
+        print("true" if summary_candidates(records, cache, datetime.now(timezone.utc), args.summary_scope) else "false")
+    else:
+        run(max(0, min(args.limit, 30)), summary_limit=max(0, min(args.summary_limit, 240)), summary_scope=args.summary_scope)
