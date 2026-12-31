@@ -59,6 +59,8 @@ class EnrichmentTests(unittest.TestCase):
         self.assertTrue(enrich.valid_summary(SUMMARY))
         self.assertFalse(enrich.valid_summary("太短"))
         self.assertFalse(enrich.valid_summary("x" * 100))
+        self.assertTrue(enrich.valid_summary("这是中文摘要内容" * 10))
+        self.assertFalse(enrich.valid_summary(("这是中文摘要内容" * 3) + ("x" * 80)))
         with tempfile.TemporaryDirectory() as directory:
             content = Path(directory)
             issue = {"papers": [{"id": PID, "title": "Paper", "summary": "A method."}]}

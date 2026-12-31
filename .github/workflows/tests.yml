@@ -1,0 +1,22 @@
+name: Validate research hub
+on:
+  pull_request:
+    branches: [master]
+    paths:
+      - 'scripts/**'
+      - 'site/assets/**'
+      - 'tests/**'
+      - '.github/workflows/tests.yml'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Run Python tests
+        run: python -m unittest discover -s tests -v
+      - name: Run browser rendering tests
+        run: node --test tests/test_paper_summary.cjs

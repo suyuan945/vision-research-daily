@@ -22,9 +22,9 @@ test("paper cards and archive rows share the single Chinese overview", () => {
   assert.ok(context.matchesPaper(paper, "中文研究内容"));
 });
 
-test("missing overviews preserve the original abstract with an explicit pending state", () => {
+test("missing overviews fall back to the original abstract without a false pending label", () => {
   const html = context.paperSummary({ abstract: "Original abstract" });
-  assert.ok(html.includes("中文速览待补"));
   assert.ok(html.includes("Original abstract"));
-  assert.doesNotMatch(html, /中文总结/);
+  assert.doesNotMatch(html, /中文速览待补|中文总结/);
+  assert.equal(context.paperSummary({}), "");
 });
