@@ -5,11 +5,11 @@
     },
     "量子位": {
       "state": "ok",
-      "newest": "2026-12-30"
+      "newest": "2026-12-31"
     },
     "我爱计算机视觉": {
       "state": "ok",
-      "newest": "2026-12-30"
+      "newest": "2026-12-31"
     },
     "3D视觉工坊": {
       "state": "manual"
@@ -19,6 +19,26 @@
     }
   },
   "articles": [
+    {
+      "account": "量子位",
+      "title": "这年头具身大模型的就业面，属实有点广了啊...",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247975143&idx=1&sn=898df3a94a4064d1c871911066cd9ff0",
+      "date": "2026-12-31",
+      "tags": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "account": "我爱计算机视觉",
+      "title": "华中科大联合腾讯等提出SpecWM：把验证变成修正，流式世界模型实现1.63倍加速与画质控制双赢",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ%3D%3D&mid=2247668874&idx=1&sn=31b0187a740db69f32ec1b507a7a698c",
+      "date": "2026-12-31",
+      "tags": [
+        "世界模型"
+      ],
+      "paper_ids": []
+    },
     {
       "account": "量子位",
       "title": "翁家翌365字节代码复现宇树转笔，“训具身模型的都是骗子”",

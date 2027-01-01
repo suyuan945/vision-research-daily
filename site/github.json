@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-31T12:01:19+08:00",
+  "checked_at": "2027-01-01T11:45:16+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -812,6 +812,20 @@
       "paper_ids": []
     },
     {
+      "id": "1512209304",
+      "name": "chuck00lin/LCR-GS-Plant-Extraction",
+      "url": "https://github.com/chuck00lin/LCR-GS-Plant-Extraction",
+      "description": "Extract individual plants from 3D Gaussian splatting scenes with a few image masks. CPU extraction, an offline mask editor and two greenhouse examples.",
+      "created_at": "2026-12-26T06:46:59Z",
+      "first_seen": "2027-01-01",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1471166584",
       "name": "chuziyuan139/WorldPhy",
       "url": "https://github.com/chuziyuan139/WorldPhy",
@@ -1134,6 +1148,20 @@
       "paper_ids": []
     },
     {
+      "id": "1519922232",
+      "name": "destacalestari56/wan-motion-review",
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "created_at": "2026-12-31T20:57:16Z",
+      "first_seen": "2027-01-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1468514229",
       "name": "DheerajGupta-2254/TextToImageApp",
       "url": "https://github.com/DheerajGupta-2254/TextToImageApp",
@@ -1437,6 +1465,20 @@
       "paper_ids": []
     },
     {
+      "id": "1518977193",
+      "name": "firede/gshl",
+      "url": "https://github.com/firede/gshl",
+      "description": "Learning-Free Compression of 3D Gaussian Splatting",
+      "created_at": "2026-12-31T04:07:31Z",
+      "first_seen": "2027-01-01",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "高斯渲染"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1513173451",
       "name": "forgla/serif-movieplus-x6",
       "url": "https://github.com/forgla/serif-movieplus-x6",
@@ -1619,6 +1661,20 @@
       "license_name": "",
       "topics": [
         "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1513757316",
+      "name": "guangsenaxel/AquaTwin-HK",
+      "url": "https://github.com/guangsenaxel/AquaTwin-HK",
+      "description": "Counterfactual Urban FlashFlood World Model for HighDensity Cities",
+      "created_at": "2026-12-27T12:59:05Z",
+      "first_seen": "2027-01-01",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "世界模型"
       ],
       "paper_ids": []
     },
@@ -2264,6 +2320,20 @@
       "paper_ids": []
     },
     {
+      "id": "1518369083",
+      "name": "kae1506/PPT-VLA",
+      "url": "https://github.com/kae1506/PPT-VLA",
+      "description": "pre and post trained vision language action models ",
+      "created_at": "2026-12-30T16:43:36Z",
+      "first_seen": "2027-01-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1479678290",
       "name": "kdwonn/DPC",
       "url": "https://github.com/kdwonn/DPC",
@@ -2274,6 +2344,20 @@
       "license_name": "Other",
       "topics": [
         "世界模型"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1519158781",
+      "name": "khangthinhne/text-to-image-search",
+      "url": "https://github.com/khangthinhne/text-to-image-search",
+      "description": "An assignment from course CS419 - Information Retrieval.",
+      "created_at": "2026-12-31T07:32:52Z",
+      "first_seen": "2027-01-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -4352,6 +4436,20 @@
       ]
     },
     {
+      "id": "1519805828",
+      "name": "Sujan9992/text_to_image",
+      "url": "https://github.com/Sujan9992/text_to_image",
+      "description": "text to image generation",
+      "created_at": "2026-12-31T18:23:06Z",
+      "first_seen": "2027-01-01",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1516506606",
       "name": "sun254667/Introduction_to_World_Models",
       "url": "https://github.com/sun254667/Introduction_to_World_Models",
@@ -5408,6 +5506,51 @@
   ],
   "events": [
     {
+      "id": "repo:1519922232",
+      "repository_id": "1519922232",
+      "kind": "new",
+      "date": "2026-12-31T20:57:16Z",
+      "first_seen": "2027-01-01",
+      "title": "destacalestari56/wan-motion-review",
+      "url": "https://github.com/destacalestari56/wan-motion-review"
+    },
+    {
+      "id": "repo:1519805828",
+      "repository_id": "1519805828",
+      "kind": "new",
+      "date": "2026-12-31T18:23:06Z",
+      "first_seen": "2027-01-01",
+      "title": "Sujan9992/text_to_image",
+      "url": "https://github.com/Sujan9992/text_to_image"
+    },
+    {
+      "id": "repo:1519158781",
+      "repository_id": "1519158781",
+      "kind": "new",
+      "date": "2026-12-31T07:32:52Z",
+      "first_seen": "2027-01-01",
+      "title": "khangthinhne/text-to-image-search",
+      "url": "https://github.com/khangthinhne/text-to-image-search"
+    },
+    {
+      "id": "repo:1518977193",
+      "repository_id": "1518977193",
+      "kind": "new",
+      "date": "2026-12-31T04:07:31Z",
+      "first_seen": "2027-01-01",
+      "title": "firede/gshl",
+      "url": "https://github.com/firede/gshl"
+    },
+    {
+      "id": "repo:1518369083",
+      "repository_id": "1518369083",
+      "kind": "new",
+      "date": "2026-12-30T16:43:36Z",
+      "first_seen": "2027-01-01",
+      "title": "kae1506/PPT-VLA",
+      "url": "https://github.com/kae1506/PPT-VLA"
+    },
+    {
       "id": "repo:1517639413",
       "repository_id": "1517639413",
       "kind": "new",
@@ -5648,6 +5791,15 @@
       "url": "https://github.com/NandhaKishorM/chjepa"
     },
     {
+      "id": "repo:1513757316",
+      "repository_id": "1513757316",
+      "kind": "new",
+      "date": "2026-12-27T12:59:05Z",
+      "first_seen": "2027-01-01",
+      "title": "guangsenaxel/AquaTwin-HK",
+      "url": "https://github.com/guangsenaxel/AquaTwin-HK"
+    },
+    {
       "id": "repo:1513565932",
       "repository_id": "1513565932",
       "kind": "new",
@@ -5760,6 +5912,27 @@
       "prerelease": true,
       "weights": [],
       "url": "https://github.com/Timmyy3000/tomada/releases/tag/v0.8.0"
+    },
+    {
+      "id": "release:498128360",
+      "repository_id": "1512209304",
+      "kind": "release",
+      "date": "2026-12-26T06:47:55Z",
+      "first_seen": "2027-01-01",
+      "title": "LCR-GS v1.0.0",
+      "version": "v1.0.0",
+      "prerelease": false,
+      "weights": [],
+      "url": "https://github.com/chuck00lin/LCR-GS-Plant-Extraction/releases/tag/v1.0.0"
+    },
+    {
+      "id": "repo:1512209304",
+      "repository_id": "1512209304",
+      "kind": "new",
+      "date": "2026-12-26T06:46:59Z",
+      "first_seen": "2027-01-01",
+      "title": "chuck00lin/LCR-GS-Plant-Extraction",
+      "url": "https://github.com/chuck00lin/LCR-GS-Plant-Extraction"
     },
     {
       "id": "repo:1511953097",

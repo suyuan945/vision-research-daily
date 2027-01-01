@@ -748,8 +748,13 @@
     ],
     "resource_checked_at": "2026-12-25T12:59:48+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "立体视频生成需两眼共享表面一致，同时合成单眼可见区域。StereoGraft提出免训练方法，利用采样早期已稳定的中间预测深度，通过深度引导潜变量扭曲从右眼分支左眼轨迹，保留多数步数生成新可见区域，并以供体链周期性刷新对齐共享表面、保留遮挡区自身预测。无需改动权重与架构即可从文生视频模型获得可控立体视频，并可经反演将已有视频转立体。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2ff60f27afc57623480aed3d8464551af0dade6f7c1b67c27bfb71d73fe3b24d",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.28722": {
     "code_status": "未发现作者代码链接",
@@ -807,12 +812,12 @@
     ],
     "resource_checked_at": "2026-12-25T12:59:52+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.27869": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
     "project_url": "https://kentaito321.github.io/project/pose-jepa/",
     "project_status": "页面可访问",
     "code_status": "未发现作者代码链接",
@@ -826,17 +831,27 @@
       }
     ],
     "resource_checked_at": "2026-12-26T02:56:02+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "相机位姿估计推断观测视图间的运动，新视图合成则按指定位姿生成图像，二者缺乏共享表示。Pose-JEPA提出相机位姿条件潜世界模型，输入上下文图像与相对六自由度位姿，预测目标视图的潜表示，并通过位姿对齐目标塑造表示，使正确位姿可在潜空间搜索中辨识，无需显式位姿头或额外后训练；预测潜变量也可解码为目标图像与深度，统一正反向预测与位姿估计。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "0b8231ef08f7243cf654d60323fa3527fc628a68a113c1002ce99ea2964fb0aa",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.29441": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
     "code_status": "未发现作者代码链接",
     "weights_status": "未发现作者权重链接",
     "resource_source": "https://arxiv.org/abs/2612.29441",
     "evidence": [],
     "resource_checked_at": "2026-12-26T02:56:03+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "零样本机器人规划中的潜世界模型多依赖单相机视图，三维感知精度与遮挡鲁棒性受限，直接扩展多视图又会显著增加推理成本。MEO-WM提出高效动作条件V-JEPA世界模型，以轻量预测器架构联合预测多相机视图的未来表示，在保持规划精度与任务成功率的同时降低推理延迟，并引入动态视图加权自适应调整各视图权重。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "ce9ad7f01ccd54b9051206d04a1e8673fcab95b91a249c4e72aef2cb50d599c0",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.29123": {
     "summary_attempted_at": "2026-12-25T12:59:38+00:00",
@@ -881,8 +896,8 @@
     "resource_status": "已检查作者摘要/备注"
   },
   "2612.27727": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
     "github_url": "https://github.com/Irautak/Panoramic_rec4D",
     "code_status": "链接待核实",
     "weights_status": "未发现作者权重链接",
@@ -895,7 +910,12 @@
       }
     ],
     "resource_checked_at": "2026-12-26T02:56:07+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "从RGB视频重建动态城市场景需解耦相机运动、场景几何与物体运动，现有方法常依赖外部位姿、激光或标注。RigiTree仅用标定移动相机组的图像，以多相机共享机体轨迹为约束，结合相机组感知运动恢复结构、跨相机关联保持运动物体为单条轨迹，以及自运动补偿场景流检测同向行驶车辆，以显式四维高斯重建；并提出ReplayDrive基准评估离轨新视图合成，显著降低位姿误差。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "c44d3d794c5b2e216371f5d89fba08d212df1243af70327d91739c4441ea9647",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.26568": {
     "summary_attempted_at": "2026-12-30T03:28:24+00:00",
@@ -1829,8 +1849,8 @@
     "resource_status": "已检查作者摘要/备注"
   },
   "2612.14777": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
     "project_url": "https://genuxtech.com/research/object-anchor/",
     "project_status": "作者提供主页 · 未验证可访问性",
     "code_status": "未发现作者代码链接",
@@ -1844,7 +1864,12 @@
       }
     ],
     "resource_checked_at": "2026-12-31T04:01:47+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "针对生成式渲染中几何条件只控制物体位置、难以跨视角和时间建立对应的问题，提出以实例为中心的Object Anchor框架。其核心InstRoPE在旋转位置编码中引入实例身份与相机到锚点的6自由度变换，为每个物体在世界坐标中设置固定锚点，使注意力机制能在一致的物体参考坐标下推理其多视角、跨时间观测。作者还构建HyperScene数据集以支持训练与评估。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2ae3cefc421f4f6d6825d956821b8b88cc1475709ded679009a1a188884b08fa",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.14551": {
     "summary_attempted_at": "2026-12-31T03:40:00+00:00",
@@ -1862,14 +1887,19 @@
     "resource_status": "已检查作者摘要/备注"
   },
   "2612.15208": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
     "code_status": "未发现作者代码链接",
     "weights_status": "未发现作者权重链接",
     "resource_source": "https://arxiv.org/abs/2612.15208",
     "evidence": [],
     "resource_checked_at": "2026-12-31T04:01:49+00:00",
-    "resource_status": "已检查作者摘要/备注"
+    "resource_status": "已检查作者摘要/备注",
+    "summary_zh": "世界-动作模型虽能预测物理变化，但视觉预测表征难以兼顾物理保真与动作相关性，任务语义与动作也经独立通路编码而彼此割裂。Genius-Holo采用混合Transformer联合学习视觉语言理解、世界预测与动作生成：T-RAE融合预训练语义特征与时序一致重建，构建语义丰富且可解码的视频潜空间，并将全部任务条件统一在单一理解塔中联合优化。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "b30abd40c0ee516bc058acbae4893c3a675c04be6ea1790285ad57ff3373c9ef",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.40950": {
     "project_url": "https://zhengxunzhi.github.io/sift4d/",
@@ -2079,7 +2109,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "c38d9de11824703892a3f7eaa89cad3c07fa8461a323b1ec9bf655f26b57fff3",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.12859",
+    "evidence": [],
+    "resource_checked_at": "2027-01-01T03:45:46+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.09374": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2088,7 +2124,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "e28c9a2af98744ad229eeb0246799645a38ca8871857dcb52a4bd1a82cfd8f18",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://camprompt.github.io/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.09374",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.09374",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-01T03:45:47+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.12474": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2097,7 +2147,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "d8bd3706d7d92fc1956bad321e11d761c2a47d66e9f5dfeda844d58ca4822d3f",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://worldlabs.ai/blog/atlas-paper",
+    "project_status": "作者提供主页 · 未验证可访问性",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.12474",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.12474",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-01T03:45:48+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.13258": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2106,7 +2170,25 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "bc16ab719677cdc8b95975bacf9922ef8a38dfe331b11d528fa820ba3bc30afa",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "github_url": "https://github.com/MassLab-SII/WorldAAKit",
+    "code_status": "已公开代码 · Apache-2.0",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.13258",
+    "evidence": [
+      {
+        "field": "github_url",
+        "source": "https://arxiv.org/abs/2612.13258",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/MassLab-SII/WorldAAKit",
+        "status": "已公开代码 · Apache-2.0"
+      }
+    ],
+    "resource_checked_at": "2027-01-01T03:45:50+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.09618": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2115,7 +2197,43 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "5a02fad672fe074cdb80674e82a450806f7b49001e2ac45a34fe6de2bcf37d4a",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://kowoonho.github.io/Worlds-at-Anchor/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/kowoonho/Worlds-at-Anchor",
+    "huggingface_url": "https://huggingface.co/woonhoko/worlds-at-anchor",
+    "code_status": "已公开代码 · MIT",
+    "weights_status": "公开权重文件可见",
+    "resource_source": "https://arxiv.org/abs/2612.09618",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.09618",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://kowoonho.github.io/Worlds-at-Anchor/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://kowoonho.github.io/Worlds-at-Anchor/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/kowoonho/Worlds-at-Anchor",
+        "status": "已公开代码 · MIT"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://huggingface.co/woonhoko/worlds-at-anchor",
+        "status": "公开权重文件可见"
+      }
+    ],
+    "resource_checked_at": "2027-01-01T03:45:52+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.07976": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2124,7 +2242,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "e73f246e5131912aa33710d6a94ae31c51bb7425366bff5f42593804e7702cc2",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.07976",
+    "evidence": [],
+    "resource_checked_at": "2027-01-01T03:45:53+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.11717": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2181,12 +2305,17 @@
     "schema": 1
   },
   "2612.06292": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.04715": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对低光视频中前馈4D重建与3D跟踪失准的问题，4Sight冻结预训练4D重建模型的骨干与预测头，仅训练9.6M参数；通过融合低秩更新与退化条件调制的退化条件编码器，以及特征精炼模块改进预测头读取特征，并用干净孪生蒸馏迁移特征关系、相机几何和3D运动。该方法在十个基准上降低跟踪误差28–45%、位姿误差29%，真实低光数据位姿误差降低39%。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "a3b2aaf40388159a62d3bf62d35e464da07bd3599b51e1d0c12cc0f2288652d3",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.05465": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2207,7 +2336,7 @@
     "schema": 1
   },
   "2612.04228": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.37946": {
@@ -2265,7 +2394,7 @@
     "schema": 1
   },
   "2612.04759": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2612.02403": {
@@ -2305,20 +2434,25 @@
     "schema": 1
   },
   "2612.01792": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41909": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41903": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.41760": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对以人物为主体的视频相机控制中人体与背景视角不一致、结构扭曲的问题，AnchorMan以人体为几何锚点：从首帧重建身体网格，沿源轨迹与目标轨迹成对渲染，以表达相对主体的视角变化并补齐不可见侧面，换用姿态化网格序列即可扩展到运动控制；模型由合成与真实数据训练，并蒸馏出可在线接收相机指令的因果版本。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "3ce83cece5983564da6af00023254d1583227ccefe29a7b38ad16838311d9d99",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.41729": {
     "summary_attempted_at": "2026-12-31T03:40:00+00:00",
@@ -2366,8 +2500,13 @@
     "schema": 1
   },
   "2611.36356": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "ChangeWAM关注世界模型与动作专家如何有效交互。框架以变化预测建立双向引导：视频专家预测场景变化以引导动作生成，动作专家预测动作假设对应的机器人运动以引导未来视频预测，并借助视觉与深度变化预测及机器人运动监督将表示落到操作相关变化上；特征对齐与反馈使预测知识无需推理时生成未来视频即可助力动作生成。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "71767348964192a14a282d2c3d7a1b8395e3068f3ff475da48b370a51f5aa1e3",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.36445": {
     "summary_attempted_at": "2026-12-29T04:38:12+00:00",
@@ -2379,8 +2518,13 @@
     "schema": 1
   },
   "2611.36418": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "RoboExpand面向真实机器人演示采集成本高、仿真到现实存在几何与外观差距的问题，构建Real2Sim2Real数据引擎，将单条真实演示扩展为多样化轨迹与视觉观测。其中重建智能体依据接触和物体运动差异修正场景几何与物理，轨迹泛化智能体为新的物体布局规划路径，多视角迁移模型再生成与动作状态对齐的同步视频，用于策略学习。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "72d7c3d31f2e805de5aded7b49dbc6b93a7540bf6cd8c8b3bc2cc39c140edfd6",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.36311": {
     "summary_attempted_at": "2026-12-29T04:38:12+00:00",
@@ -2410,40 +2554,70 @@
     "schema": 1
   },
   "2611.33886": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对潜空间视频生成器受限于短片训练、令牌分配不均且生成时依赖未来帧的问题，DeltaRAE提出因果表示自编码器：对周期锚帧完整编码，其余帧每个仅用少量令牌，编码与解码均读取冻结的预训练图像编码器。它能在UCF-101与Kinetics-600上匹敌先进令牌化器，并将一分钟视频的令牌数降低18.8倍，实现一分钟视频的端到端训练与预测。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "0b7e15ae7802d1bb1b24872fd9e5001afc61a5191902eee492f4248e3416e688",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.33591": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "解决长时程视频生成的几何一致性与相机控制难题，VivaWorld提出从单张图像生成几何与视角一致长视频的框架。它构建由重建点云（保留观测几何与外观）和生成纹理网格（补全360度新视角）组成的混合3D表示，并加入连通区域过滤去除漂浮成分；再以全局与物体锚定Plücker射线构成混合相机嵌入，经控制适配器注入视频生成模型，实现可控新视角合成与长时程场景探索。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "1494b18a9ead7d0421525f5e7302adb27dd5c0b7c79fe07d0b87f55d45ea4ef5",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.34931": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34461": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34912": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "现有视频VAE因大量卷积或全帧注意力成为交互式生成与编辑的延迟瓶颈，且多只优化解码。作者分析预训练视频VAE有效感受野，发现编解码几乎只依赖局部时空邻域，遂提出基于因果窗口注意力的流式编解码器LiveVAE，逐帧降低计算并使时序KV缓存有界，经解耦蒸馏与联合微调保留潜空间，作为原VAE的直接替代。在MiniMax-H3上编码与解码均显著提速且PSNR更高。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2ee5a63af48bdd0adff669f3742a452c122f6b86a1ea1ad8367bc5de88475c64",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.34064": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.34079": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该研究针对视觉重叠很少或几乎没有的散乱图像生成连贯可探索三维世界的问题。WorldBridge将散乱参考编码为全局场景上下文，指导跨视角几何与外观生成，并通过时空参考注意力增强轨迹内时间参考保真度、支持轨迹外空间参考；还以重投影引导的测试时优化实现即插即用的潜空间参考一致性，并构建基准评估该设定。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "632938648c7037b5b0653eddfa2e066620693c015e3ab8932493c8356c4a5191",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.34489": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该工作将第一人称相机佩戴者识别扩展到机器人、车辆、动物和无人机，并拓展至佩戴者分割、缺失预测与双向相机定位。作者基于对极约位于佩戴者附近这一几何关系，提出利用冻结前馈三维重建模型的免训练方法，按候选与极点的角度和距离排序识别与分割佩戴者，并构建大规模真实与仿真成对数据。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "082dc3fdcb4466b2d9b2cfd43fb4c0fb59ede802a1732958f3f31db3a2c5d215",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.33796": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该研究聚焦3D高斯泼溅场景训练过慢的问题，在压缩高斯数量后仍存在光栅化冗余计算和损失计算开销占比上升两处瓶颈。SprintGS通过调度式瓦片裁剪、收敛感知剪枝、提升线程数据交换效率的反向实现，以及无损失图的前向融合损失计算来削减开销，在质量相近时显著加快训练。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "c0e3e6585c89e23264f348314f9fead82027ab1f6f6f560bff92afcaaed634df",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.40194": {
     "project_url": "https://yanty123.github.io/voxwam/",
@@ -2460,8 +2634,13 @@
     ],
     "resource_checked_at": "2026-12-27T02:29:52+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "针对世界-动作模型多用视图索引外观与深度预测、缺乏固定工作空间状态变量的问题，VoxWAM提出三维原生世界-动作框架，仅凭标定多视角RGB、语言与本体感知，在2厘米度量语义占据场上结合欧拉状态转移与拉格朗日三维位移双重监督，统一无硬件深度感知、动作条件四维世界模型与统一条件化，从而刻画腾空自由空间与新暴露遮挡结构。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "f2e0792b1a3edfd291282d9122756190b6537828cf8a1d43e7241bf950fb2035",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.32264": {
     "code_status": "未发现作者代码链接",
@@ -2524,8 +2703,13 @@
     "schema": 1
   },
   "2611.34941": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该研究针对视频编辑模型能力落后且缺少配对编辑视频的问题，提出无需新配对视频的图像到视频迁移方法。其核心是让预训练视频编辑器在单张图像上扮演图像编辑器，并由图像编辑器在各去噪步引导预测；测试时可将能力迁移到整段视频并保持时间一致性，同时扩展出动作、表情、身体动作与场景重打光等编辑任务。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "b8c3df41e4ac1edcc6ca23d81467d5a4e9b2e29c002d9ffe3e2aeed844224f1f",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.34730": {
     "summary_attempted_at": "2026-12-30T03:28:24+00:00",
@@ -2555,8 +2739,13 @@
     "schema": 1
   },
   "2611.34288": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该研究面向具身世界模型，强调显式三维运动预测不足以保证物体结构与接触关系不变。RehearsalWorld先以预训练点流模型作运动先验，经响应感知分组、抓取记忆和接触结构修正完成交互一致的排练，再把几何投影作为时间条件驱动视频生成；物理响应与视觉合成解耦使其支持独立编辑材质等属性。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "802cc9b82cca3dba92eeb187bf2cc4da2e82f062f302632a9fa74c849253e2b1",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.32443": {
     "summary_attempted_at": "2026-12-27T02:29:52+00:00",
@@ -2631,8 +2820,13 @@
     "schema": 1
   },
   "2611.32473": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "该研究针对动作条件世界模型中视角转开再返回时动态物体易变异或消失的问题，提出将透视视频生成与全景演化耦合在单阶段扩散模型中的框架，无需辅助模型或初始全景输入。全景流以较低帧率建模，并通过几何锚定与时间补偿在时空上桥接两种视图，兼容潜空间和注意力级相机控制，提升重访一致性与动态持久性。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "e2c42fbef627c89067480d22980143de70da81f45fb0cb94a2f1a27d96fa066a",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2611.31944": {
     "summary_attempted_at": "2026-12-30T03:28:24+00:00",
@@ -2752,7 +2946,7 @@
     "schema": 1
   },
   "2611.26981": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.27266": {
@@ -2819,7 +3013,7 @@
     "schema": 1
   },
   "2611.26516": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.26389": {
@@ -2922,7 +3116,7 @@
     "schema": 1
   },
   "2611.24940": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.24869": {
@@ -2935,11 +3129,11 @@
     "schema": 1
   },
   "2611.24731": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.24925": {
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.24723": {
@@ -3571,8 +3765,13 @@
     ],
     "resource_checked_at": "2026-12-29T04:38:14+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "指令式视频编辑难以扩展到训练分辨率之外。TLK-Edit基于以线性注意力为主的扩散变换器，提出可迁移局部性核，将目标与对齐源之间的交互限制在固定时空邻域，使单token交互范围与注意力开销不随分辨率增长；再用共享权重的两遍流程先生成低分辨率预览，再以其引导原生4K编辑，训练仅用540p与1080p配对数据。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "302c6181037608336545accc81821f928a1e332f4c29fe79ece0aa7cbda935ce",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.42000": {
     "project_url": "https://wangpuyi.github.io/ProxyAnything-page/",
@@ -3623,8 +3822,13 @@
     ],
     "resource_checked_at": "2026-12-29T04:38:17+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "第一人称世界模型需记住物体离开视野后发生的动作，如抽屉是否被打开。PhyStory是开源5B模型，保留完整时间历史：每个30fps片段可关注至多2048帧过去画面，并附带相机位姿、手部骨架与时间戳，让模型端到端学习动作如何改变场景；混合骨干以FlowDelta线性注意力承载状态、块稀疏层检索细节，并以CausalStream蒸馏出实时三步模型。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2373255b80c036cd188cbcd3e9cd97d187af6616322d0d45d6ca7c67cd3c9c97",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.42213": {
     "project_url": "https://ealicesora.github.io/TerraWeld/",
@@ -3641,8 +3845,13 @@
     ],
     "resource_checked_at": "2026-12-29T04:38:18+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "世界生成需要可持久的新视角重建。TerraWeld从稀疏生成的 panoramas 构造几何骨架，再逐位置焊接视觉细节：先用分块深度对齐TerraAlign修正前馈重建的几何，降低跨视角表面分离；再以TerraInit高斯预测器初始化属性；细化阶段逐步采样场景位置，用参考条件扩散变换器TerraFix恢复多方向视图并固定结果多次更新高斯，以巩固局部纹理。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "75df1b0e3de6541fc3238b4e1dccfd9d3d91e750a63968e483090983ef5c444d",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.46412": {
     "code_status": "未发现作者代码链接",
@@ -3750,8 +3959,13 @@
     ],
     "resource_checked_at": "2026-12-31T03:40:00+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "多智能体世界模型需从不同视角生成一致的环境观测，但单视角覆盖有限，难以维持全局一致性。PanoExchange将任务重构为共享全景状态与各智能体视角的联合预测，采用深度引导的场景对齐把初始观测投影为稀疏全景并补全以初始化共享状态，再以几何引导的token对应实现双向特征交换；同时构建PanoXAgent数据集支撑训练。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "113b297f13295e71d2f6948860335062b0ca276360d1fd2b35498f0fcb53eaab",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.47492": {
     "code_status": "未发现作者代码链接",
@@ -3760,8 +3974,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-31T03:40:01+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "文本驱动的4D网格动画生成在长序列与复杂时空运动上仍具挑战。Horizon4D提出Trajectory Voxels表示，将运动绑定到位置与网格连接性，使相接表面可独立运动而拓扑保持一致，并在时空两维压缩为紧凑潜空间以支撑密集网格与长序列生成；同时构建Horizon-1600h数据集，支持按顺序文本提示生成连贯动画。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "2a7b93e666f86aeca4fdfb8edd77e9afc169eb1996d8679793747b6d572b5b21",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.47094": {
     "code_status": "未发现作者代码链接",
@@ -3770,8 +3989,13 @@
     "evidence": [],
     "resource_checked_at": "2026-12-31T03:40:02+00:00",
     "resource_status": "已检查作者摘要/备注",
-    "summary_attempted_at": "2026-12-31T03:40:00+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "单目视频重建羽毛球对拍需考虑击球发生在帧间的情况：仅重建球拍可能速度不足却“够到”球。该方法以标定击球模型将球速变化与拍线运动关联，并以逆动力学选择峰值与持续关节力矩更低的挥拍。实验显示加入击球约束与力矩正则可显著降低出球速度误差，并生成可自由视角回放的4D对拍。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "961a0f28aee72173d80766226d2457d10cc088c03d0e11283c36cd0f62e76a50",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
   },
   "2612.46997": {
     "project_url": "https://pwp-360.github.io/",
@@ -3851,6 +4075,153 @@
     "summary_source": "arXiv 摘要",
     "summary_hash": "41435f8fa56852987d34b7761a600a4dd0e7348953bbf40fdc1a262ebc0b67da",
     "summary_generated_at": "2026-12-31T03:40:00+00:00",
+    "schema": 1
+  },
+  "2612.50049": {
+    "project_url": "https://inspatio.github.io/ttt-scene/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/inspatio/TTT-Scene",
+    "huggingface_url": "https://huggingface.co/inspatio/TTT-Scene",
+    "code_status": "已公开代码 · Apache-2.0",
+    "weights_status": "公开权重文件可见",
+    "resource_source": "https://arxiv.org/abs/2612.50049",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.50049",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://inspatio.github.io/ttt-scene/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://inspatio.github.io/ttt-scene/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/inspatio/TTT-Scene",
+        "status": "已公开代码 · Apache-2.0"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://huggingface.co/inspatio/TTT-Scene",
+        "status": "公开权重文件可见"
+      }
+    ],
+    "resource_checked_at": "2027-01-01T03:45:39+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_zh": "针对实时交互式4D场景生成中相机离开再返回时已生成内容易被改变的问题，TTT-Scene结合持久化测试时训练状态与检索式历史注意力来保留场景细节和动态主体。前者以固定大小状态持续累积信息，后者按视锥覆盖在固定预算内检索早期帧，两条路径在各生成器层联合精化特征，并借助四步蒸馏实现静态与动态场景的实时探索，还可在多次重访间共享状态。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "e02146b47e318df60023968a7832a7484fc673dcf8c35674f702923edd5d334a",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
+  },
+  "2612.44283": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.44283",
+    "evidence": [],
+    "resource_checked_at": "2027-01-01T03:45:40+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_zh": "现有4D变分自编码器多基于投影的2D点图，存在投影失真与不可逆token错位。本文提出直接在原生4D空间即动态彩色体素空间中运算的VAE，全程保持显式时空坐标，支持部分与完整4D内容编码，并设计局部4D窗口注意力以支持灵活时间压缩比，以及基于稀疏体素光栅化的可微渲染损失。实验显示其重建保真度与潜空间结构一致性优于点图和光流式方法。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "71dc10c564553d53369d1f7a9409aeb0c3461ae4b2d5bd56fe3f5da97e5f0a0a",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
+  },
+  "2612.48447": {
+    "project_url": "https://thyuu215.github.io/CamDoctor/",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.48447",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.48447",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-01T03:45:41+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_zh": "相机控制视频生成常出现相机跟随不足、背景几何漂移和主体坍缩三类失败。CamDoctor提出免训练、即插即用的闭环框架，先对生成视频做共享的主体与背景分析以诊断失败，再据此进行相机响应精修、背景修复与主体恢复生成候选，候选需重新诊断并仅在接受目标失败已解决且通过保护检查时保留。该框架还配套跨生成器基准CamFailBench，含960组提示与轨迹配对。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "199e7fcad1049c8ee8d1b8ce49c254f4fba3db732c63de0e0ce59c9e61999de2",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
+  },
+  "2612.49567": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.49567",
+    "evidence": [],
+    "resource_checked_at": "2027-01-01T03:45:42+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_zh": "针对物理视频生成中接触或变形起始阶段常因取景不佳或短暂遮挡而难以观察的问题，StageDraft提出分阶段规划的2D草图引导框架。语言模型先以固定视角规划主体与参考物，并分阶段描述初始状态、交互与结果，共同生成绘图程序与说明；可观测性引导补偿模块对比采样帧与描述，在难观察阶段保留更多轮廓细节并补充取景或时序线索，随后由冻结模型单次生成完整视频。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "907d1af0d5d5d3e132f28520064545d3f757b88e28a48e28a60b4aee8e5d019f",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
+  },
+  "2612.47956": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.47956",
+    "evidence": [],
+    "resource_checked_at": "2027-01-01T03:45:43+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_zh": "本文将4D占据预测重构为结构化场景演化，提出免训练的解析式占据世界模型MotionWorld：静态背景利用自车运动先验经边界感知保守补全填补扭曲空洞，动态目标则通过轨迹实例关联恢复稀疏轨迹，并以自验证运动外推在多种运动假设间择优，最终融合得到未来占据。其精化变体以解析预测为先验学习定向修正。该方法推理极快，并在占据预测精度和长时程稳定性上取得提升。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "9ccc4801a3cd536605c6c107329d67fba2c45eeed7cfa3c4f5c3b854602312f3",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
+    "schema": 1
+  },
+  "2612.47186": {
+    "project_url": "https://jarrentwu1031.github.io/WorldBind",
+    "github_url": "https://github.com/TencentARC/WorldBind",
+    "project_status": "链接待核实",
+    "code_status": "代码可见 · 许可证待核实",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.47186",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.47186",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://arxiv.org/abs/2612.47186",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/TencentARC/WorldBind",
+        "status": "代码可见 · 许可证待核实"
+      }
+    ],
+    "resource_checked_at": "2027-01-01T03:45:45+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-01T03:45:38+00:00",
+    "summary_zh": "针对视频世界模型在视角变化中难以持久化场景的问题，WorldBind提出混合面元锚定记忆，将显式3D面元几何与历史关键帧纹理结合。它不依赖度量级3D对齐，而在2D空间跟踪表面对应，仅多视角光线一致时更新面元几何，并将外观锚定于可信早期关键帧，再按面元深度反向扭曲合成几何对齐的条件视图。在记忆损坏、多轮重访与长时漫游评测中，该方法抑制闭环漂移并保持紧凑记忆。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "96c9e989bd828e11ee22489dfd504f7a41fed916f85ca64aa3ab6de809cf4252",
+    "summary_generated_at": "2027-01-01T03:45:38+00:00",
     "schema": 1
   }
 }

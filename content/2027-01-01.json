@@ -1,0 +1,91 @@
+{
+  "title": "视觉研究日报：动态重建、4D生成与相机可控视频",
+  "summary": "今日筛选6篇视觉重点论文，覆盖4D场景生成、动态重建、4D生成表示、相机可控视频生成、世界模型与具身操作；其中单目动态重建的同步与标定条件未核实。",
+  "tags": [
+    "4D重建",
+    "4D生成",
+    "相机可控生成",
+    "动态重建",
+    "世界模型",
+    "具身视觉"
+  ],
+  "highlights": [
+    "TTT-Scene以持久场景记忆支持实时交互式4D生成",
+    "Native 4D VAE直接在动态体素空间建模4D内容",
+    "CamDoctor系统诊断并修复相机可控视频生成中的三类失败"
+  ],
+  "markdown": "## TTT-Scene：实时交互式4D场景生成\n[arXiv](https://arxiv.org/abs/2612.50049)\n研究从参考图像或视频出发，在相机移动并回访时保持场景与动态主体记忆的实时4D生成问题。方法结合固定大小测试时训练状态与基于相机视锥覆盖的历史注意力，并在四步蒸馏下支持实时探索；在RealEstate10K测试划分构造的回访基准上评估。适用交互式场景探索，限制是依赖参考输入的生成设定，代码状态未核实。\n\n## Native Spatio-temporal 4D VAE\n[arXiv](https://arxiv.org/abs/2612.44283)\n针对现有4D VAE依赖投影2D点图、导致投影畸变与令牌错位的问题，提出直接在动态彩色体素空间编码解码的原生4D VAE，并用局部4D窗口注意力支持时间压缩。通过稀疏体素栅格化可微渲染损失改善几何与颜色重建；在4D重建任务上优于点图与流式VAE，限制是体素表示的计算与存储成本仍待核实。\n\n## CamDoctor：相机可控视频生成的诊断与修正\n[arXiv](https://arxiv.org/abs/2612.48447)\n面向相机可控视频生成中的相机欠跟随、背景几何漂移与主体坍塌三类失败，提出免训练、即插即用的闭环诊断与修正框架。构建含960组提示—轨迹对的CamFailBench，通过共享主体与背景分析指导相机响应修正、背景修复和主体恢复，仅在候选解决目标失败并通过安全检查时接受；适用生成结果后处理，代码状态未核实。\n\n## StageDraft：物理视频生成的阶段化2D草图规划\n[arXiv](https://arxiv.org/abs/2612.49567)\n针对物理交互中构图不当或短暂遮挡掩盖接触与形变起始的问题，让语言模型生成固定视角下的主体、参照物与阶段事件描述草图，并用可观测性引导补偿模块调整细节。草图与提示一次输入冻结的MiniMax-H3生成完整视频，在两项基准上验证；适用物理过程可控生成，限制是依赖外部视频模型且未核实复现。\n\n## MotionWorld：结构化场景演化的4D占据预测\n[arXiv](https://arxiv.org/abs/2612.47956)\n将4D占据预测分解为静态背景传播与实例级运动外推，用自车运动先验和边界感知补全处理背景空洞，并以轨迹实例关联与自验证外推选择运动假设。训练免解析模型在Occ3D-nuScenes上达到265.19 FPS，另有学习修正变体；适用自动驾驶占据预测，单目/多机位与相机标定、同步条件来源未说明，未核实。\n\n## WorldBind：面向持久世界生成的Surfel锚定记忆\n[arXiv](https://arxiv.org/abs/2612.47186)\n针对视频世界模型在新视角与回访中记忆漂移的问题，将显式3D surfel几何与历史关键帧纹理结合，仅在多视角射线一致时更新几何，并用二维表面对应避免度量对齐错误。在记忆污染、多周期回访和长时漫游基准上抑制闭环漂移；适用持久场景生成，代码与项目页公开，训练细节未核实。\n\n---\n\n*由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。*",
+  "papers": [
+    {
+      "id": "2612.50049",
+      "title": "TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation",
+      "summary": "Real-time interactive exploration from a reference image or video requires persistent scene memory to preserve generated content as the camera moves away and returns. Existing memory mechanisms can still alter previously generated objects, layouts, and appearances upon revisiting, even when relevant historical observations remain accessible. We introduce TTT-Scene, a scene memory method that combines persistent test-time training (TTT) states with retrieval-based history attention to retain details of generated scenes and dynamic subjects. TTT continually accumulates scene information in fixed-size states, while history attention retrieves earlier generated frames under a fixed budget based on camera-frustum coverage. The two pathways jointly refine features at every generator layer. With four-step distillation, TTT-Scene enables real-time exploration of static and dynamic scenes conditioned on reference images or videos. Saved TTT states and generated frames support subsequent revisits and can be shared with other users for independent exploration of the same scene. On a scene-revisiting benchmark constructed from the RealEstate10K test split with three types of camera trajectorie",
+      "url": "https://arxiv.org/abs/2612.50049",
+      "published": "2026-12-31T08:27:36Z",
+      "topics": [
+        "4D 生成"
+      ],
+      "comments": "18 pages, 14 figures, including supplementary material. Project page: https://inspatio.github.io/ttt-scene/"
+    },
+    {
+      "id": "2612.44283",
+      "title": "Native Spatio-temporal 4D Variational AutoEncoder",
+      "summary": "Dynamic 3D content representation is crucial for generating moving 3D objects and scene. Existing 4D variational autoencoders (VAEs) are mainly based on projected 2D pointmaps, which are only incomplete and view-dependent observations that do not model the native 4D positional relations between points. This often leads to projection-induced distortions and irreversible token dislocation. In this paper, we introduce a novel 4D VAE that operates directly in native 4D space, that is dynamic colored voxel space, without 2D projection. This preserves explicit spatio-temporal coordinates throughout the learned encoder and decoder, enabling both partial and complete 4D content encoding. To support a flexible temporal compression ratio, we also design a novel spatio-temporal window attention module that performs attention within local 4D windows. Additionally, we propose a differentiable voxel rendering loss based on sparse voxel rasterization to improve the geometry and color reconstruction quality. On 4D reconstruction tasks, our approach improves reconstruction fidelity over pointmap VAEs and flow-based VAEs while learning a more structurally consistent latent space. We further demonstr",
+      "url": "https://arxiv.org/abs/2612.44283",
+      "published": "2026-12-28T05:38:42Z",
+      "topics": [
+        "动态重建",
+        "4D 重建"
+      ],
+      "comments": "Fix the table header errors"
+    },
+    {
+      "id": "2612.48447",
+      "title": "CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation",
+      "summary": "Camera-controlled video generation enables viewpoint control through prescribed camera trajectories, yet existing models remain susceptible to three typical failure modes: camera under-following (UF), background geometry drift (BG), and subject collapse (SC). Despite advances in camera-controlled video generation, video evaluation and video refinement, systematic diagnosis and targeted correction of these failures remain underexplored. To address this gap, we introduce CamDoctor, a training-free, plug-and-play framework that unifies failure diagnosis and targeted correction in a closed loop. For cross-generator evaluation, we introduce CamFailBench, a structured benchmark comprising 960 prompt-trajectory pairs formed by crossing 120 prompts balanced across five scene categories with eight camera-trajectory settings. CamDoctor first performs shared subject and background analysis on generated videos to diagnose failures. These diagnoses and the shared analysis further guide camera-response refinement, background repair, and subject restoration to produce candidate videos. These candidates are then re-diagnosed and accepted only when they resolve the target failures and pass all safe",
+      "url": "https://arxiv.org/abs/2612.48447",
+      "published": "2026-12-30T13:34:20Z",
+      "topics": [
+        "视频生成",
+        "可控生成"
+      ],
+      "comments": "37 pages, 18 figures, including supplementary material. Minor formatting improvements in v2. Project page: https://thyuu215.github.io/CamDoctor/"
+    },
+    {
+      "id": "2612.49567",
+      "title": "StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation",
+      "summary": "Physical video generation aims to depict how objects interact and how those interactions change their motion or state. Even when motion looks plausible, poor framing or brief occlusion can hide the onset of contact or deformation. We propose StageDraft, a 2D draft-guided framework that makes physical events easier to observe. In image-plane spatial planning, we ask a language model to draw the subject and its reference from a fixed view that keeps the interaction visible. Stage-wise event planning infers the response from the prompt and describes the initial state, interaction, and outcome. The model generates the drawing program and descriptions together. Both use the same subject, reference object, and event sequence, so we can check each stage of the draft against its description. Our observability-guided compensation module compares sampled frames with these descriptions. It preserves more contour detail during harder-to-see stages while keeping the mean weight fixed and adds framing or timing cues as needed. The frozen MiniMax-H3 model generates the full video from the adjusted draft and prompt in one pass. Extensive experiments on two benchmarks demonstrate the effectiveness ",
+      "url": "https://arxiv.org/abs/2612.49567",
+      "published": "2026-12-31T01:53:32Z",
+      "topics": [
+        "视频生成"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.47956",
+      "title": "Rethinking 4D Occupancy Forecasting as Structured Scene Evolution",
+      "summary": "We introduce \\textbf{MotionWorld}, a simple yet effective training-free analytical occupancy world model that decomposes 4D forecasting into static-scene propagation and instance-level motion extrapolation. For static background, we leverage ego-motion priors to warp historical background and present \\textit{Boundary-aware Conservative Completion} (BCC) to conservatively fill warping-induced holes. For dynamic objects, we propose \\textit{Trajectory Instance Association} (TIA) to recover a sparse trajectory per instance, and \\textit{Self-Validated Motion Extrapolation} (SVME) to select among stationary, constant-velocity, constant-acceleration, exponentially smoothed motion and turning hypotheses via historical replay. The extrapolated instances are then fused with the propagated background to produce future occupancy. We further present \\textbf{MotionWorld-Refine}, a compact variant that learns targeted corrections using the analytical forecast as a structured prior, improving accuracy while mitigating the structural distortions of unconstrained full-scene generation. On Occ3D-nuScenes, MotionWorld attains highly \\textit{\\textbf{competitive accuracy}} at \\textbf{265.19} FPS on a du",
+      "url": "https://arxiv.org/abs/2612.47956",
+      "published": "2026-12-30T07:58:26Z",
+      "topics": [
+        "世界模型"
+      ],
+      "comments": ""
+    },
+    {
+      "id": "2612.47186",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe textures. Rather than relying on metric 3D alignment, our approach tracks surface correspondences in 2D space, updates 3D surfel geometry only when multi-view rays are consistent, and anchors appearance to trusted earlier keyframes, which are backward-warped through surfel depth to synthesize geometrically aligned conditioning views. Across controlled memory corruptions, multi-cycle revisits, and long-horizon roaming benchmarks, WorldBind suppresses closed-loop drift, maintains a compact memory footprint, and outperforms existing explicit 3D and retrieval-based systems.",
+      "url": "https://arxiv.org/abs/2612.47186",
+      "published": "2026-12-29T18:59:33Z",
+      "topics": [
+        "世界模型",
+        "三维几何"
+      ],
+      "comments": "Project page: https://jarrentwu1031.github.io/WorldBind Code: https://github.com/TencentARC/WorldBind"
+    }
+  ],
+  "date": "2027-01-01",
+  "kind": "自动生成 · 网页日报"
+}

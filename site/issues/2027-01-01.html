@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="今日筛选6篇视觉重点论文，覆盖4D场景生成、动态重建、4D生成表示、相机可控视频生成、世界模型与具身操作；其中单目动态重建的同步与标定条件未核实。"><title>视觉研究日报：动态重建、4D生成与相机可控视频 · Vision Research Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">◈</span><span>Vision <em>Research</em></span></a><nav class="site-nav" aria-label="主导航"><a href="../#today">今日</a><a href="../#papers">论文</a><a href="../#opensource">开源</a><a href="../#articles">文章</a><a href="../#favorites">收藏</a><a href="../#archive">历史</a></nav></div></header><main class="article-shell"><a class="article-back" href="../#archive">← 返回历史日报</a><div class="article-header"><div class="article-kicker">2027-01-01 / 自动生成 · 网页日报</div><h1>视觉研究日报：动态重建、4D生成与相机可控视频</h1><p class="article-intro">今日筛选6篇视觉重点论文，覆盖4D场景生成、动态重建、4D生成表示、相机可控视频生成、世界模型与具身操作；其中单目动态重建的同步与标定条件未核实。</p><div class="tag-list"><span class="tag">4D重建</span><span class="tag">4D生成</span><span class="tag">相机可控生成</span><span class="tag">动态重建</span><span class="tag">世界模型</span><span class="tag">具身视觉</span></div></div><article class="prose"><h2>TTT-Scene：实时交互式4D场景生成</h2>
+<p><a href="https://arxiv.org/abs/2612.50049">arXiv</a>
+研究从参考图像或视频出发，在相机移动并回访时保持场景与动态主体记忆的实时4D生成问题。方法结合固定大小测试时训练状态与基于相机视锥覆盖的历史注意力，并在四步蒸馏下支持实时探索；在RealEstate10K测试划分构造的回访基准上评估。适用交互式场景探索，限制是依赖参考输入的生成设定，代码状态未核实。</p>
+<h2>Native Spatio-temporal 4D VAE</h2>
+<p><a href="https://arxiv.org/abs/2612.44283">arXiv</a>
+针对现有4D VAE依赖投影2D点图、导致投影畸变与令牌错位的问题，提出直接在动态彩色体素空间编码解码的原生4D VAE，并用局部4D窗口注意力支持时间压缩。通过稀疏体素栅格化可微渲染损失改善几何与颜色重建；在4D重建任务上优于点图与流式VAE，限制是体素表示的计算与存储成本仍待核实。</p>
+<h2>CamDoctor：相机可控视频生成的诊断与修正</h2>
+<p><a href="https://arxiv.org/abs/2612.48447">arXiv</a>
+面向相机可控视频生成中的相机欠跟随、背景几何漂移与主体坍塌三类失败，提出免训练、即插即用的闭环诊断与修正框架。构建含960组提示—轨迹对的CamFailBench，通过共享主体与背景分析指导相机响应修正、背景修复和主体恢复，仅在候选解决目标失败并通过安全检查时接受；适用生成结果后处理，代码状态未核实。</p>
+<h2>StageDraft：物理视频生成的阶段化2D草图规划</h2>
+<p><a href="https://arxiv.org/abs/2612.49567">arXiv</a>
+针对物理交互中构图不当或短暂遮挡掩盖接触与形变起始的问题，让语言模型生成固定视角下的主体、参照物与阶段事件描述草图，并用可观测性引导补偿模块调整细节。草图与提示一次输入冻结的MiniMax-H3生成完整视频，在两项基准上验证；适用物理过程可控生成，限制是依赖外部视频模型且未核实复现。</p>
+<h2>MotionWorld：结构化场景演化的4D占据预测</h2>
+<p><a href="https://arxiv.org/abs/2612.47956">arXiv</a>
+将4D占据预测分解为静态背景传播与实例级运动外推，用自车运动先验和边界感知补全处理背景空洞，并以轨迹实例关联与自验证外推选择运动假设。训练免解析模型在Occ3D-nuScenes上达到265.19 FPS，另有学习修正变体；适用自动驾驶占据预测，单目/多机位与相机标定、同步条件来源未说明，未核实。</p>
+<h2>WorldBind：面向持久世界生成的Surfel锚定记忆</h2>
+<p><a href="https://arxiv.org/abs/2612.47186">arXiv</a>
+针对视频世界模型在新视角与回访中记忆漂移的问题，将显式3D surfel几何与历史关键帧纹理结合，仅在多视角射线一致时更新几何，并用二维表面对应避免度量对齐错误。在记忆污染、多周期回访和长时漫游基准上抑制闭环漂移；适用持久场景生成，代码与项目页公开，训练细节未核实。</p>
+<hr />
+<p><em>由模型根据 arXiv 元数据生成，复现状态及指标请以官方论文为准。</em></p>
+<h2>同日 GitHub 动态</h2><ul><li>新仓库 · <a href="https://github.com/destacalestari56/wan-motion-review">destacalestari56/wan-motion-review</a></li><li>新仓库 · <a href="https://github.com/Sujan9992/text_to_image">Sujan9992/text_to_image</a></li></ul></article><div class="article-end"><a href="../#papers">浏览论文库 ↗</a></div></main><footer class="site-footer"><span>Vision Research Hub</span><a href="https://github.com/suyuan945/vision-research-daily/actions">查看更新记录 ↗</a></footer><script src="../assets/research-store.js" defer></script></body></html>
