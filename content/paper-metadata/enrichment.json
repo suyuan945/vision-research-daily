@@ -2257,7 +2257,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "e93d134f33c8863773da0a6a1f3129b6bffb5ec94b2917b608ad7363c29550cd",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://aigc3d.github.io/PointSplatV2",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.11717",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.11717",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:09+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.10215": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2266,7 +2280,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "8c9f4bcbcb2592615f5e708fb440fe059ddf940edc9cbc28bb0a74be4e599fd1",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.10215",
+    "evidence": [],
+    "resource_checked_at": "2027-01-02T03:22:10+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.03356": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2275,7 +2295,21 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "6800ac10c011a2b66add74a435c4f211892e3f1c85cc027bef26f6106655ba32",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://minjunkang.github.io/GeoDYN/",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.03356",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.03356",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:12+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.11498": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2284,7 +2318,32 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "8ae52660860d8cbace04fd05bae5ee14661e7997824dc93c37d929f7a0033cf6",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://humanoidworld.github.io/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/NTUMARS/HumanoidWorld",
+    "code_status": "已公开代码 · Apache-2.0",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.11498",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.11498",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://humanoidworld.github.io/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/NTUMARS/HumanoidWorld",
+        "status": "已公开代码 · Apache-2.0"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:14+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.06312": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2293,7 +2352,13 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "8b42d2f5c0c1b5ec8029cb440597af245aa757082f20e43c3ad5f6d92974ec77",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.06312",
+    "evidence": [],
+    "resource_checked_at": "2027-01-02T03:22:15+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.06311": {
     "summary_attempted_at": "2026-12-26T02:55:54+00:00",
@@ -2302,11 +2367,61 @@
     "summary_source": "arXiv 归档摘要（可能截断）",
     "summary_hash": "de1a17a2a0a1949dd8f0f98cedd040ff25f80cb5403486a4211d2205137d71a5",
     "summary_generated_at": "2026-12-26T02:55:54+00:00",
-    "schema": 1
+    "schema": 1,
+    "project_url": "https://sphere-encoder.github.io/t2i",
+    "project_status": "链接待核实",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.06311",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.06311",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:16+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.06292": {
     "summary_attempted_at": "2027-01-01T03:45:38+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_status": "输出未通过校验 · 待重试",
+    "project_url": "https://cjl196.github.io/RulerEdit-page/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/CJL196/RulerEdit",
+    "huggingface_url": "https://huggingface.co/cjl196/RulerEdit",
+    "code_status": "已公开代码 · MIT",
+    "weights_status": "公开权重文件可见",
+    "resource_source": "https://arxiv.org/abs/2612.06292",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.06292",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://cjl196.github.io/RulerEdit-page/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://cjl196.github.io/RulerEdit-page/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/CJL196/RulerEdit",
+        "status": "已公开代码 · MIT"
+      },
+      {
+        "field": "huggingface_url",
+        "source": "https://huggingface.co/cjl196/RulerEdit",
+        "status": "公开权重文件可见"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:18+00:00",
+    "resource_status": "已检查作者摘要/备注"
   },
   "2612.04715": {
     "summary_attempted_at": "2027-01-01T03:45:38+00:00",
@@ -3584,15 +3699,20 @@
     "schema": 1
   },
   "2611.08436": {
-    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.08288": {
-    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
-    "summary_status": "输出未通过校验 · 待重试"
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
+    "summary_status": "已生成",
+    "summary_zh": "面向在线三维高斯溅射重建中基元初始化粗糙、难以补充细节的问题，提出分层增量Beta溅射HIBS，用Beta核的形状参数在软性高斯与近平不透明surfel间插值，作几何置信度调节；结合几何可观测性和多视图深度一致性初始化透明度与形状，并按光度误差迁移重用陈旧基元，同时以有界支撑实现精确瓦片剔除与更快光栅化，用保形闭式合并构建LOD层次以加速优化和实时渲染。",
+    "summary_source": "arXiv 归档摘要（可能截断）",
+    "summary_hash": "f8ee99986ecc62538b4ffb38cd65869c46fda0c354c36bdfa2e90d7c862d0008",
+    "summary_generated_at": "2027-01-02T03:22:02+00:00",
+    "schema": 1
   },
   "2611.06849": {
-    "summary_attempted_at": "2026-12-31T04:01:40+00:00",
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
     "summary_status": "输出未通过校验 · 待重试"
   },
   "2611.06593": {
@@ -4223,5 +4343,112 @@
     "summary_hash": "96c9e989bd828e11ee22489dfd504f7a41fed916f85ca64aa3ab6de809cf4252",
     "summary_generated_at": "2027-01-01T03:45:38+00:00",
     "schema": 1
+  },
+  "2612.42206": {
+    "project_url": "https://soccer4d.github.io/",
+    "project_status": "页面可访问",
+    "github_url": "https://github.com/Soccer4D/Soccer4D",
+    "code_status": "代码可见 · 许可证待核实",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.42206",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.42206",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://soccer4d.github.io/",
+        "status": "项目主页标注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/Soccer4D/Soccer4D",
+        "status": "代码可见 · 许可证待核实"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:03+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
+    "summary_zh": "针对单路转播视频难以恢复三维比赛信息的问题，Soccer4D先利用球场标线标定相机，再由感知模块跟踪球员与足球并估计三维人体姿态和球高，结合自由飞行与滚动阶段的物理拟合得到局部轨迹估计。视觉语言模型识别触点与弹跳等被动运动区间，融合观测与物理估计评估可靠性，统一重建球员位置姿态与球轨迹，并通过渲染与转播画面对比迭代细化。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "326bbf04d60402a39481d3405ae44f3fe0aff00211fe9ebd96e6da6c62ab37a4",
+    "summary_generated_at": "2027-01-02T03:22:02+00:00",
+    "schema": 1
+  },
+  "2612.48156": {
+    "github_url": "https://github.com/ZYT-AIM/DriveROM",
+    "code_status": "已公开代码 · Apache-2.0",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.48156",
+    "evidence": [
+      {
+        "field": "github_url",
+        "source": "https://arxiv.org/abs/2612.48156",
+        "status": "作者摘要/备注链接"
+      },
+      {
+        "field": "github_url",
+        "source": "https://api.github.com/repos/ZYT-AIM/DriveROM",
+        "status": "已公开代码 · Apache-2.0"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:05+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
+    "summary_zh": "面向闭环仿真需要及时视觉反馈而驾驶日志仅覆盖单一视角的问题，DriveROM将姿态化日志视频视为只读记忆，根据初始帧与查询轨迹自回归生成目标视角画面。相机位姿以绝对外参和相对自车运动增量两种尺度输入并规范化到共享坐标系，非对称注意力保持日志到目标帧的单向信息流并延续到键值缓存，支持四步逐帧自回归展开。实验显示其在PSNR和轨迹精度上优于所比较方法。",
+    "summary_status": "已生成",
+    "summary_source": "arXiv 摘要",
+    "summary_hash": "8efd3848d461a8ad8fd1f2a4e7f41ec7b0af38bd189e2236a846aa84bbc5cd5f",
+    "summary_generated_at": "2027-01-02T03:22:02+00:00",
+    "schema": 1
+  },
+  "2612.51199": {
+    "project_url": "https://first-real2sim.github.io",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.51199",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.51199",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:06+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.50053": {
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.50053",
+    "evidence": [],
+    "resource_checked_at": "2027-01-02T03:22:07+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
+  },
+  "2612.49210": {
+    "project_url": "https://ora-omni.github.io",
+    "project_status": "页面可访问",
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_source": "https://arxiv.org/abs/2612.49210",
+    "evidence": [
+      {
+        "field": "project_url",
+        "source": "https://arxiv.org/abs/2612.49210",
+        "status": "作者摘要/备注链接"
+      }
+    ],
+    "resource_checked_at": "2027-01-02T03:22:08+00:00",
+    "resource_status": "已检查作者摘要/备注",
+    "summary_attempted_at": "2027-01-02T03:22:02+00:00",
+    "summary_status": "输出未通过校验 · 待重试"
   }
 }

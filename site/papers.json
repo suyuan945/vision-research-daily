@@ -1,5 +1,126 @@
 [
   {
+    "id": "2612.51199",
+    "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+    "url": "https://arxiv.org/abs/2612.51199",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "digests": [
+      "2027-01-02"
+    ],
+    "tags": [
+      "三维几何"
+    ],
+    "abstract": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine under observation, contact, and support constraints to obtain complete, physically stable objects. We then jointly fit mesh-anchored Gaussians to real images and geometry-grounded synthesized views, extending the observed appearance consistently to unseen surfaces. On ScanNet++ and Seasoned Place, FIRST outperforms state-of-the-art baselines in instance matching recall and rendering quality while preserving reconstruction fidelity after physics simulation. Object rearrangement tests on Seasoned Pla",
+    "published": "2026-12-31T18:59:55Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://first-real2sim.github.io",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:06+00:00"
+  },
+  {
+    "id": "2612.50053",
+    "title": "Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing",
+    "url": "https://arxiv.org/abs/2612.50053",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "digests": [
+      "2027-01-02"
+    ],
+    "tags": [
+      "视频生成",
+      "可控生成"
+    ],
+    "abstract": "Training-free video editors often turn subject-token cross-attention from a hand-picked block into a spatio-temporal mask restricting where generation may change. Probing video diffusion transformers across blocks, backbones, and model scales reveals this signal does not behave like a coherent mask; instead, it forms an unstable latent field that shatters into scattered spatial islands and shifts sharply between consecutive frames. Intuitive layer heuristics fail in opposite directions: FlowDirector's hand-picked extraction block is the most fragmented in the network, whereas the most coherent block is an unselective trap diffusing across much of the scene. This exposes a structural split. Spatial fragmentation and temporal jitter are repairable after extraction, whereas missing figure-ground separation cannot be recovered by any smoother and requires layer selection. Natural transplants from image editing also fail on video backbones because video self-attention graphs are nearly fully connected across blocks and the frame axis is homogeneous rather than directional. We propose MAFIC, a training-free mask-field calibration framework reading all signals from the editor's existing f",
+    "published": "2026-12-31T08:34:15Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:07+00:00"
+  },
+  {
+    "id": "2612.49210",
+    "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+    "url": "https://arxiv.org/abs/2612.49210",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "digests": [
+      "2027-01-02"
+    ],
+    "tags": [
+      "多模态 / 具身视觉"
+    ],
+    "abstract": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. Because reasoning and actions share one vocabulary and exact token likelihoods, mid-training on 13.5k hours of grounded embodied reasoning and vision-language data, VLM-supervised Agentic DAgger, and end-to-end on-policy reinforcement learning (Dr. GRPO) run directly on standard LLM infrastructure (Megatron, Miles, and SGLang). From a single generalist checkpoint with no task-specific fine-tuning, Ora follows unseen human video demonstrations in context, recalls objects seen minutes earlier, recovers from failed g",
+    "published": "2026-12-30T19:04:47Z",
+    "source": "arxiv_metadata",
+    "code_url": null,
+    "code_status": "未发现作者代码链接",
+    "project_url": "https://ora-omni.github.io",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:08+00:00"
+  },
+  {
+    "id": "2612.48156",
+    "title": "DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory",
+    "url": "https://arxiv.org/abs/2612.48156",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "digests": [
+      "2027-01-02"
+    ],
+    "tags": [
+      "视频生成",
+      "三维几何"
+    ],
+    "abstract": "Closed-loop simulation requires timely visual feedback for planned maneuvers, whereas a recorded driving log can only provide a specific viewpoint. Therefore, we study log-conditioned driving video generation as a rendering component. Given an initial frame, a posed log video, and a query trajectory, a model should be able to autoregressively generate the recorded place from the requested viewpoints. Most existing video generators either imagine a plausible scene, or re-render a source video from explicitly reconstructed geometry. In this work, we present DriveROM, which treats the recording as fixed, read-only memory. Camera pose signals enter the generator at two scales, with absolute extrinsics and relative ego-motion increments canonicalized to a shared coordinate frame. Asymmetric attention preserves one-way information flow from the log to the target frames, and the same asymmetry carries over to a key--value cache for a 4-step frame-wise autoregressive rollout. Extensive experiments on real driving videos demonstrate that DriveROM achieves the best PSNR and trajectory accuracy among the evaluated methods while remaining competitive in perceptual quality. Our quantitative pro",
+    "published": "2026-12-30T10:10:43Z",
+    "source": "arxiv_metadata",
+    "code_url": "https://github.com/ZYT-AIM/DriveROM",
+    "code_status": "已公开代码 · Apache-2.0",
+    "summary_zh": "面向闭环仿真需要及时视觉反馈而驾驶日志仅覆盖单一视角的问题，DriveROM将姿态化日志视频视为只读记忆，根据初始帧与查询轨迹自回归生成目标视角画面。相机位姿以绝对外参和相对自车运动增量两种尺度输入并规范化到共享坐标系，非对称注意力保持日志到目标帧的单向信息流并延续到键值缓存，支持四步逐帧自回归展开。实验显示其在PSNR和轨迹精度上优于所比较方法。",
+    "github_url": "https://github.com/ZYT-AIM/DriveROM",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:05+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
+    "id": "2612.42206",
+    "title": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
+    "url": "https://arxiv.org/abs/2612.42206",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "digests": [
+      "2027-01-02"
+    ],
+    "tags": [
+      "多模态 / 具身视觉",
+      "动态重建",
+      "4D 重建"
+    ],
+    "abstract": "We present Soccer4D, a system for 4D reconstruction of soccer matches from a single broadcast view. It recovers the ball's 3D trajectory and each player's position and body pose throughout a play. A reconstruction that closely matches the broadcast can reveal large errors in depth and pose from another angle. Distant players occupy few pixels, making their orientation and limb movements difficult to estimate. Even a small error in ball height can shift the reconstructed trajectory by several meters on the pitch. We calibrate the camera using pitch markings. Our perception module tracks players and the ball, estimates 3D body poses, and predicts ball height. We also fit physical models to the ball's 2D track during free flight and rolling. Each fit provides a local estimate of the ball's 3D trajectory. A vision-language model (VLM) identifies these intervals of passive motion by detecting when a player touches the ball or the ball bounces. The VLM then integrates the visual observations and physics-based trajectory estimates with its understanding of the play to assess their reliability and infer interactions between players and the ball. These judgments guide the reconstruction of ",
+    "published": "2026-12-25T15:03:09Z",
+    "source": "arxiv_metadata",
+    "code_url": "https://github.com/Soccer4D/Soccer4D",
+    "code_status": "代码可见 · 许可证待核实",
+    "summary_zh": "针对单路转播视频难以恢复三维比赛信息的问题，Soccer4D先利用球场标线标定相机，再由感知模块跟踪球员与足球并估计三维人体姿态和球高，结合自由飞行与滚动阶段的物理拟合得到局部轨迹估计。视觉语言模型识别触点与弹跳等被动运动区间，融合观测与物理估计评估可靠性，统一重建球员位置姿态与球轨迹，并通过渲染与转播画面对比迭代细化。",
+    "project_url": "https://soccer4d.github.io/",
+    "github_url": "https://github.com/Soccer4D/Soccer4D",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:03+00:00",
+    "summary_source": "arXiv 摘要"
+  },
+  {
     "id": "2612.50049",
     "title": "TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation",
     "url": "https://arxiv.org/abs/2612.50049",
@@ -3355,8 +3476,13 @@
     "published": "2026-12-07T18:59:56Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "前馈方法快速重建动态场景，但按视图或时间戳离散预测高斯，难以整合多视图与时间观测，导致闪烁和基元冗余；优化方法虽一致紧凑却延迟高。PointSplatV2构建潜场与关键时空查询，使查询聚合特征，前馈生成共享连续的4D高斯表示。",
+    "project_url": "https://aigc3d.github.io/PointSplatV2",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "链接待核实",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:09+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3374,9 +3500,15 @@
     "abstract": "Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To address these challenges, we propose Humanoid World, a comprehensive sim-to-real benchmark for whole-body loco-manipulation and dexterous manipulation. Specifically, we reconstruct 50 scenes from real-world homes, hotels, restaurants, and offices with LiDAR and 3D Gaussian Splatting, and a coding agent builds 1K physically validated assets spanning rigid, articulated, deformable, granular, and liquid interactions. A coding agent also generates demonstrations in these scenes, physically verifying each stage and reusing validated skills across tasks and embodiments. The benchmark provides 100 tasks for multiple humanoids, including 40 foundational interaction, 20 dexterous manipulation, and 40 long-horizon ",
     "published": "2026-12-07T17:05:02Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实",
+    "code_url": "https://github.com/NTUMARS/HumanoidWorld",
+    "code_status": "已公开代码 · Apache-2.0",
     "summary_zh": "人形机器人需要协调移动、姿态与灵巧手操作，遥操作采集示范成本高且难跨本体扩展，现有仿真基准又缺乏真实空间与多类物体。Humanoid World用LiDAR与3D高斯重建50个真实场景，生成1K物理验证资产与技能复用示范，并设100项任务覆盖基础交互、灵巧操作与长时程任务。",
+    "project_url": "https://humanoidworld.github.io/",
+    "github_url": "https://github.com/NTUMARS/HumanoidWorld",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:14+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3397,8 +3529,11 @@
     "published": "2026-12-07T02:31:48Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "现有多视图动态重建多依赖静态3D基础模型，逐帧推理代价高且浪费多视图视频的时间冗余。T-LRM以免训练方式扩展LRM：识别动态区域并跨时间戳平均静态token共享处理，保留动态token单独计算，避免不同时刻动态token直接交互，从而降低冗余计算。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:10+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3472,8 +3607,13 @@
     "published": "2026-12-02T08:03:55Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "动态新视角合成需要几何一致并补全未见区域，而将4D先验渲染为不完整图像会令空洞与伪影渗入扩散主干。GeoDYN改用4D高斯先验，在多个DiT块把源视频特征搬运到目标相机与时刻，并自适应融合以减弱弱先验区域引导。相同主干与数据下，LPIPS降34%、FID降48%。",
+    "project_url": "https://minjunkang.github.io/GeoDYN/",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:12+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3493,8 +3633,11 @@
     "published": "2026-12-03T18:59:23Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "该工作针对视频扩散世界模型训练开销过大的问题，提出WDDQ训练配方：采用高度压缩潜空间的自编码器、高保真因果扩散解码器，以及由高效掩码预测器与条件扩散模型组成的世界模型架构。仅用不到50 GPU小时从头训练，即可超越现有开源模型。",
+    "weights_status": "未发现作者权重链接",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:15+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3513,8 +3656,13 @@
     "published": "2026-12-03T18:59:22Z",
     "source": "arxiv_metadata",
     "code_url": null,
-    "code_status": "未核实",
+    "code_status": "未发现作者代码链接",
     "summary_zh": "该工作将球面编码器扩展到文生图，依托冻结视觉编码器的潜空间，并引入自压缩损失，使单步预测匹配同一初始点上的少步生成。模型从零训练，单次前向传播无需引导即可达到0.82的GenEval；还能在不做反演的情况下单步完成删除、移动、缩放主体和重映射布局等零样本编辑，插值可产生连贯中间图像。",
+    "project_url": "https://sphere-encoder.github.io/t2i",
+    "weights_status": "未发现作者权重链接",
+    "project_status": "链接待核实",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:16+00:00",
     "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
@@ -3532,8 +3680,15 @@
     "abstract": "Current image editing models follow the semantics of instructions but cannot change an object by a user-specified 3D length. We attribute this to a lack of spatial intelligence: 2D editing models learn only on the image plane and cannot measure or follow lengths in 3D. We propose RulerEdit for quantitative image editing. RulerEdit first converts the editing request into a target ruler in 3D space and then renders it into depth-aware visual cues, namely a shifted scene that describes the motion and a swept surface that describes the final shape, which guide the editing model. Since a single image carries no absolute scale, the ruler length is defined relative to a reference ruler in the same image, and a user or an agent constructs the ruler by picking five points on visible surfaces, which are lifted to 3D with monocular depth. Trained only on procedurally generated Blender data, RulerEdit directly edits real photographs. We also introduce RulerBench to evaluate quantitative editing. Compared with other editing models, RulerEdit edits sizes more accurately and achieves clearly lower errors on multiple metrics.",
     "published": "2026-12-03T18:56:45Z",
     "source": "arxiv_metadata",
-    "code_url": null,
-    "code_status": "未核实"
+    "code_url": "https://github.com/CJL196/RulerEdit",
+    "code_status": "已公开代码 · MIT",
+    "project_url": "https://cjl196.github.io/RulerEdit-page/",
+    "github_url": "https://github.com/CJL196/RulerEdit",
+    "huggingface_url": "https://huggingface.co/cjl196/RulerEdit",
+    "weights_status": "公开权重文件可见",
+    "project_status": "页面可访问",
+    "resource_status": "已检查作者摘要/备注",
+    "resource_checked_at": "2027-01-02T03:22:18+00:00"
   },
   {
     "id": "2612.05465",
@@ -6136,7 +6291,9 @@
     "code_status": "未核实",
     "aliases": [
       "HIBS"
-    ]
+    ],
+    "summary_zh": "面向在线三维高斯溅射重建中基元初始化粗糙、难以补充细节的问题，提出分层增量Beta溅射HIBS，用Beta核的形状参数在软性高斯与近平不透明surfel间插值，作几何置信度调节；结合几何可观测性和多视图深度一致性初始化透明度与形状，并按光度误差迁移重用陈旧基元，同时以有界支撑实现精确瓦片剔除与更快光栅化，用保形闭式合并构建LOD层次以加速优化和实时渲染。",
+    "summary_source": "arXiv 归档摘要（可能截断）"
   },
   {
     "id": "2611.07902",

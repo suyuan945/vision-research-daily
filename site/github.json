@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2027-01-01T11:45:16+08:00",
+  "checked_at": "2027-01-02T11:21:35+08:00",
   "failed_sources": [],
   "repositories": [
     {
@@ -304,6 +304,20 @@
       "license_name": "MIT License",
       "topics": [
         "多模态 / 具身视觉"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1519451914",
+      "name": "ankit-realfast/text-to-image-math",
+      "url": "https://github.com/ankit-realfast/text-to-image-math",
+      "description": "Text prompts to images made only of math: Claude writes the formulas, plain code draws them",
+      "created_at": "2026-12-31T12:33:28Z",
+      "first_seen": "2027-01-02",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "图像生成"
       ],
       "paper_ids": []
     },
@@ -622,6 +636,20 @@
       "paper_ids": [
         "2602.17659"
       ]
+    },
+    {
+      "id": "1521045811",
+      "name": "BobPXX/run4d",
+      "url": "https://github.com/BobPXX/run4d",
+      "description": "Turn any video into a moving 3D scene on your Mac. An open-source MLX engine for 3D and 4D reconstruction models: Depth Anything 3, VGGT, Pi3X, Pi4, MapAnything, LingBot-Map.",
+      "created_at": "2027-01-01T22:06:22Z",
+      "first_seen": "2027-01-02",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
     },
     {
       "id": "1513565932",
@@ -1479,6 +1507,20 @@
       "paper_ids": []
     },
     {
+      "id": "1520291560",
+      "name": "FLtheLeatherman/KineBind",
+      "url": "https://github.com/FLtheLeatherman/KineBind",
+      "description": "KineBind: A Real2Sim agent for monocular 4D reconstruction, from qualitative relations to quantitative kinematics.",
+      "created_at": "2027-01-01T07:40:28Z",
+      "first_seen": "2027-01-02",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": []
+    },
+    {
       "id": "1513173451",
       "name": "forgla/serif-movieplus-x6",
       "url": "https://github.com/forgla/serif-movieplus-x6",
@@ -1531,6 +1573,20 @@
       "license_name": "",
       "topics": [
         "图像生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1519167102",
+      "name": "Galuoro/AI-Filmmaking-Notes",
+      "url": "https://github.com/Galuoro/AI-Filmmaking-Notes",
+      "description": "Practical notes on AI filmmaking, local ComfyUI workflows, video generation, cinematography and troubleshooting, based on real-world independent film production.",
+      "created_at": "2026-12-31T07:42:01Z",
+      "first_seen": "2027-01-02",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "视频生成"
       ],
       "paper_ids": []
     },
@@ -2208,6 +2264,22 @@
       "paper_ids": []
     },
     {
+      "id": "1519663571",
+      "name": "jiminlx/MoSS-GR00T",
+      "url": "https://github.com/jiminlx/MoSS-GR00T",
+      "description": "[CoRL 2026] Official implementation of \"Modular Sensory Stream for Integrating Physical Feedback in Vision-Language-Action Models\"",
+      "created_at": "2026-12-31T15:58:23Z",
+      "first_seen": "2027-01-02",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "topics": [
+        "多模态 / 具身视觉"
+      ],
+      "paper_ids": [
+        "2604.23272"
+      ]
+    },
+    {
       "id": "1480854818",
       "name": "jinchenma94/jinchenma-ai-video-editing",
       "url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
@@ -2346,6 +2418,23 @@
         "世界模型"
       ],
       "paper_ids": []
+    },
+    {
+      "id": "1520269618",
+      "name": "keepGoing-2K/4d-gaussian-splatting",
+      "url": "https://github.com/keepGoing-2K/4d-gaussian-splatting",
+      "description": "Study_Note",
+      "created_at": "2027-01-01T07:07:40Z",
+      "first_seen": "2027-01-02",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "topics": [
+        "4D 重建"
+      ],
+      "paper_ids": [
+        "2310.10642",
+        "2412.20720"
+      ]
     },
     {
       "id": "1519158781",
@@ -2977,6 +3066,20 @@
       "license_name": "MIT License",
       "topics": [
         "视频生成"
+      ],
+      "paper_ids": []
+    },
+    {
+      "id": "1520107127",
+      "name": "midooqaq/rapidgs",
+      "url": "https://github.com/midooqaq/rapidgs",
+      "description": "RapidGS | From unposed photos to 3D Gaussian splats in 0.57 s on average. Interactive results for 13 scenes.",
+      "created_at": "2027-01-01T02:28:01Z",
+      "first_seen": "2027-01-02",
+      "license": "",
+      "license_name": "",
+      "topics": [
+        "高斯渲染"
       ],
       "paper_ids": []
     },
@@ -5506,6 +5609,42 @@
   ],
   "events": [
     {
+      "id": "repo:1521045811",
+      "repository_id": "1521045811",
+      "kind": "new",
+      "date": "2027-01-01T22:06:22Z",
+      "first_seen": "2027-01-02",
+      "title": "BobPXX/run4d",
+      "url": "https://github.com/BobPXX/run4d"
+    },
+    {
+      "id": "repo:1520291560",
+      "repository_id": "1520291560",
+      "kind": "new",
+      "date": "2027-01-01T07:40:28Z",
+      "first_seen": "2027-01-02",
+      "title": "FLtheLeatherman/KineBind",
+      "url": "https://github.com/FLtheLeatherman/KineBind"
+    },
+    {
+      "id": "repo:1520269618",
+      "repository_id": "1520269618",
+      "kind": "new",
+      "date": "2027-01-01T07:07:40Z",
+      "first_seen": "2027-01-02",
+      "title": "keepGoing-2K/4d-gaussian-splatting",
+      "url": "https://github.com/keepGoing-2K/4d-gaussian-splatting"
+    },
+    {
+      "id": "repo:1520107127",
+      "repository_id": "1520107127",
+      "kind": "new",
+      "date": "2027-01-01T02:28:01Z",
+      "first_seen": "2027-01-02",
+      "title": "midooqaq/rapidgs",
+      "url": "https://github.com/midooqaq/rapidgs"
+    },
+    {
       "id": "repo:1519922232",
       "repository_id": "1519922232",
       "kind": "new",
@@ -5522,6 +5661,33 @@
       "first_seen": "2027-01-01",
       "title": "Sujan9992/text_to_image",
       "url": "https://github.com/Sujan9992/text_to_image"
+    },
+    {
+      "id": "repo:1519663571",
+      "repository_id": "1519663571",
+      "kind": "new",
+      "date": "2026-12-31T15:58:23Z",
+      "first_seen": "2027-01-02",
+      "title": "jiminlx/MoSS-GR00T",
+      "url": "https://github.com/jiminlx/MoSS-GR00T"
+    },
+    {
+      "id": "repo:1519451914",
+      "repository_id": "1519451914",
+      "kind": "new",
+      "date": "2026-12-31T12:33:28Z",
+      "first_seen": "2027-01-02",
+      "title": "ankit-realfast/text-to-image-math",
+      "url": "https://github.com/ankit-realfast/text-to-image-math"
+    },
+    {
+      "id": "repo:1519167102",
+      "repository_id": "1519167102",
+      "kind": "new",
+      "date": "2026-12-31T07:42:01Z",
+      "first_seen": "2027-01-02",
+      "title": "Galuoro/AI-Filmmaking-Notes",
+      "url": "https://github.com/Galuoro/AI-Filmmaking-Notes"
     },
     {
       "id": "repo:1519158781",
